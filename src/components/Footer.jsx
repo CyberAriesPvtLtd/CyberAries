@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
 import { openCookieSettings } from '../consent';
@@ -53,6 +53,7 @@ const socialLinks = [
 ];
 
 const Footer = () => {
+  const { pathname } = useLocation();
   const [showBackToTop, setShowBackToTop] = useState(false);
 
   useEffect(() => {
@@ -68,6 +69,7 @@ const Footer = () => {
   return (
     <>
       <motion.footer
+        className={pathname === '/' ? 'footer--home' : undefined}
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
@@ -81,10 +83,9 @@ const Footer = () => {
               className="footer-logo"
             />
             <p className="footer-description">
-              At CyberAries, we deliver proactive threat monitoring, advanced
-              data protection, and enterprise-grade cybersecurity built
-              around your business. ISO/IEC 27001:2022 certified. Registered
-              system auditor for NSE, BSE, MCX, CDSL and NSDL.
+              Independent cybersecurity audit and testing. ISO/IEC 27001:2022
+              certified. Registered system auditor for NSE, BSE, MCX, CDSL and
+              NSDL.
             </p>
             <motion.div className="footer-social" variants={footerSocialVariants}>
               {socialLinks.map((social) => (
