@@ -62,12 +62,12 @@ const BFSI = () => {
   const solutionsData = [
     {
       title: "Manage Ransomware and Data Breaches",
-      description: "Cyberaries offers real-time APT, malware, and ransomware protection. Deploying multi-layered security defenses and incident response protocols to minimize damage and ensure quick recovery.",
+      description: "CyberAries offers real-time APT, malware, and ransomware protection. Deploying multi-layered security defenses and incident response protocols to minimize damage and ensure quick recovery.",
       icon: <Shield size={28} />
     },
     {
       title: "Quickly Respond to Cybersecurity Gaps",
-      description: "Cyberaries provides comprehensive visibility and control through DLP, EDR, XDR, and threat detection solutions. Implementing continuous monitoring and rapid response capabilities to address vulnerabilities.",
+      description: "CyberAries provides comprehensive visibility and control through DLP, EDR, XDR, and threat detection solutions. Implementing continuous monitoring and rapid response capabilities to address vulnerabilities.",
       icon: <Lock size={28} />
     },
     {
@@ -92,15 +92,15 @@ const BFSI = () => {
     }
   ];
 
-  // Why Choose Cyberaries Data
+  // Why Choose CyberAries Data
   const whyChooseItems = [
     {
-      title: "Partnered CERT-In Empanelled",
-      description: "Recognized by the Government of India for security audits.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={28} />
     },
     {
-      title: "350+ Clients Across Different Sector",
+      title: "100+ Clients Across Different Sector",
       description: "Proven expertise across diverse industries.",
       icon: <Globe size={28} />
     },
@@ -219,7 +219,7 @@ const BFSI = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Our Approach</p>
-              <h2 className="section-title">With Cyberaries, Take a Proactive Cyber Security Approach</h2>
+              <h2 className="section-title">With CyberAries, Take a Proactive Cyber Security Approach</h2>
               <p className="section-description">
                 Comprehensive security solutions tailored for the financial services industry
               </p>
@@ -248,7 +248,7 @@ const BFSI = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Trusted Partner</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
               <p className="section-description">
                 Trusted by leading financial institutions across India
               </p>
@@ -271,12 +271,12 @@ const BFSI = () => {
         </div>
       </section>
 
-      {/* Cyberaries Difference Section — white + grid, alternating with Why Choose above it */}
+      {/* CyberAries Difference Section — white + grid, alternating with Why Choose above it */}
       <section className="cyberaries-difference bfsi-content-section bfsi-content-section--white">
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 
@@ -314,11 +314,11 @@ const BFSI = () => {
               </div>
             </ScrollReveal>
 
-            {/* Cyberaries Security Engineering */}
+            {/* CyberAries Security Engineering */}
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries bfsi-card bfsi-card--featured">
                 <h3 className="comparison-heading cyberaries-heading">
-                  CYBERARIES Security Engineering
+                  CyberAries Security Engineering
                 </h3>
                 <ul className="comparison-list">
                   <li className="comparison-item">

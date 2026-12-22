@@ -68,6 +68,24 @@ export const solutionDomains = {
           'End-to-end audit against SEBI\'s cyber security and cyber resilience framework, covering market intermediaries and infrastructure institutions.',
         link: '/services/regulatory/sebi-cyber-audit',
       },
+      {
+        title: 'MCX System Audit',
+        description:
+          'A check of the trading systems, controls and records that commodity members use on the Multi Commodity Exchange.',
+        link: '/services/regulatory/mcx-system-audit',
+      },
+      {
+        title: 'CDSL and NSDL Depository Participant Audit',
+        description:
+          'System and cyber audits for firms that open and run demat accounts with CDSL, NSDL or both.',
+        link: '/services/regulatory/depository-participant-audit',
+      },
+      {
+        title: 'CSCRF Audit for AIFs and Venture Funds',
+        description:
+          'What SEBI\'s cyber framework asks of fund managers, by size, and an independent check that you meet it.',
+        link: '/services/regulatory/cscrf-aif-audit',
+      },
     ],
   },
 

@@ -145,14 +145,14 @@ const NIST80053 = () => {
                                 <div className="nist53-hero-badge">
                   <Landmark size={14} className="nist53-badge-icon" />
                   <span className="nist53-badge-text">
-                    STRATEGIC CONSULTING <span className="nist53-badge-divider">/</span> US FEDERAL STANDARDS
+                    Strategic consulting <span className="nist53-badge-divider">/</span> US federal standards
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="nist53-hero-title">
-                                    <span className="nist53-grad">NIST SP 800-53 <br /> FISMA COMPLIANCE</span>
+                                    <span className="nist53-grad">NIST SP 800-53 <br /> FISMA compliance</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -338,7 +338,7 @@ const NIST80053 = () => {
                     <ScrollReveal direction="up">
                         <div className="nist53-hdr">
                             <p className="nist53-eyebrow-red">Our Difference</p>
-                            <h2 className="nist53-diff-title">THE <span className="nist53-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="nist53-diff-title">The <span className="nist53-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="nist53-diff-grid">

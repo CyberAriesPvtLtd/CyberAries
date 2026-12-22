@@ -216,7 +216,7 @@ const RBINBFCGuidelines = () => {
                 <div className="rbi-nbfc-hero-badge">
                   <Landmark size={14} className="rbi-nbfc-badge-icon" />
                   <span className="rbi-nbfc-badge-text">
-                    BANKING SECTOR <span className="rbi-nbfc-badge-divider">/</span> COMPLIANCE
+                    Banking sector <span className="rbi-nbfc-badge-divider">/</span> Compliance
                   </span>
                 </div>
               </ScrollReveal>
@@ -399,54 +399,54 @@ const RBINBFCGuidelines = () => {
                   <svg className="nbfc-ctrl-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 
                     {/* PIE SLICES */}
-                    <path d="M200,200 L200,20 A180,180 0 0,0 20,200 Z" fill="#1a1a1a" />
-                    <path d="M200,200 L200,20 A180,180 0 0,1 380,200 Z" fill="#C1121F" />
-                    <path d="M200,200 L20,200 A180,180 0 0,0 200,380 Z" fill="#C1121F" />
-                    <path d="M200,200 L380,200 A180,180 0 0,1 200,380 Z" fill="#8B0000" />
+                    <path d="M200,200 L200,20 A180,180 0 0,0 20,200 Z" fill="#170c0e" />
+                    <path d="M200,200 L200,20 A180,180 0 0,1 380,200 Z" fill="#e0132c" />
+                    <path d="M200,200 L20,200 A180,180 0 0,0 200,380 Z" fill="#e0132c" />
+                    <path d="M200,200 L380,200 A180,180 0 0,1 200,380 Z" fill="#a10a1f" />
 
                     {/* White dividers */}
                     <line x1="200" y1="20" x2="200" y2="380" stroke="rgba(255,255,255,0.3)" strokeWidth="2" />
                     <line x1="20" y1="200" x2="380" y2="200" stroke="rgba(255,255,255,0.3)" strokeWidth="2" />
 
                     {/* Outer decorative rings */}
-                    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(193,18,31,0.3)" strokeWidth="1.5" />
+                    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(224, 19, 44,0.3)" strokeWidth="1.5" />
                     <circle cx="200" cy="200" r="152" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="1" strokeDasharray="4 4" />
 
                     {/* Center white hole */}
                     <circle cx="200" cy="200" r="72" fill="white" />
-                    <circle cx="200" cy="200" r="72" fill="none" stroke="rgba(193,18,31,0.2)" strokeWidth="1.5" />
+                    <circle cx="200" cy="200" r="72" fill="none" stroke="rgba(224, 19, 44,0.2)" strokeWidth="1.5" />
 
                     {/* Quadrant labels */}
-                    <text x="121" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">IDENTITY</text>
-                    <text x="121" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; ACCESS</text>
+                    <text x="121" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Identity</text>
+                    <text x="121" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; access</text>
 
-                    <text x="279" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">PROTECT</text>
-                    <text x="279" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; DETECT</text>
+                    <text x="279" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Protect</text>
+                    <text x="279" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; detect</text>
 
-                    <text x="121" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">MANAGE</text>
-                    <text x="121" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; GOVERN</text>
+                    <text x="121" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Manage</text>
+                    <text x="121" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; govern</text>
 
-                    <text x="279" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">RESILIENCE</text>
-                    <text x="279" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; CONTINUITY</text>
+                    <text x="279" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Resilience</text>
+                    <text x="279" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; continuity</text>
 
                     {/* Dashed connecting lines */}
-                    <line x1="28" y1="28" x2="0" y2="0" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
-                    <line x1="28" y1="372" x2="0" y2="400" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
-                    <line x1="372" y1="28" x2="400" y2="0" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
-                    <line x1="372" y1="372" x2="400" y2="400" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
+                    <line x1="28" y1="28" x2="0" y2="0" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
+                    <line x1="28" y1="372" x2="0" y2="400" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
+                    <line x1="372" y1="28" x2="400" y2="0" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
+                    <line x1="372" y1="372" x2="400" y2="400" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4" />
 
                     {/* Corner dots */}
-                    <circle cx="28" cy="28" r="5.5" fill="#C1121F" />
-                    <circle cx="372" cy="28" r="5.5" fill="#C1121F" />
-                    <circle cx="28" cy="372" r="5.5" fill="#C1121F" />
-                    <circle cx="372" cy="372" r="5.5" fill="#C1121F" />
+                    <circle cx="28" cy="28" r="5.5" fill="#e0132c" />
+                    <circle cx="372" cy="28" r="5.5" fill="#e0132c" />
+                    <circle cx="28" cy="372" r="5.5" fill="#e0132c" />
+                    <circle cx="372" cy="372" r="5.5" fill="#e0132c" />
 
                   </svg>
 
                   {/* Center hole text */}
                   <div className="nbfc-ctrl-center-text">
                     <span className="nbfc-ctrl-center-num">10+</span>
-                    <span className="nbfc-ctrl-center-label">CORE SECURITY<br />AREAS</span>
+                    <span className="nbfc-ctrl-center-label">Core security<br />areas</span>
                   </div>
                 </div>
               </ScrollReveal>
@@ -528,7 +528,7 @@ const RBINBFCGuidelines = () => {
         <div className="nbfc-container">
           <ScrollReveal animation="fade-up" triggerOnce={false}>
             <h2 className="nbfc-difference-title">
-              THE <span className="nbfc-diff-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="nbfc-diff-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 
@@ -560,7 +560,7 @@ const RBINBFCGuidelines = () => {
             <ScrollReveal animation="fade-left" delay={200} triggerOnce={false}>
               <div className="nbfc-diff-card nbfc-diff-card--featured">
                 <h3 className="nbfc-diff-heading nbfc-diff-heading--ca">
-                  CYBERARIES NBFC Solutions
+                  CyberAries NBFC Solutions
                 </h3>
                 <ul className="nbfc-diff-list">
                   {[

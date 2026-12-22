@@ -128,14 +128,14 @@ const PCIDSS = () => {
                                 <div className="pci-hero-badge">
                   <Landmark size={14} className="pci-badge-icon" />
                   <span className="pci-badge-text">
-                    COMPLIANCE <span className="pci-badge-divider">/</span> GLOBAL ATTESTATIONS
+                    Compliance <span className="pci-badge-divider">/</span> Global attestations
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="pci-hero-title">
-                                    <span className="pci-grad">PCI DSS COMPLIANCE & ASSESSMENT</span>
+                                    <span className="pci-grad">PCI DSS compliance & assessment</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const PCIDSS = () => {
                     <ScrollReveal direction="up">
                         <div className="pci-hdr">
                             <p className="pci-eyebrow-red">Our Difference</p>
-                            <h2 className="pci-diff-title">THE <span className="pci-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="pci-diff-title">The <span className="pci-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="pci-diff-grid">

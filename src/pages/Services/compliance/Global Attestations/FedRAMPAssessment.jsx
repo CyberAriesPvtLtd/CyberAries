@@ -128,14 +128,14 @@ const FedRAMPAssessment = () => {
                                 <div className="frp-hero-badge">
                   <Landmark size={14} className="frp-badge-icon" />
                   <span className="frp-badge-text">
-                    COMPLIANCE <span className="frp-badge-divider">/</span> GLOBAL ATTESTATIONS
+                    Compliance <span className="frp-badge-divider">/</span> Global attestations
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="frp-hero-title">
-                                    <span className="frp-grad">FedRAMP AUTHORIZATION ASSESSMENT</span>
+                                    <span className="frp-grad">FedRAMP authorization assessment</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const FedRAMPAssessment = () => {
                     <ScrollReveal direction="up">
                         <div className="frp-hdr">
                             <p className="frp-eyebrow-red">Our Difference</p>
-                            <h2 className="frp-diff-title">THE <span className="frp-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="frp-diff-title">The <span className="frp-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="frp-diff-grid">

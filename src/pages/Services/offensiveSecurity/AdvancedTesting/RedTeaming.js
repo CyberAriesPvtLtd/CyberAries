@@ -84,13 +84,13 @@ const RedTeaming = () => {
   // Why Choose Data
   const whyChooseItems = [
     {
-      title: 'Partnered with CERT In Empanelled Experts',
-      description: 'Recognized by the Government of India for security audits.',
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={30} strokeWidth={1.75} />
     },
     {
       title: 'Proven Expertise',
-      description: '350+ clients successfully audited across banking, IT, insurance, healthcare, and manufacturing sectors.',
+      description: '100+ clients successfully audited across banking, IT, insurance, healthcare, and manufacturing sectors.',
       icon: <Users size={30} strokeWidth={1.75} />
     },
     {
@@ -141,13 +141,13 @@ const RedTeaming = () => {
             <div className="rt-hero-badge">
                   <Landmark size={14} className="rt-badge-icon" />
                   <span className="rt-badge-text">
-                    OFFENSIVE SECURITY <span className="rt-badge-divider">/</span> ADVANCED TESTING
+                    Offensive security <span className="rt-badge-divider">/</span> Advanced testing
                   </span>
                 </div>
             <h1 className="rt-hero-title">
               <span className="rt-text-gradient">
-                RED TEAMING SERVICES <br />
-                &amp; ADVERSARY SIMULATION
+                Red teaming services <br />
+                &amp; adversary simulation
               </span>
             </h1>
             <p className="rt-hero-description">
@@ -180,7 +180,7 @@ const RedTeaming = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="rt-overview-content">
                 <p className="rt-overview-text">
-                  At <strong>Cyberaries</strong>, our red team engagements combine <strong>technical exploitation, physical/social
+                  At <strong>CyberAries</strong>, our red team engagements combine <strong>technical exploitation, physical/social
                   engineering, and covert persistence techniques</strong> to test your security posture end to end. We design
                   bespoke scenarios aligned with your threat landscape and business goals.
                 </p>
@@ -270,7 +270,7 @@ const RedTeaming = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="rt-section-header rt-text-center">
               <p className="rt-why-eyebrow">Why CyberAries</p>
-              <h2 className="rt-section-title">Why Choose Cyberaries?</h2>
+              <h2 className="rt-section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -295,8 +295,8 @@ const RedTeaming = () => {
         <div className="rt-container">
           <ScrollReveal animation="fade-up">
             <h2 className="rt-difference-title">
-              THE <span className="rt-highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="rt-highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -318,7 +318,7 @@ const RedTeaming = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="rt-comparison-column rt-cyberaries-col">
                 <h3 className="rt-comparison-heading rt-cyberaries-heading">
-                  Cyberaries Red Teaming
+                  CyberAries Red Teaming
                 </h3>
                 <ul className="rt-comparison-list">
                   {difference.cyberaries.map((item, idx) => (

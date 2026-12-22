@@ -128,14 +128,14 @@ const SWIFTAssessment = () => {
                                 <div className="swf-hero-badge">
                   <Landmark size={14} className="swf-badge-icon" />
                   <span className="swf-badge-text">
-                    COMPLIANCE <span className="swf-badge-divider">/</span> GLOBAL ATTESTATIONS
+                    Compliance <span className="swf-badge-divider">/</span> Global attestations
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="swf-hero-title">
-                                    <span className="swf-grad">SWIFT CSP SECURITY ASSESSMENT</span>
+                                    <span className="swf-grad">SWIFT CSP security assessment</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const SWIFTAssessment = () => {
                     <ScrollReveal direction="up">
                         <div className="swf-hdr">
                             <p className="swf-eyebrow-red">Our Difference</p>
-                            <h2 className="swf-diff-title">THE <span className="swf-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="swf-diff-title">The <span className="swf-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="swf-diff-grid">

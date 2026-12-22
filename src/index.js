@@ -1,17 +1,21 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
+import { matchRoutes } from 'react-router-dom';
+import './styles/all';
 import App from './App';
+import { routes } from './routes';
 import reportWebVitals from './reportWebVitals';
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+const render = () => {
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>
+  );
+  reportWebVitals();
+};
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+// Load the current page's chunk first so the prerendered HTML stays on screen
+// until the app is ready to replace it.
+const match = matchRoutes(routes, window.location.pathname);
+Promise.resolve(match && match[0].route.Page.preload()).then(render, render);

@@ -61,7 +61,7 @@ const IRDAIISNPAudit = () => {
 
   const whyChooseItems = [
     { title: 'IRDAI Regulatory Expertise', description: 'Deep knowledge of IRDAI ISNP cybersecurity circulars, inspection frameworks, and compliance expectations across insurance platform categories.', icon: <Award size={28} /> },
-    { title: 'CERT In Empanelled', description: 'Government recognized cybersecurity firm with proven audit credentials across Indian financial sector, insurance, and government organizations.', icon: <Shield size={28} /> },
+    { title: 'CERT-In Empanelled Partner', description: 'Audits that need CERT-In empanelled sign-off are delivered together with our CERT-In empanelled partner, across the financial, insurance and government sectors.', icon: <Shield size={28} /> },
     { title: 'End-to-End Implementation', description: 'From platform architecture assessment through policy development, VAPT, incident response planning, and inspection ready evidence compilation.', icon: <CheckCircle size={28} /> },
   ];
 
@@ -166,7 +166,7 @@ const IRDAIISNPAudit = () => {
                 <div className="ini-hero-badge">
                   <Landmark size={14} className="ini-badge-icon" />
                   <span className="ini-badge-text">
-                    GOVERNMENT & DIGITAL <span className="ini-badge-divider">/</span> COMPLIANCE
+                    Government & digital <span className="ini-badge-divider">/</span> Compliance
                   </span>
                 </div>
               </ScrollReveal>
@@ -339,7 +339,7 @@ const IRDAIISNPAudit = () => {
         <div className="ini-container">
           <ScrollReveal direction="up" delay={0} triggerOnce={false}>
             <h2 className="ini-difference-title">
-              THE <span className="ini-diff-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="ini-diff-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="ini-diff-grid">

@@ -8,7 +8,7 @@
 /* Premium Dark Hero styling */
 .bg-dark-cyber-detail-cases {
   position: relative;
-  background-color: #08080a; /* Match news hero */
+  background-color: #0d0708; /* Match news hero */
   padding: 120px 0 60px 0;
   overflow: hidden;
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
@@ -22,8 +22,8 @@
   height: 100%;
   background-size: 50px 50px;
   background-image: 
-    linear-gradient(to right, rgba(208, 5, 13, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(208, 5, 13, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(224, 19, 44, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(224, 19, 44, 0.03) 1px, transparent 1px);
 }
 
 .case-detail-hero-content {
@@ -44,18 +44,18 @@
 }
 
 .back-link-cases:hover {
-  color: #F63136;
+  color: #e0132c;
 }
 
 .case-badge-category {
   display: inline-block;
   font-size: 11px;
   font-weight: 700;
-  color: #F63136;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  border: 1px solid rgba(208, 5, 13, 0.35);
-  background-color: rgba(208, 5, 13, 0.08);
+  color: #e0132c;
+  letter-spacing: 0;
+  text-transform: none;
+  border: 1px solid rgba(224, 19, 44, 0.35);
+  background-color: rgba(224, 19, 44, 0.08);
   padding: 4px 10px;
   border-radius: 4px;
   margin-bottom: 16px;
@@ -110,8 +110,8 @@
   font-family: var(--heading-font);
   font-size: 20px;
   font-weight: 800;
-  color: #D0050D;
-  border-bottom: 2px solid #D0050D;
+  color: #e0132c;
+  border-bottom: 2px solid #e0132c;
   line-height: 1.1;
   padding-bottom: 2px;
 }
@@ -120,14 +120,14 @@
   font-family: var(--heading-font);
   font-size: 22px;
   font-weight: 700;
-  color: #111013;
+  color: #0d0708;
   margin: 0 0 16px 0;
   letter-spacing: -0.01em;
 }
 
 .report-text {
   font-size: 16px;
-  color: #333344;
+  color: #413638;
   line-height: 1.8;
   margin: 0;
 }
@@ -146,14 +146,14 @@
 }
 
 .focus-bullet-icon {
-  color: #D0050D;
+  color: #e0132c;
   margin-top: 4px;
   flex-shrink: 0;
 }
 
 .focus-bullet-text {
   font-size: 15px;
-  color: #444455;
+  color: #5a4a4d;
   line-height: 1.5;
 }
 
@@ -167,15 +167,16 @@
 .related-service-chip {
   display: inline-flex;
   align-items: center;
-  background-color: #f4f4f6;
+  background-color: #f7f1f1;
   border: 1px solid rgba(0, 0, 0, 0.06);
-  color: #555566;
+  color: #5a4a4d;
   font-size: 13px;
   font-weight: 600;
   padding: 6px 14px;
   border-radius: 4px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  text-transform: none;
+  letter-spacing: 0;
+  text-decoration: none;
 }
 
 /* Case Detail Footer Nav */
@@ -189,7 +190,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #111013;
+  color: #0d0708;
   font-weight: 700;
   text-decoration: none;
   font-size: 14px;
@@ -197,13 +198,13 @@
 }
 
 .return-to-cases-btn:hover {
-  color: #D0050D;
+  color: #e0132c;
 }
 
 /* NOT FOUND STATE */
 .case-not-found {
   padding: 120px 0;
-  background-color: #f7f7f9;
+  background-color: #f7f1f1;
 }
 
 .back-to-cases-btn {
@@ -211,9 +212,9 @@
   align-items: center;
   gap: 8px;
   color: #ffffff;
-  background-color: #D0050D;
+  background-color: #e0132c;
   padding: 10px 20px;
-  border-radius: 6px;
+  border-radius: 3px;
   text-decoration: none;
   font-weight: 600;
   margin-top: 20px;
@@ -221,7 +222,7 @@
 }
 
 .back-to-cases-btn:hover {
-  background-color: #9D0000;
+  background-color: #a10a1f;
 }
 
 /* RESPONSIVE */

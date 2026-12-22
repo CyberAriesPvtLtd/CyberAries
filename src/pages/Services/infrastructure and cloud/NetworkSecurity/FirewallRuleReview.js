@@ -80,8 +80,8 @@ const FirewallRuleReview = () => {
   // Why Choose Data
   const whyChooseItems = [
     {
-      title: "Partnered with CERT In Empanelled",
-      description: "Government recognized for conducting security audits and assessments.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={30} strokeWidth={1.75} />
     },
     {
@@ -137,13 +137,13 @@ const FirewallRuleReview = () => {
             <div className="firewall-review-hero-badge">
                   <Landmark size={14} className="firewall-review-badge-icon" />
                   <span className="firewall-review-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="firewall-review-badge-divider">/</span> NETWORK SECURITY
+                    Infrastructure & cloud <span className="firewall-review-badge-divider">/</span> Network security
                   </span>
                 </div>
             <h1 className="hero-title">
               <span className="text-gradient">
-                FIREWALL RULE REVIEW <br />
-                &amp; POLICY OPTIMIZATION
+                Firewall rule review <br />
+                &amp; policy optimization
               </span>
             </h1>
             <p className="hero-description">
@@ -158,7 +158,7 @@ const FirewallRuleReview = () => {
               to strengthen security posture while maintaining operational efficiency.
             </p>
             <div className="hero-actions">
-              <button className="btn btn-primary" type="button" onClick={() => navigate('/contact')}>Get Started &rarr;</button>
+              <button className="btn btn-primary" type="button" onClick={() => navigate('/contact')}>Get Started</button>
             </div>
           </div>
         </div>
@@ -171,14 +171,14 @@ const FirewallRuleReview = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="overview-content">
                 <p className="overview-text">
-                  At <strong>Cyberaries</strong>, we conduct thorough <strong>firewall rule assessments</strong> to
+                  At <strong>CyberAries</strong>, we conduct thorough <strong>firewall rule assessments</strong> to
                   identify and remediate security gaps, optimize performance, and ensure compliance across your
                   network infrastructure. Our approach combines automated analysis with expert manual validation
                   for accurate, prioritized results.
                 </p>
                 <p className="overview-text">
                   We help organizations achieve <strong>secure, efficient, and well managed firewall environments</strong>
-                  that protect against evolving threats while supporting business operations. <strong>Cyberaries</strong> delivers
+                  that protect against evolving threats while supporting business operations. <strong>CyberAries</strong> delivers
                   comprehensive reporting, vendor specific guidance, and ongoing advisory support for firewall optimization.
                 </p>
               </div>
@@ -249,7 +249,7 @@ const FirewallRuleReview = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="why-eyebrow">Why CyberAries</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -274,8 +274,8 @@ const FirewallRuleReview = () => {
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -297,7 +297,7 @@ const FirewallRuleReview = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries-col">
                 <h3 className="comparison-heading cyberaries-heading">
-                  Cyberaries Firewall Rule Review
+                  CyberAries Firewall Rule Review
                 </h3>
                 <ul className="comparison-list">
                   {difference.cyberaries.map((item, idx) => (

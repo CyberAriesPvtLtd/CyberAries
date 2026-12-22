@@ -128,14 +128,14 @@ const DPIAServices = () => {
                                 <div className="dpia-hero-badge">
                   <Landmark size={14} className="dpia-badge-icon" />
                   <span className="dpia-badge-text">
-                    DATA PRIVACY <span className="dpia-badge-divider">/</span> INDIAN PRIVACY LAWS
+                    Data privacy <span className="dpia-badge-divider">/</span> Indian privacy laws
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="dpia-hero-title">
-                                    <span className="dpia-grad">DPIA SERVICES</span>
+                                    <span className="dpia-grad">DPIA services</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const DPIAServices = () => {
                     <ScrollReveal direction="up">
                         <div className="dpia-hdr">
                             <p className="dpia-eyebrow-red">Our Difference</p>
-                            <h2 className="dpia-diff-title">THE <span className="dpia-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="dpia-diff-title">The <span className="dpia-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="dpia-diff-grid">

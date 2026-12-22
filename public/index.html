@@ -1,110 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
   <meta charset="utf-8" />
-  <!-- clarity code for heatmap -->
-  <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "vup8vkrdm8");
-</script>
-<!-- preconnect for performance  -->
-<link rel="preconnect" href="https://www.googletagmanager.com">
-<link rel="preconnect" href="https://www.clarity.ms">
-<link rel="preconnect" href="https://snap.licdn.com">
-
-<!-- for linkedin  -->
-<script type="text/javascript">
-_linkedin_partner_id = "9736505";
-window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-</script><script type="text/javascript">
-(function(l) {
-if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
-window.lintrk.q=[]}
-var s = document.getElementsByTagName("script")[0];
-var b = document.createElement("script");
-b.type = "text/javascript";b.async = true;
-b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-s.parentNode.insertBefore(b, s);})(window.lintrk);
-</script>
-<noscript>
-<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=9736505&fmt=gif" />
-</noscript>
-<!-- twitter seo -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CyberAries - Cybersecurity Solutions">
-<meta name="twitter:description" content="Enterprise cybersecurity solutions including VAPT, security audits and data protection.">
-<meta name="twitter:image" content="https://cyberaries.com/cyberaries-logo.png">
-
-  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="48x48" />
-  <link rel="icon" type="image/png" sizes="16x16" href="%PUBLIC_URL%/logo-list.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="%PUBLIC_URL%/logo-list.png" />
-  <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo-list.png" />
-  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-  <!-- robot-meta -->
-   <meta name="robots" content="index, follow">
-   
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#000000" />
-  <meta name="description"
-    content="CyberAries provides RBI Cyber Security Framework audits, VAPT testing, network security, and compliance consulting for banks, NBFCs, and enterprises in India." />
-    
-  
-  <!-- for Seo -->
-  <link rel="canonical" href="https://cyberaries.com/" />
-  <!-- it will help for sharing and shows the title,logo and website name  -->
-  <meta property="og:title" content="CyberAries - Cybersecurity Solutions" />
-  <meta property="og:description" content="Enterprise cybersecurity solutions including VAPT, security audits and data protection." />
-  <meta property="og:image" content="https://cyberaries.com/cyberaries-logo.png" />
-  <meta property="og:url" content="https://cyberaries.com/" />
-  <meta property="og:type" content="website" />
-  <!-- for organization schema  -->
-   <script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "Organization",
- "name": "CyberAries Pvt Ltd",
- "url": "https://cyberaries.com",
- "logo": "https://cyberaries.com/cyberaries-logo.png",
- "sameAs": [
-   "https://www.linkedin.com/company/cyberaries"
- ]
-}
-</script>
-<!-- website schema  -->
- <script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebSite",
- "name": "CyberAries",
- "url": "https://cyberaries.com",
- "potentialAction": {
-   "@type": "SearchAction",
-   "target": "https://cyberaries.com/search?q={search_term_string}",
-   "query-input": "required name=search_term_string"
- }
-}
-</script>
-  <!-- Font Awesome -->
+
+  <!-- Per-page title, description, canonical, Open Graph and structured data
+       are added by scripts/prerender.js at build time and kept up to date by
+       src/components/Seo.jsx. Edit them in src/seo/pages.js, not here. -->
+  <title>CyberAries</title>
+
+  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="32x30" />
+  <link rel="icon" type="image/png" href="%PUBLIC_URL%/logo-list.png" />
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo-list.png" />
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
-  <!-- Google tag (gtag.js) - ADD THIS RIGHT HERE IN HEAD -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TJHJ0FVZT8"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-TJHJ0FVZT8');
-  </script>
-  <title>CyberAries - Cybersecurity Solutions</title>
+  <!-- Content that animates in is hidden until JavaScript runs. Show it when
+       JavaScript is off. -->
+  <noscript>
+    <style>
+      #root [style*="opacity:0"], #root .scroll-reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <!-- Google Analytics, Microsoft Clarity and the LinkedIn tag load from
+       src/consent.js, and only after the visitor accepts cookies. Do not add
+       tracking scripts here. -->
 </head>
 
 <body>
-  <noscript>You need to enable JavaScript to run this app.</noscript>
   <div id="root"></div>
 </body>
 

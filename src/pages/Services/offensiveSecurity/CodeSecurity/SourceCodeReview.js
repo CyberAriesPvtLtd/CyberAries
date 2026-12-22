@@ -84,13 +84,13 @@ const SourceCodeReview = () => {
   // Why Choose Data
   const whyChooseItems = [
     {
-      title: 'CERT In Empanelled Experts',
-      description: 'Audit services delivered in partnership with government-recognized security empanelled firms.',
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={30} strokeWidth={1.75} />
     },
     {
       title: 'Proven Enterprise Expertise',
-      description: 'Over 350+ clients successfully audited across banking, fintech, healthcare, and IT sectors.',
+      description: '100+ clients successfully audited across banking, fintech, healthcare, and IT sectors.',
       icon: <Users size={30} strokeWidth={1.75} />
     },
     {
@@ -141,13 +141,13 @@ const SourceCodeReview = () => {
             <div className="scr-hero-badge">
                   <Landmark size={14} className="scr-badge-icon" />
                   <span className="scr-badge-text">
-                    OFFENSIVE SECURITY <span className="scr-badge-divider">/</span> CODE SECURITY
+                    Offensive security <span className="scr-badge-divider">/</span> Code security
                   </span>
                 </div>
             <h1 className="scr-hero-title">
               <span className="scr-text-gradient">
-                SECURE APPLICATION CODE <br />
-                &amp; SOURCE CODE REVIEW
+                Secure application code <br />
+                &amp; source code review
               </span>
             </h1>
             <p className="scr-hero-description">
@@ -268,7 +268,7 @@ const SourceCodeReview = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="scr-section-header scr-text-center">
               <p className="scr-why-eyebrow">Why CyberAries</p>
-              <h2 className="scr-section-title">Why Choose Cyberaries?</h2>
+              <h2 className="scr-section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -293,8 +293,8 @@ const SourceCodeReview = () => {
         <div className="scr-container">
           <ScrollReveal animation="fade-up">
             <h2 className="scr-difference-title">
-              THE <span className="scr-highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="scr-highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -316,7 +316,7 @@ const SourceCodeReview = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="scr-comparison-column scr-cyberaries-col">
                 <h3 className="scr-comparison-heading scr-cyberaries-heading">
-                  Cyberaries Source Code Review
+                  CyberAries Source Code Review
                 </h3>
                 <ul className="scr-comparison-list">
                   {difference.cyberaries.map((item, idx) => (

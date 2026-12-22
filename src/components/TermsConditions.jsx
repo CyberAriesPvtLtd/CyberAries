@@ -4,7 +4,6 @@ import './TermsConditions.css';
 
 const TermsConditions = () => {
   useEffect(() => {
-    document.title = "Terms of Service | CyberAries";
     window.scrollTo(0, 0);
   }, []);
 
@@ -18,7 +17,7 @@ const TermsConditions = () => {
             <span className="breadcrumb-separator-terms">/</span>
             <span className="breadcrumb-active-terms">Terms of Service</span>
           </div>
-          <span className="terms-eyebrow-red">LEGAL</span>
+          <span className="terms-eyebrow-red">Legal</span>
           <h1 className="terms-page-title">Terms of Service</h1>
           <p className="terms-page-subtitle">
             These terms set out the basis on which you may use cyberaries.com. They cover who the site is for, what you may do with our content, conduct we do not permit, the limits of the information we publish, our liability, how we handle enquiries, and the law that applies.

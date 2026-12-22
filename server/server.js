@@ -82,7 +82,16 @@ const upload = multer({
     }
 });
 
-app.use(cors());
+app.disable("x-powered-by");
+
+// The website calls this API from its own origin. Other sites are not allowed
+// to call it from a browser.
+const allowedOrigins = new Set(["https://www.cyberaries.com", "https://cyberaries.com"]);
+const isAllowedOrigin = (origin) =>
+    !origin ||
+    allowedOrigins.has(origin) ||
+    (!process.env.VERCEL && /^http:\/\/localhost(:\d+)?$/.test(origin));
+app.use(cors({ origin: (origin, done) => done(null, isAllowedOrigin(origin)) }));
 app.use(express.json({ limit: "10mb" }));
 
 // Helper function to send requests to Google Apps Script Web App
@@ -165,19 +174,9 @@ const router = express.Router();
 router.get("/health", (req, res) => {
     const hrConfig = getHREnvConfig();
     const bookingConfig = getBookingEnvConfig();
-    const hrKeysInEnv = Object.keys(process.env).filter(k =>
-        k.startsWith("HR_") || k.includes("SCRIPT") || k.includes("SHEET") || k.includes("SECRET")
-    );
     res.json({
         success: true,
         message: "CyberAries API backend is running",
-        environment: {
-            hasGoogleScriptUrl: Boolean(hrConfig.scriptUrl),
-            hasApiSecret: Boolean(hrConfig.apiSecret),
-            hasSheetId: Boolean(hrConfig.sheetId),
-            hasSubmissionsFolderId: Boolean(hrConfig.submissionsFolderId),
-            matchedEnvKeys: hrKeysInEnv
-        },
         hr: {
             hasGoogleScriptUrl: Boolean(hrConfig.scriptUrl),
             hasApiSecret: Boolean(hrConfig.apiSecret),
@@ -330,12 +329,17 @@ router.post(
 
             res.status(500).json({
                 success: false,
-                error:
-                    error.message || "Unable to process HR submission."
+                error: "Unable to process HR submission. Please try again or contact HR."
             });
         }
     }
 );
+
+const bookingUnavailable = (res) => res.status(502).json({
+    success: false,
+    code: "BOOKING_UNAVAILABLE",
+    error: "We could not confirm your booking. Please try again, or call +91 88284 95202 or email info@cyberaries.com and we will book it for you."
+});
 
 // In-memory store for local testing & instant collision checks
 const localBookedSlots = new Set();
@@ -415,15 +419,11 @@ router.get("/booking/slots", async (req, res) => {
             "3:00 pm", "3:30 pm", "4:00 pm", "4:30 pm", "5:00 pm", "5:30 pm"
         ];
 
-        const reqDateParts = date.split("-").map(Number);
-        const today = new Date();
-        const isToday =
-            today.getFullYear() === reqDateParts[0] &&
-            today.getMonth() + 1 === reqDateParts[1] &&
-            today.getDate() === reqDateParts[2];
-
-        const currentHour = today.getHours();
-        const currentMin = today.getMinutes();
+        // Slots are in India time. The server clock is UTC, so shift it before comparing.
+        const nowIst = new Date(Date.now() + 5.5 * 60 * 60 * 1000);
+        const isToday = nowIst.toISOString().slice(0, 10) === date;
+        const currentHour = nowIst.getUTCHours();
+        const currentMin = nowIst.getUTCMinutes();
 
         const availableSlots = standardSlots.filter((slotStr) => {
             // Check in-memory booked collisions
@@ -546,7 +546,7 @@ router.post("/booking/create", async (req, res) => {
                         meetingType: resolvedMeetingType,
                         name: name.trim(),
                         email: email.trim(),
-                        meetLink: scriptRes.meetLink || (resolvedMeetingType === "Video call" ? "https://meet.google.com/cyb-aries-meet" : ""),
+                        meetLink: scriptRes.meetLink || "",
                         status: "confirmed",
                         message: "Your consultation has been booked successfully in Google Calendar."
                     });
@@ -558,13 +558,21 @@ router.post("/booking/create", async (req, res) => {
                         error: scriptRes.error || "The selected time slot is already booked. Please choose another time."
                     });
                 }
-                console.warn("[Booking Backend] AppsScript booking returned error, using fallback confirmation:", scriptRes);
+                console.error("[Booking Backend] Apps Script did not create the booking:", scriptRes);
             } catch (scriptErr) {
-                console.warn("[Booking Backend] Error sending booking to Apps Script, using fallback confirmation:", scriptErr.message);
+                console.error("[Booking Backend] Could not reach Apps Script:", scriptErr.message);
             }
+            // The calendar event was not created, so do not tell the visitor it was.
+            return bookingUnavailable(res);
         }
 
-        // 4. Standalone / Test environment booking confirmation
+        // Production without calendar credentials must fail loudly, not pretend.
+        if (process.env.VERCEL_ENV === "production" || process.env.NODE_ENV === "production") {
+            console.error("[Booking Backend] BOOKING_GOOGLE_SCRIPT_URL or BOOKING_API_SECRET is missing.");
+            return bookingUnavailable(res);
+        }
+
+        // 4. Local development and test only
         localBookedSlots.add(slotKey);
         const bookingId = `CYB-${Date.now()}-${Math.floor(Math.random() * 1000)}`;
         const simulatedMeetLink = resolvedMeetingType === "Video call" ? `https://meet.google.com/cyb-${Math.random().toString(36).substring(2, 6)}-${Math.random().toString(36).substring(2, 5)}` : "";
@@ -597,6 +605,10 @@ router.post("/booking/create", async (req, res) => {
 // GOOGLE CONNECTION TEST (HR)
 // --------------------------------------------------
 router.get("/test-google", async (req, res) => {
+    // Writes a dummy record to the HR sheet, so it must never be public.
+    if (process.env.VERCEL || process.env.NODE_ENV === "production") {
+        return res.status(404).json({ success: false, error: "Not found." });
+    }
     try {
         const config = getHREnvConfig();
         if (!config.scriptUrl || !config.apiSecret) {

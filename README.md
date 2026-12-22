@@ -34,7 +34,7 @@ We provide comprehensive security assessment, vulnerability management, complian
 
 ### 🏆 Key Highlights
 
-- ✓ **350+ Enterprise Clients** across BFSI, Healthcare, Manufacturing, and IT
+- ✓ **100+ Enterprise Clients** across BFSI, Healthcare, Manufacturing, and IT
 - ✓ **Comprehensive Security Services** - VAPT, Compliance, Advisory, and Incident Response
 - ✓ **24/7 Security Operations** with rapid incident response capabilities
 - ✓ **Forensics-First Approach** to threat detection and analysis
@@ -247,7 +247,7 @@ Security compliance for payment service providers:
 ## ⭐ Why Choose CyberAries?
 
 ### ✓ Proven Expertise
-**350+ successful engagements** across diverse industries with measurable security improvements and risk reduction.
+**100+ successful engagements** across diverse industries with measurable security improvements and risk reduction.
 
 ### ✓ Forensics-Driven Approach
 Our unique **4D methodology** (Deconstruct, Decipher, Develop, Disseminate) ensures thorough analysis and actionable intelligence.
@@ -288,7 +288,7 @@ Share insights, strengthen security posture, and educate teams to ensure continu
 
 **📍 Head Office**  
 Hiranandani Business Park  
-Powai, Mumbai - 400071  
+Powai, Mumbai 400072  
 India
 
 **💼 Get In Touch**  
@@ -324,3 +324,7 @@ Whether you need a comprehensive security assessment, compliance audit, or incid
 [![Blog](https://img.shields.io/badge/📝_Blog-Medium-12100E?style=for-the-badge&logo=medium)](https://medium.com/@cyberaries)
 
 </div>
+
+## Vercel preset
+
+The site is built with Create React App, but `vercel.json` sets `framework` to `vite` on purpose. Vercel's Create React App preset (which it also picks when `framework` is `null`) sends every unknown URL to the home page with a 200 status. The `vite` preset does not, so unknown URLs get `404.html` with a real 404. The build command and output folder are set explicitly and are not affected.

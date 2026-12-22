@@ -92,9 +92,9 @@ const whyChooseItems = [
     icon: <Shield size={30} strokeWidth={1.75} />,
   },
   {
-    title: 'Partnered with CERT In Empanelled',
+    title: 'CERT-In Empanelled Partner',
     description:
-      'Government recognized security firm with a proven track record across BFSI, government, and enterprise sectors.',
+      'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
     icon: <Award size={30} strokeWidth={1.75} />,
   },
   {
@@ -136,24 +136,24 @@ const CtaIconGraphic = () => (
   >
     <defs>
       <radialGradient id="nadCtaGlow" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="#ff2d2d" stopOpacity="0.35" />
-        <stop offset="100%" stopColor="#ff2d2d" stopOpacity="0" />
+        <stop offset="0%" stopColor="#e0132c" stopOpacity="0.35" />
+        <stop offset="100%" stopColor="#e0132c" stopOpacity="0" />
       </radialGradient>
     </defs>
     <circle cx="100" cy="100" r="95" fill="url(#nadCtaGlow)" />
-    <circle cx="100" cy="100" r="85" fill="none" stroke="#C1121F" strokeWidth="1" opacity="0.35" />
-    <circle cx="100" cy="100" r="65" fill="none" stroke="#C1121F" strokeWidth="1" opacity="0.45" />
-    <circle cx="100" cy="100" r="45" fill="none" stroke="#C1121F" strokeWidth="1.2" opacity="0.6" />
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#e0132c" strokeWidth="1" opacity="0.35" />
+    <circle cx="100" cy="100" r="65" fill="none" stroke="#e0132c" strokeWidth="1" opacity="0.45" />
+    <circle cx="100" cy="100" r="45" fill="none" stroke="#e0132c" strokeWidth="1.2" opacity="0.6" />
     <g transform="translate(100,100)">
       <path
         d="M0 -26 l22 8 v20 c0 15 -11 24 -22 29 c-11 -5 -22 -14 -22 -29 v-20z"
         fill="none"
-        stroke="#ff5555"
+        stroke="#ff6a7a"
         strokeWidth="2"
       />
-      <rect x="-8" y="-2" width="16" height="13" rx="2" fill="none" stroke="#ff5555" strokeWidth="2" />
-      <path d="M-5 -2 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#ff5555" strokeWidth="2" />
-      <circle cx="0" cy="4" r="1.6" fill="#ff5555" />
+      <rect x="-8" y="-2" width="16" height="13" rx="2" fill="none" stroke="#ff6a7a" strokeWidth="2" />
+      <path d="M-5 -2 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#ff6a7a" strokeWidth="2" />
+      <circle cx="0" cy="4" r="1.6" fill="#ff6a7a" />
     </g>
   </svg>
 );
@@ -182,13 +182,13 @@ const NetworkArchitectureDesign = () => {
             <div className="nad-hero-badge">
                   <Landmark size={14} className="nad-badge-icon" />
                   <span className="nad-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="nad-badge-divider">/</span> IT INFRASTRUCTURE
+                    Infrastructure & cloud <span className="nad-badge-divider">/</span> IT infrastructure
                   </span>
                 </div>
             <h1 className="nad-hero-title">
               <span className="nad-text-gradient">
-                NETWORK ARCHITECTURE <br />
-                DESIGN &amp; SECURITY
+                Network architecture <br />
+                design &amp; security
               </span>
             </h1>
             <p className="nad-hero-description">
@@ -343,7 +343,7 @@ const NetworkArchitectureDesign = () => {
         <div className="nad-container">
           <ScrollReveal animation="fade-up">
             <h2 className="nad-difference-title">
-              THE <span className="nad-highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="nad-highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="nad-comparison-grid">

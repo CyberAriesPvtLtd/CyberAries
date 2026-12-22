@@ -128,14 +128,14 @@ const GDPRCompliance = () => {
                                 <div className="gdpr-hero-badge">
                   <Landmark size={14} className="gdpr-badge-icon" />
                   <span className="gdpr-badge-text">
-                    DATA PRIVACY <span className="gdpr-badge-divider">/</span> GLOBAL PRIVACY LAWS
+                    Data privacy <span className="gdpr-badge-divider">/</span> Global privacy laws
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="gdpr-hero-title">
-                                    <span className="gdpr-grad">GDPR COMPLIANCE & DATA PROTECTION</span>
+                                    <span className="gdpr-grad">GDPR compliance & data protection</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const GDPRCompliance = () => {
                     <ScrollReveal direction="up">
                         <div className="gdpr-hdr">
                             <p className="gdpr-eyebrow-red">Our Difference</p>
-                            <h2 className="gdpr-diff-title">THE <span className="gdpr-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="gdpr-diff-title">The <span className="gdpr-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="gdpr-diff-grid">

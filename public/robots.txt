@@ -1,30 +1,10 @@
-# https://www.robotstxt.org/robotstxt.html
+# CyberAries, https://www.cyberaries.com
+# Search engines and AI assistants may crawl and cite every public page.
+# Pages that should stay out of search carry a noindex tag instead of being
+# blocked here, because a blocked page's noindex tag is never seen.
+
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# Block temporary / utility pages
-Disallow: /comingsoon
-Disallow: /resources/survey/
-Disallow: /company/*
-Disallow: /services/*
-
-# Allow important main sections explicitly
-Allow: /services/web-app-security
-Allow: /services/mobile-app-security
-Allow: /services/api-security
-Allow: /services/sast-dast
-Allow: /services/source-code-review
-Allow: /services/red-teaming
-Allow: /services/vulnerability-assessment
-Allow: /services/network-security
-Allow: /services/wireless-security
-Allow: /services/compliance/
-Allow: /services/privacy/
-Allow: /services/regulatory/
-
-Allow: /industries/
-Allow: /about
-Allow: /contact
-Allow: /
-
-Sitemap:https://cyberaries.com/sitemap.xml
+Sitemap: https://www.cyberaries.com/sitemap.xml

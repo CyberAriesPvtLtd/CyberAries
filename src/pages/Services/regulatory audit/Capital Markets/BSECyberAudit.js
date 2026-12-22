@@ -6,6 +6,7 @@ import ctaBgImage from '../../../../images/cta/cta-background.webp';
 /* eslint-disable no-unused-vars */
 import { Shield, Lock, FileText, CheckCircle, Settings, BarChart3, Users, Globe, Database, Bell, Eye, Award, Handshake, RefreshCw, FileCheck, UserCheck, Network, Server, TrendingUp, Activity, Clipboard, Search, Target, Zap, Clock, ChevronDown, ChevronRight, Star, Phone, Mail, Calendar, DollarSign, Check, X, ArrowRight, Landmark } from 'lucide-react';
 /* eslint-enable no-unused-vars */
+import { faqsByPath } from '../../../../data/faqs';
 import './BSECyberAudit.css';
 
 const BSECyberAudit = () => {
@@ -20,7 +21,7 @@ const BSECyberAudit = () => {
 
   // Animate hero stats counter
   useEffect(() => {
-    const targets = [500, 98, 10, 100];
+    const targets = [500, 99, 10, 100];
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting && !statsAnimated.current) {
@@ -49,16 +50,16 @@ const BSECyberAudit = () => {
 
   const stats = [
     { number: 500, suffix: "+", label: "Audits Completed" },
-    { number: 98, suffix: "%", label: "Success Rate" },
+    { number: 99, suffix: "%", label: "Client Retention" },
     { number: 10, suffix: "+", label: "Years Experience" },
-    { number: 100, suffix: "%", label: "Compliance Score" }
+    { number: 100, suffix: "+", label: "Clients" }
   ];
 
   const trustItems = [
     {
       icon: <Shield size={32} />,
-      text: "ISO Accredited",
-      desc: "Our audit processes follow ISO 27001 global standards. Every assessment is conducted under certified, internationally recognised security frameworks."
+      text: "ISO/IEC 27001:2022 Certified",
+      desc: "CyberAries is ISO/IEC 27001:2022 certified, so your audit data is handled under a certified information security management system."
     },
     {
       icon: <Users size={32} />,
@@ -117,18 +118,11 @@ const BSECyberAudit = () => {
     { num: 4, icon: <Target size={20} />, title: "Penetration Testing", desc: "Controlled real-world attacks are simulated against your trading platforms and critical infrastructure. Exploitable vulnerabilities are safely demonstrated and documented with evidence." },
     { num: 5, icon: <BarChart3 size={20} />, title: "Gap Analysis", desc: "All assessment findings are mapped against the BSE cyber security framework to identify every compliance gap. Each gap is rated by severity and linked to the relevant regulatory requirement." },
     { num: 6, icon: <FileCheck size={20} />, title: "Report Delivery", desc: "You receive a comprehensive audit report containing executive summary, technical findings, and a compliance matrix. All evidence is packaged to support BSE inspection readiness." },
-    { num: 7, icon: <Handshake size={20} />, title: "Remediation Support", desc: "Our team provides hands-on implementation guidance to help your team close identified gaps. We review remediation progress and validate that controls are correctly implemented." },
-    { num: 8, icon: <CheckCircle size={20} />, title: "Final Validation", desc: "A closure assessment confirms that all critical findings have been successfully remediated. You receive a final compliance sign-off letter to present during BSE regulatory inspections." }
+    { num: 7, icon: <Handshake size={20} />, title: "Remediation Guidance", desc: "We explain each finding and what to fix first. Your team makes the changes, and we check that the fixes work. This keeps the audit independent." },
+    { num: 8, icon: <CheckCircle size={20} />, title: "Final Validation", desc: "A closure assessment confirms that all critical findings have been successfully remediated. You receive a closure report to present during BSE regulatory inspections." }
   ];
 
-  const faqs = [
-    { q: "How long does a BSE audit take?", a: "Typically 2-3 weeks depending on organization size and complexity. We work with your schedule to minimize disruption." },
-    { q: "What's included in the audit cost?", a: "Complete technical assessment, documentation review, penetration testing, gap analysis, detailed reports, and remediation guidance." },
-    { q: "Do you provide remediation support?", a: "Yes! Our Professional and Enterprise packages include hands-on remediation support and implementation guidance." },
-    { q: "How often should we conduct BSE audits?", a: "BSE requires annual audits. We recommend quarterly assessments to maintain continuous compliance." },
-    { q: "Can you help with SEBI compliance too?", a: "Absolutely! Our audits cover both BSE and SEBI requirements comprehensively." },
-    { q: "What deliverables do we receive?", a: "Executive summary, technical report, compliance matrix, gap analysis, and prioritized action plan." }
-  ];
+  const faqs = faqsByPath['/services/regulatory/bse-cyber-audit'];
 
   const testimonials = [
     { name: "Rajesh Kumar", role: "Compliance Head", company: "Leading Stock Broker", rating: 5, text: "CyberAries helped us achieve 100% BSE compliance. Their team is professional and thorough." },
@@ -157,15 +151,16 @@ const BSECyberAudit = () => {
               <div className="bse-hero-badge">
                   <Landmark size={14} className="bse-badge-icon" />
                   <span className="bse-badge-text">
-                    CAPITAL MARKETS <span className="bse-badge-divider">/</span> REGULATORY AUDIT
+                    Capital markets <span className="bse-badge-divider">/</span> Regulatory audit
                   </span>
                 </div>
               <h1 className="bse-hero-title">
-                <span className="bse-text-gradient">BSE Cyber Security<br />Audit Services</span>
+                <span className="bse-text-gradient">BSE Cyber Security{' '}<br />Audit Services</span>
               </h1>
               <p className="bse-hero-desc">
                 Comprehensive compliance assessment for BSE trading members ensuring
-                adherence to SEBI and BSE cyber security requirements.
+                adherence to SEBI and BSE cyber security requirements. CyberAries is a
+                registered system auditor for BSE, NSE, MCX, CDSL and NSDL.
               </p>
               <div className="bse-hero-actions">
                 <button className="bse-btn-primary" onClick={() => navigate('/contact')}>
@@ -394,7 +389,7 @@ const BSECyberAudit = () => {
         <div className="container">
           <ScrollReveal direction="up" triggerOnce={false}>
             <h2 className="bse-difference-title">
-              THE <span className="bse-difference-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="bse-difference-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 
@@ -407,7 +402,7 @@ const BSECyberAudit = () => {
                   {[
                     "Generic checklists not tailored to BSE requirements",
                     "Limited testing scope and depth",
-                    "Report only — no implementation support",
+                    "Report only, with no explanation or retest",
                     "Annual audit without continuous monitoring",
                     "Limited understanding of SEBI/BSE regulatory expectations",
                     "Leaves firms unprepared for BSE inspections"
@@ -430,7 +425,7 @@ const BSECyberAudit = () => {
                   {[
                     "BSE specific framework aligned with SEBI circulars",
                     "Comprehensive VAPT across all critical systems",
-                    "Hands-on remediation support and knowledge transfer",
+                    "Clear remediation guidance and a check after fixes",
                     "Continuous compliance monitoring and improvement",
                     "Deep BSE regulatory expertise and audit experience",
                     "Inspection-ready documentation and evidence management"

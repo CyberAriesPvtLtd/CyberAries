@@ -2,10 +2,10 @@
 
 .hr-page {
     min-height: 100vh;
-    background: #f7f5ef;
-    color: #17232b;
+    background: #f7f1f1;
+    color: #170c0e;
     padding: 70px 6%;
-    font-family: 'Lexend', 'Segoe UI', system-ui, sans-serif;
+    font-family: Archivo, 'Segoe UI', system-ui, sans-serif;
 }
 
 .hr-header {
@@ -29,7 +29,7 @@
 .hr-brand-text {
     font-size: 20px;
     font-weight: 700;
-    letter-spacing: 0.5px;
+    letter-spacing: 0;
 }
 
 .brand-cyber {
@@ -37,16 +37,16 @@
 }
 
 .brand-aries {
-    color: #C1121F;
+    color: #e0132c;
 }
 
 .brand-divider {
-    color: #778187;
+    color: #5a4a4d;
     margin: 0 8px;
 }
 
 .brand-hr {
-    color: #778187;
+    color: #5a4a4d;
     font-weight: 500;
 }
 
@@ -54,8 +54,8 @@
     display: inline-block;
     font-size: 12px;
     font-weight: 700;
-    letter-spacing: 2px;
-    color: #C1121F;
+    letter-spacing: 0;
+    color: #e0132c;
     margin-bottom: 14px;
 }
 
@@ -68,7 +68,7 @@
 
 .hr-header>p {
     max-width: 720px;
-    color: #637078;
+    color: #5a4a4d;
     line-height: 1.7;
 }
 
@@ -77,21 +77,21 @@
     gap: 5px;
     margin-top: 25px;
     padding: 5px;
-    border: 1px solid #d9dedb;
-    border-radius: 14px;
+    border: 1px solid #e2d5d6;
+    border-radius: 3px;
     background: #fff;
 }
 
 .hr-record-switch label {
     cursor: pointer;
     padding: 11px 22px;
-    border-radius: 10px;
+    border-radius: 3px;
     font-size: 14px;
     transition: 0.2s ease;
 }
 
 .hr-record-switch label.active {
-    background: #17232b;
+    background: #170c0e;
     color: #fff;
 }
 
@@ -106,8 +106,8 @@
 
 .hr-section {
     background: #fff;
-    border: 1px solid #e1e3df;
-    border-radius: 22px;
+    border: 1px solid #e2d5d6;
+    border-radius: 3px;
     padding: 32px;
     margin-bottom: 22px;
 }
@@ -126,8 +126,8 @@
     display: grid;
     place-items: center;
     border-radius: 50%;
-    background: rgba(193, 18, 31, 0.08);
-    color: #C1121F;
+    background: rgba(224, 19, 44, 0.08);
+    color: #e0132c;
     font-size: 12px;
     font-weight: 700;
 }
@@ -139,7 +139,7 @@
 
 .hr-section-heading p {
     margin: 0;
-    color: #778187;
+    color: #5a4a4d;
     font-size: 14px;
 }
 
@@ -159,11 +159,11 @@
 .hr-field>span {
     font-size: 13px;
     font-weight: 600;
-    color: #344149;
+    color: #5a4a4d;
 }
 
 .hr-required-asterisk {
-    color: #C1121F;
+    color: #e0132c;
     margin-left: 2px;
     font-weight: bold;
 }
@@ -173,11 +173,11 @@
 .hr-field select {
     width: 100%;
     box-sizing: border-box;
-    border: 1px solid #d9dfdc;
-    border-radius: 11px;
+    border: 1px solid #e2d5d6;
+    border-radius: 3px;
     padding: 13px 14px;
-    background: #fbfbf9;
-    color: #17232b;
+    background: #f7f1f1;
+    color: #170c0e;
     font: inherit;
     outline: none;
     transition: border-color 0.2s, box-shadow 0.2s;
@@ -190,8 +190,8 @@
 .hr-field input:focus,
 .hr-field textarea:focus,
 .hr-field select:focus {
-    border-color: #C1121F;
-    box-shadow: 0 0 0 3px rgba(193, 18, 31, 0.08);
+    border-color: #e0132c;
+    box-shadow: 0 0 0 3px rgba(224, 19, 44, 0.08);
 }
 
 .hr-subheading {
@@ -206,8 +206,8 @@
     gap: 18px;
     margin-bottom: 25px;
     padding: 16px;
-    border-radius: 12px;
-    background: #f7f8f6;
+    border-radius: 3px;
+    background: #f7f1f1;
     font-size: 14px;
 }
 
@@ -229,10 +229,10 @@
 }
 
 .hr-file {
-    border: 1px dashed #cdd6d2;
-    border-radius: 14px;
+    border: 1px dashed #e2d5d6;
+    border-radius: 3px;
     padding: 18px;
-    background: #fbfbf9;
+    background: #f7f1f1;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -267,14 +267,14 @@
     justify-content: space-between;
     gap: 12px;
     background: #fff;
-    border: 1px solid #e1e3df;
+    border: 1px solid #e2d5d6;
     padding: 8px 12px;
-    border-radius: 8px;
+    border-radius: 3px;
 }
 
 .hr-file-name {
     font-size: 12px;
-    color: #344149;
+    color: #5a4a4d;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -298,21 +298,21 @@
 }
 
 .hr-file-btn.view {
-    color: #C1121F;
-    background: rgba(193, 18, 31, 0.06);
+    color: #e0132c;
+    background: rgba(224, 19, 44, 0.06);
 }
 
 .hr-file-btn.view:hover {
-    background: rgba(193, 18, 31, 0.12);
+    background: rgba(224, 19, 44, 0.12);
 }
 
 .hr-file-btn.delete {
-    color: #cc3333;
-    background: rgba(204, 51, 51, 0.06);
+    color: #e0132c;
+    background: rgba(224, 19, 44, 0.06);
 }
 
 .hr-file-btn.delete:hover {
-    background: rgba(204, 51, 51, 0.12);
+    background: rgba(224, 19, 44, 0.12);
 }
 
 .hr-consents {
@@ -326,8 +326,8 @@
     align-items: flex-start;
     gap: 12px;
     padding: 15px;
-    border-radius: 12px;
-    background: #f7f8f6;
+    border-radius: 3px;
+    background: #f7f1f1;
     font-size: 13px;
     line-height: 1.6;
     cursor: pointer;
@@ -335,7 +335,7 @@
 
 .hr-checkbox input {
     margin-top: 4px;
-    accent-color: #C1121F;
+    accent-color: #e0132c;
 }
 
 .hr-submit {
@@ -345,9 +345,9 @@
 
 .hr-submit button {
     border: 0;
-    border-radius: 12px;
+    border-radius: 3px;
     padding: 15px 30px;
-    background: #C1121F;
+    background: #e0132c;
     color: #fff;
     font: inherit;
     font-weight: 700;
@@ -357,7 +357,7 @@
 
 .hr-submit button:hover {
     transform: translateY(-2px);
-    background: #a00f19;
+    background: #e0132c;
 }
 
 .hr-submit button:disabled {
@@ -368,16 +368,16 @@
 
 .hr-submit p {
     margin-top: 13px;
-    color: #7a8388;
+    color: #8c7679;
     font-size: 12px;
 }
 
 .hr-error {
     margin: 20px 0;
     padding: 14px;
-    border-radius: 10px;
-    background: #fff0f0;
-    color: #a33;
+    border-radius: 3px;
+    background: #f7f1f1;
+    color: #e0132c;
     font-size: 13px;
 }
 
@@ -388,8 +388,8 @@
     text-align: center;
     padding: 60px 30px;
     background: #fff;
-    border: 1px solid #e1e3df;
-    border-radius: 25px;
+    border: 1px solid #e2d5d6;
+    border-radius: 3px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -411,7 +411,7 @@
 }
 
 .hr-success p {
-    color: #68737a;
+    color: #5a4a4d;
     line-height: 1.7;
     margin: 0 0 12px;
 }
@@ -439,13 +439,13 @@
 
 .hr-preview-modal-content {
     background: #fff;
-    border-radius: 16px;
+    border-radius: 3px;
     max-width: 850px;
     width: 100%;
     max-height: 90vh;
     display: flex;
     flex-direction: column;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    box-shadow: none;
     overflow: hidden;
 }
 
@@ -454,13 +454,13 @@
     align-items: center;
     justify-content: space-between;
     padding: 16px 24px;
-    border-bottom: 1px solid #e1e3df;
+    border-bottom: 1px solid #e2d5d6;
 }
 
 .hr-preview-modal-title {
     font-weight: 600;
     font-size: 16px;
-    color: #17232b;
+    color: #170c0e;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -472,14 +472,14 @@
     border: none;
     font-size: 28px;
     line-height: 1;
-    color: #778187;
+    color: #5a4a4d;
     cursor: pointer;
     padding: 0;
     transition: color 0.2s;
 }
 
 .hr-preview-modal-close:hover {
-    color: #17232b;
+    color: #170c0e;
 }
 
 .hr-preview-modal-body {
@@ -488,7 +488,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #fbfbf9;
+    background: #f7f1f1;
     min-height: 300px;
 }
 
@@ -496,16 +496,16 @@
     max-width: 100%;
     max-height: 60vh;
     object-fit: contain;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 3px;
+    box-shadow: none;
 }
 
 .hr-preview-pdf {
     width: 100%;
     height: 65vh;
     border: none;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 3px;
+    box-shadow: none;
 }
 
 .hr-preview-fallback {
@@ -515,23 +515,23 @@
 
 .hr-preview-fallback p {
     margin-bottom: 16px;
-    color: #637078;
+    color: #5a4a4d;
 }
 
 .hr-preview-download-btn {
     display: inline-block;
-    background: #C1121F;
+    background: #e0132c;
     color: #fff;
     text-decoration: none;
     padding: 10px 20px;
-    border-radius: 8px;
+    border-radius: 3px;
     font-weight: 600;
     font-size: 14px;
     transition: background-color 0.2s;
 }
 
 .hr-preview-download-btn:hover {
-    background: #a00f19;
+    background: #e0132c;
 }
 
 @media (max-width: 700px) {
@@ -541,7 +541,7 @@
 
     .hr-section {
         padding: 22px;
-        border-radius: 17px;
+        border-radius: 3px;
     }
 
     .hr-grid,
@@ -582,8 +582,8 @@
 /* Code of Conduct Section */
 .hr-code-of-conduct-section {
     background: #fff;
-    border: 1px solid #e1e3df;
-    border-radius: 22px;
+    border: 1px solid #e2d5d6;
+    border-radius: 3px;
     padding: 32px;
     margin-bottom: 22px;
 }
@@ -591,17 +591,17 @@
 .hr-code-of-conduct-text {
     font-size: 14px;
     line-height: 1.6;
-    color: #637078;
+    color: #5a4a4d;
     margin-bottom: 20px;
 }
 
 .hr-code-of-conduct-link {
-    color: #C1121F;
+    color: #e0132c;
     font-weight: 600;
     text-decoration: underline;
     transition: color 0.2s ease;
 }
 
 .hr-code-of-conduct-link:hover {
-    color: #a00f19;
-}
+    color: #e0132c;
+}

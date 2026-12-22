@@ -90,8 +90,8 @@ const ContainerK8sSecurity = () => {
       icon: <Box size={30} strokeWidth={1.75} />
     },
     {
-      title: "Partnered with CERT In Empanelled",
-      description: "Government recognized for advanced security auditing and penetration testing.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={30} strokeWidth={1.75} />
     },
     {
@@ -142,13 +142,13 @@ const ContainerK8sSecurity = () => {
             <div className="k8s-hero-badge">
                   <Landmark size={14} className="k8s-badge-icon" />
                   <span className="k8s-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="k8s-badge-divider">/</span> CLOUD SECURITY
+                    Infrastructure & cloud <span className="k8s-badge-divider">/</span> Cloud security
                   </span>
                 </div>
             <h1 className="k8s-hero-title">
               <span className="k8s-text-gradient">
-                CONTAINER &amp; KUBERNETES SECURITY <br />
-                &amp; SECURE ORCHESTRATION
+                Container &amp; Kubernetes security <br />
+                &amp; secure orchestration
               </span>
             </h1>
             <p className="k8s-hero-description">
@@ -181,13 +181,13 @@ const ContainerK8sSecurity = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="k8s-overview-content">
                 <p className="k8s-overview-text">
-                  At <strong>Cyberaries</strong>, we conduct thorough <strong>container and Kubernetes security assessments</strong>{' '}
+                  At <strong>CyberAries</strong>, we conduct thorough <strong>container and Kubernetes security assessments</strong>{' '}
                   to identify and remediate vulnerabilities, misconfigurations, and security gaps across your cloud-native infrastructure.
                   Our approach combines automated scanning with expert manual validation for comprehensive security coverage.
                 </p>
                 <p className="k8s-overview-text">
                   We help organizations achieve <strong>secure, compliant, and well architected container environments</strong>{' '}
-                  aligned with CIS benchmarks and industry best practices. <strong>Cyberaries</strong> delivers detailed reporting,
+                  aligned with CIS benchmarks and industry best practices. <strong>CyberAries</strong> delivers detailed reporting,
                   DevSecOps guidance, and ongoing advisory support for continuous security improvement.
                 </p>
               </div>
@@ -271,7 +271,7 @@ const ContainerK8sSecurity = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="k8s-section-header k8s-text-center">
               <p className="k8s-why-eyebrow">Why CyberAries</p>
-              <h2 className="k8s-section-title">Why Choose Cyberaries?</h2>
+              <h2 className="k8s-section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -296,8 +296,8 @@ const ContainerK8sSecurity = () => {
         <div className="k8s-container">
           <ScrollReveal animation="fade-up">
             <h2 className="k8s-difference-title">
-              THE <span className="k8s-highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="k8s-highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -319,7 +319,7 @@ const ContainerK8sSecurity = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="k8s-comparison-column k8s-cyberaries-col">
                 <h3 className="k8s-comparison-heading k8s-cyberaries-heading">
-                  Cyberaries Container &amp; K8s Security
+                  CyberAries Container &amp; K8s Security
                 </h3>
                 <ul className="k8s-comparison-list">
                   {difference.cyberaries.map((item, idx) => (

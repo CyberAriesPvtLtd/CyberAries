@@ -48,7 +48,7 @@ const approach = [
     { icon: <Lock size={40} />, title: 'Negotiation (if required)', desc: 'If payment is being considered, manage negotiation with the threat actor — reducing demand, verifying decryptor capability, ensuring OFAC compliance, and managing cryptocurrency payment logistics.' },
     { icon: <RefreshCw size={40} />, title: 'System Rebuild & Recovery Execution', desc: 'Structured recovery from clean backups or forensic rebuilds prioritised by business criticality. Decryption testing before full scale restoration where applicable.' },
     { icon: <Globe size={40} />, title: 'Data Exfiltration Impact Assessment', desc: 'Assess the scope of exfiltrated data categories, volumes, data subjects to determine regulatory notification timelines and manage dark web monitoring for leaked data.' },
-    { icon: <Shield size={40} />, title: 'Regulatory Notification Management', desc: 'Coordinate CERT In, GDPR, RBI, SEBI, and applicable state breach notifications drafting notification content, managing supervisory authority communications, and meeting statutory deadlines.' },
+    { icon: <Shield size={40} />, title: 'Regulatory Notification Management', desc: 'Coordinate CERT-In, GDPR, RBI, SEBI, and applicable state breach notifications drafting notification content, managing supervisory authority communications, and meeting statutory deadlines.' },
     { icon: <Settings size={40} />, title: 'Root Cause Remediation', desc: 'Remediate the initial access vector and all identified attacker footholds — closing the vulnerability that enabled the attack and eliminating all persistence mechanisms before bringing systems online.' },
     { icon: <FileCheck size={40} />, title: 'Post Recovery Security Hardening', desc: 'Deploy enhanced security controls MFA, PAM, EDR, network segmentation, backup isolation and conduct a post incident security review to prevent recurrence.' },
 ];
@@ -95,7 +95,7 @@ const ca = [
 const deliverables = [
     { icon: <Clock size={36} />, title: 'Emergency Response', items: ['Incident Scoping & Triage Report', 'Containment Advisory & Execution', 'Threat Actor Intelligence Brief', 'Ransomware Variant & TTPs Identification'] },
     { icon: <Database size={36} />, title: 'Recovery', items: ['Backup Integrity Assessment Report', 'Recovery Strategy & Timeline Plan', 'System Restoration & Rebuild Execution', 'Decryptor Testing & Validation'] },
-    { icon: <Globe size={36} />, title: 'Legal & Regulatory', items: ['Data Exfiltration Impact Assessment', 'CERT In & Regulatory Notification Drafts', 'Dark Web Monitoring Report', 'Post Incident Legal Support'] },
+    { icon: <Globe size={36} />, title: 'Legal & Regulatory', items: ['Data Exfiltration Impact Assessment', 'CERT-In & Regulatory Notification Drafts', 'Dark Web Monitoring Report', 'Post Incident Legal Support'] },
     { icon: <Shield size={36} />, title: 'Post Recovery', items: ['Root Cause & Forensic Investigation Report', 'Persistence Clearance Verification', 'Security Hardening Implementation', 'Post Incident Security Review Report'] },
 ];
 
@@ -144,14 +144,14 @@ const RansomwareRecovery = () => {
                                 <div className="rr-hero-badge">
                   <Landmark size={14} className="rr-badge-icon" />
                   <span className="rr-badge-text">
-                    STRATEGIC CONSULTING <span className="rr-badge-divider">/</span> FORENSICS & RECOVERY
+                    Strategic consulting <span className="rr-badge-divider">/</span> Forensics & recovery
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="rr-hero-title">
-                                    <span className="rr-grad">RANSOMWARE RECOVERY <br /> &amp; INCIDENT RESPONSE</span>
+                                    <span className="rr-grad">Ransomware recovery <br /> &amp; incident response</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -160,7 +160,7 @@ const RansomwareRecovery = () => {
                                     Recover from ransomware attacks with speed, security, and confidence. We provide end to end crisis containment and systems restoration, ensuring no dormant threat actor persistence or malware remains. Our rapid response team deploys instantly to isolate affected hosts, assess backup integrity, and secure critical data environments.
                                 </p>
                                 <p className="rr-hero-description">
-                                    By combining clean backup restoration or forensic rebuilds with negotiation support and regulatory breach notifications (such as CERT In compliance), we help you minimize business downtime and return to safe operations.
+                                    By combining clean backup restoration or forensic rebuilds with negotiation support and regulatory breach notifications (such as CERT-In compliance), we help you minimize business downtime and return to safe operations.
                                 </p>
                             </ScrollReveal>
 
@@ -337,7 +337,7 @@ const RansomwareRecovery = () => {
                     <ScrollReveal direction="up">
                         <div className="rr-hdr">
                             <p className="rr-eyebrow-red">Our Difference</p>
-                            <h2 className="rr-diff-title">THE <span className="rr-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="rr-diff-title">The <span className="rr-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="rr-diff-grid">

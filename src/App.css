@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap');
 * {
   margin: 0;
   padding: 0;
@@ -7,18 +6,18 @@
 }
 
 :root {
-  --bg-soft-white: #FAFAF7;
+  --bg-soft-white: #f7f1f1;
   --bg-pure-white: #FFFFFF;
-  --text-jet-black: #0F0F0F;
-  --text-charcoal: #232B2B;
-  --text-graphite: #6B666B;
-  --accent-corporate-red: #D12838;
-  --accent-dark-crimson: #0B0D18;
-  --ui-light-ash: #E5E5E5;
+  --text-jet-black: #0d0708;
+  --text-charcoal: #1c0f11;
+  --text-graphite: #5a4a4d;
+  --accent-corporate-red: #e0132c;
+  --accent-dark-crimson: #0d0708;
+  --ui-light-ash: #e2d5d6;
 }
 
 body {
-  font-family: 'Lexend',sans-serif,'Segoe UI', Tahoma, Geneva, Verdana;
+  font-family: Archivo,sans-serif,'Segoe UI', Tahoma, Geneva, Verdana;
   background: var(--bg-soft-white);
   color: var(--text-jet-black);
   line-height: 1.6;

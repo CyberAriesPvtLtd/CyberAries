@@ -10,26 +10,26 @@
    ========================================== */
 
 .network-security-page {
-  --bg-soft-white: #FAFAF7;
+  --bg-soft-white: #f7f1f1;
   --bg-soft-panel: #ffffff;
-  --text-jet-black: #0F0F0F;
-  --heading-crimson: #0B0D18;
-  --accent-corporate-red: #C1121F;
-  --accent-blush-red: #F4C7C9;
-  --border-soft: #E5E5E5;
-  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --text-jet-black: #0d0708;
+  --heading-crimson: #0d0708;
+  --accent-corporate-red: #e0132c;
+  --accent-blush-red: #f3dadd;
+  --border-soft: #e2d5d6;
+  --shadow-soft: none;
   --spacing-sm: 0.75rem;
   --spacing-md: 1rem;
   --spacing-lg: 1.5rem;
   --spacing-xl: 2rem;
   --spacing-2xl: 3rem;
-  --radius-lg: 12px;
+  --radius-lg: 3px;
   --transition-normal: all 0.3s ease;
 
   /* Dark theme tokens */
-  --dark-1: #08090D;
-  --dark-2: #0D0F14;
-  --dark-3: #15171D;
+  --dark-1: #0d0708;
+  --dark-2: #0d0708;
+  --dark-3: #170c0e;
 
   background: var(--bg-soft-white);
   color: var(--text-jet-black);
@@ -77,7 +77,7 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to right, rgba(8, 9, 13, 0.92) 0%, rgba(8, 9, 13, 0.75) 45%, rgba(8, 9, 13, 0.25) 75%, transparent 100%);
+    linear-gradient(to right, rgba(13, 7, 8, 0.92) 0%, rgba(13, 7, 8, 0.75) 45%, rgba(13, 7, 8, 0.25) 75%, transparent 100%);
   z-index: 1;
 }
 
@@ -109,8 +109,8 @@
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: rgba(193, 18, 31, 0.55);
-  box-shadow: 0 0 8px rgba(193, 18, 31, 0.6);
+  background: rgba(224, 19, 44, 0.55);
+  box-shadow: none;
   animation: netsecParticle 9s ease-in-out infinite;
   animation-delay: calc(var(--i) * -1.3s);
 }
@@ -154,8 +154,8 @@
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--accent-corporate-red);
-  text-transform: uppercase;
-  letter-spacing: 2.5px;
+  text-transform: none;
+  letter-spacing: 0;
   margin-bottom: var(--spacing-sm);
 }
 
@@ -164,12 +164,12 @@
   font-weight: 800;
   color: #ffffff !important;
   line-height: 1.15;
-  letter-spacing: 0.3px;
+  letter-spacing: 0;
   margin-bottom: var(--spacing-md);
 }
 
 .network-security-page .hero-title .text-gradient {
-  background: linear-gradient(90deg, var(--accent-corporate-red) 0%, #ff6b6b 50%, var(--accent-corporate-red) 100%);
+  background: linear-gradient(90deg, var(--accent-corporate-red) 0%, #ff6a7a 50%, var(--accent-corporate-red) 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -195,7 +195,7 @@
 .network-security-page .hero-description {
   font-size: 1rem;
   line-height: 1.75;
-  color: #C9CAD1;
+  color: #e2d5d6;
   max-width: 620px;
   margin: 0 0 var(--spacing-md);
 }
@@ -222,29 +222,29 @@
   font-size: 1rem;
   font-weight: 600;
   border: none;
-  border-radius: 999px;
+  border-radius: 3px;
   cursor: pointer;
   transition: all 0.1s ease;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .network-security-page .btn-primary {
   background: var(--accent-corporate-red);
   color: #ffffff;
-  box-shadow: 0 6px 0 #9a0f1a, 0 8px 18px rgba(193, 18, 31, 0.4);
+  box-shadow: none;
   position: relative;
   top: 0;
 }
 
 .network-security-page .btn-primary:hover {
-  background: #e01525;
-  box-shadow: 0 4px 0 #9a0f1a, 0 6px 15px rgba(193, 18, 31, 0.6);
+  background: #e0132c;
+  box-shadow: none;
   top: 2px;
 }
 
 .network-security-page .btn-primary:active {
-  box-shadow: 0 0 0 #9a0f1a, 0 2px 8px rgba(193, 18, 31, 0.4);
+  box-shadow: none;
   top: 6px;
 }
 
@@ -311,7 +311,7 @@
   max-width: 500px;
   height: auto;
   border-radius: var(--radius-lg);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  box-shadow: none;
   background-color: #ffffff;
   padding: 1.5rem;
   border: 1px solid rgba(0, 0, 0, 0.08);
@@ -337,8 +337,8 @@
   pointer-events: none;
   z-index: 0;
   background-image:
-    linear-gradient(to right, rgba(15, 15, 15, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(15, 15, 15, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(13, 7, 8, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(13, 7, 8, 0.05) 1px, transparent 1px);
   background-size: 42px 42px;
   -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 40%, transparent 100%);
   mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 40%, transparent 100%);
@@ -353,8 +353,8 @@
 .network-security-page .netsec-eyebrow {
   font-size: 0.78rem;
   font-weight: 800;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--accent-corporate-red);
   margin: 0 0 0.5rem;
 }
@@ -398,16 +398,16 @@
   text-align: center;
   padding: var(--spacing-lg) var(--spacing-md);
   background: var(--bg-soft-panel);
-  border: 1px solid rgba(15, 15, 15, 0.12);
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(13, 7, 8, 0.12);
+  border-radius: 3px;
+  box-shadow: none;
   transition: var(--transition-normal);
 }
 
 .network-security-page .netsec-method-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(193, 18, 31, 0.3);
-  box-shadow: 0 10px 24px rgba(193, 18, 31, 0.1);
+  border-color: rgba(224, 19, 44, 0.3);
+  box-shadow: none;
 }
 
 /* Numbered badge */
@@ -441,7 +441,7 @@
   left: calc(50% + 24px);
   width: calc(100% - 48px);
   height: 0;
-  border-top: 2px dashed rgba(193, 18, 31, 0.3);
+  border-top: 2px dashed rgba(224, 19, 44, 0.3);
   z-index: 1;
   pointer-events: none;
 }
@@ -469,8 +469,8 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(193, 18, 31, 0.05);
-  border: 1px solid rgba(193, 18, 31, 0.15);
+  background: rgba(224, 19, 44, 0.05);
+  border: 1px solid rgba(224, 19, 44, 0.15);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -483,7 +483,7 @@
   transform: scale(1.1);
   background: var(--accent-corporate-red);
   color: #ffffff;
-  box-shadow: 0 4px 12px rgba(193, 18, 31, 0.25);
+  box-shadow: none;
 }
 
 .network-security-page .netsec-method-card:hover .netsec-method-icon svg {
@@ -525,8 +525,8 @@
 .network-security-page .why-eyebrow {
   font-size: 0.78rem;
   font-weight: 800;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--accent-corporate-red);
   margin: 0 0 0.5rem;
 }
@@ -544,22 +544,22 @@
 .network-security-page .why-choose-card {
   background: var(--bg-soft-panel);
   padding: var(--spacing-xl);
-  border-radius: 16px;
+  border-radius: 3px;
   border: 1px solid var(--border-soft);
   transition: var(--transition-normal);
   text-align: left;
   display: flex;
   flex-direction: column;
   gap: var(--spacing-sm);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: none;
   height: 100%;
   box-sizing: border-box;
 }
 
 .network-security-page .why-choose-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 26px rgba(193, 18, 31, 0.1);
-  border-color: rgba(193, 18, 31, 0.3);
+  box-shadow: none;
+  border-color: rgba(224, 19, 44, 0.3);
 }
 
 .network-security-page .why-choose-card-header {
@@ -573,12 +573,12 @@
   height: 48px;
   min-width: 48px;
   background: var(--accent-corporate-red);
-  border-radius: 10px;
+  border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
   color: #ffffff;
-  box-shadow: 0 4px 10px rgba(193, 18, 31, 0.25);
+  box-shadow: none;
 }
 
 .network-security-page .why-choose-icon-box svg {
@@ -624,10 +624,10 @@
   inset: 0;
   z-index: 0;
   background-image:
-    radial-gradient(circle at 12% 15%, rgba(193, 18, 31, 0.035), transparent 45%),
-    radial-gradient(circle at 88% 85%, rgba(193, 18, 31, 0.025), transparent 45%),
-    linear-gradient(rgba(193, 18, 31, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(193, 18, 31, 0.03) 1px, transparent 1px);
+    radial-gradient(circle at 12% 15%, rgba(224, 19, 44, 0.035), transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(224, 19, 44, 0.025), transparent 45%),
+    linear-gradient(rgba(224, 19, 44, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(224, 19, 44, 0.03) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 46px 46px, 46px 46px;
   pointer-events: none;
 }
@@ -636,10 +636,10 @@
   font-size: 2.4rem;
   font-weight: 800;
   text-align: center;
-  color: #181818 !important;
+  color: #170c0e !important;
   margin: 0 0 var(--spacing-2xl);
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .network-security-page .highlight-red {
@@ -649,7 +649,7 @@
   background-clip: initial;
   animation: none;
   display: inline-block;
-  text-shadow: 0 0 20px rgba(193, 18, 31, 0.35);
+  text-shadow: none;
 }
 
 .network-security-page .comparison-grid {
@@ -667,7 +667,7 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  border-radius: 18px;
+  border-radius: 3px;
   padding: var(--spacing-2xl);
   transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
   position: relative;
@@ -695,22 +695,22 @@
 
 /* Traditional column — plain white card */
 .network-security-page .traditional {
-  background: #F8FAFC;
+  background: #f7f1f1;
   border: 1px solid rgba(0, 0, 0, 0.09);
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  box-shadow: none;
 }
 
 .network-security-page .traditional:hover {
   transform: translateY(-8px);
   border-color: rgba(0, 0, 0, 0.45);
-  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.10), 0 10px 25px rgba(0, 0, 0, 0.08);
+  box-shadow: none;
 }
 
 /* CyberAries column — featured dark card */
 .network-security-page .cyberaries-col {
-  background: linear-gradient(180deg, #0B0B0B 0%, #111111 100%);
-  border: 2px solid rgba(193, 18, 31, 0.55);
-  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.35), 0 0 40px rgba(193, 18, 31, 0.12);
+  background: linear-gradient(180deg, #0d0708 0%, #0d0708 100%);
+  border: 2px solid rgba(224, 19, 44, 0.55);
+  box-shadow: none;
 }
 
 /* Inner glow overlay */
@@ -719,7 +719,7 @@
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: radial-gradient(circle at center, rgba(193, 18, 31, 0.12), transparent 65%);
+  background: radial-gradient(circle at center, rgba(224, 19, 44, 0.12), transparent 65%);
   pointer-events: none;
 }
 
@@ -731,13 +731,13 @@
 .network-security-page .cyberaries-col:hover {
   transform: translateY(-8px);
   border-color: var(--accent-corporate-red);
-  box-shadow: 0 30px 65px rgba(0, 0, 0, 0.45), 0 0 55px rgba(193, 18, 31, 0.2);
+  box-shadow: none;
 }
 
 .network-security-page .comparison-heading {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #181818 !important;
+  color: #170c0e !important;
   margin-bottom: var(--spacing-lg);
   text-align: center;
   padding-bottom: var(--spacing-md);
@@ -752,7 +752,7 @@
 .network-security-page .cyberaries-col .comparison-heading {
   color: var(--accent-corporate-red) !important;
   border-bottom-color: rgba(255, 255, 255, 0.15) !important;
-  text-shadow: 0 0 16px rgba(193, 18, 31, 0.3);
+  text-shadow: none;
 }
 
 .network-security-page .comparison-list {
@@ -771,17 +771,17 @@
   gap: var(--spacing-sm);
   font-size: 1rem;
   line-height: 1.7;
-  color: #666666 !important;
+  color: #5a4a4d !important;
   padding: var(--spacing-sm) 0;
   transition: color 0.3s ease;
 }
 
 .network-security-page .traditional:hover .comparison-item {
-  color: #333333 !important;
+  color: #382e30 !important;
 }
 
 .network-security-page .cyberaries-col .comparison-item {
-  color: #f0f0f0 !important;
+  color: #f7f1f1 !important;
 }
 
 .network-security-page .cyberaries-col:hover .comparison-item {
@@ -801,7 +801,7 @@
 }
 
 .network-security-page .bullet-cross {
-  color: #D92344 !important;
+  color: #e0132c !important;
 }
 
 .network-security-page .bullet-check {
@@ -819,7 +819,7 @@
 
 .network-security-page .netsec-cta-section {
   padding: 6.5rem 0;
-  background-color: #0B0B0B;
+  background-color: #0d0708;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -835,8 +835,8 @@
   inset: 0;
   z-index: 0;
   background:
-    radial-gradient(ellipse 900px 500px at 50% 45%, rgba(11,11,11,0.82) 0%, rgba(11,11,11,0.55) 45%, rgba(11,11,11,0.15) 75%, rgba(11,11,11,0) 100%),
-    linear-gradient(180deg, rgba(11,11,11,0.45) 0%, rgba(17,17,17,0.55) 100%);
+    radial-gradient(ellipse 900px 500px at 50% 45%, rgba(13, 7, 8,0.82) 0%, rgba(13, 7, 8,0.55) 45%, rgba(13, 7, 8,0.15) 75%, rgba(13, 7, 8,0) 100%),
+    linear-gradient(180deg, rgba(13, 7, 8,0.45) 0%, rgba(13, 7, 8,0.55) 100%);
   pointer-events: none;
 }
 
@@ -889,11 +889,11 @@
   color: #ffffff !important;
   margin-bottom: var(--spacing-md);
   line-height: 1.2;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  text-shadow: none;
 }
 
 .network-security-page .netsec-cta-text-gradient {
-  background: linear-gradient(135deg, #ffffff 0%, #ffd9d9 20%, #ff8080 45%, #ff3b3b 70%, #C1121F 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #f7f1f1 20%, #ff6a7a 45%, #e0132c 70%, #e0132c 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent !important;
@@ -925,11 +925,11 @@
   font-size: 0.85rem;
   font-weight: 700;
   border: none;
-  border-radius: 8px;
+  border-radius: 3px;
   cursor: pointer;
   transition: all 0.3s ease;
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
+  text-transform: none;
+  letter-spacing: 0;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
@@ -948,12 +948,12 @@
 .network-security-page .netsec-btn-primary {
   background: var(--accent-corporate-red);
   color: #ffffff !important;
-  box-shadow: 0 8px 20px rgba(193, 18, 31, 0.35);
+  box-shadow: none;
 }
 
 .network-security-page .netsec-btn-primary:hover {
-  background: #d81b28;
-  box-shadow: 0 10px 26px rgba(193, 18, 31, 0.5);
+  background: #e0132c;
+  box-shadow: none;
   color: #ffffff !important;
   text-decoration: none;
 }
@@ -1076,9 +1076,9 @@
 
   .network-security-page .comparison-column.cyberaries-col {
     border-left: 3px solid var(--accent-corporate-red);
-    border-top: 1px solid rgba(193, 18, 31, 0.6);
-    border-right: 1px solid rgba(193, 18, 31, 0.6);
-    border-bottom: 1px solid rgba(193, 18, 31, 0.6);
+    border-top: 1px solid rgba(224, 19, 44, 0.6);
+    border-right: 1px solid rgba(224, 19, 44, 0.6);
+    border-bottom: 1px solid rgba(224, 19, 44, 0.6);
   }
 
   .network-security-page .comparison-heading {

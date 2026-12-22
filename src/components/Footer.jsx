@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
+import { openCookieSettings } from '../consent';
 import './Footer.css';
 
 // ------------------------------------------------------------------
@@ -47,8 +48,8 @@ const backToTopTransition = { duration: 0.3, ease: [0.25, 0.1, 0.25, 1] };
 const socialLinks = [
   { href: 'https://www.linkedin.com/company/cyberaries/', icon: 'fab fa-linkedin', label: 'LinkedIn' },
   { href: 'https://x.com/Cyberarmorknigt', icon: 'fab fa-twitter', label: 'Twitter / X' },
-  { href: 'https://www.linkedin.com/company/cyberariespvtltd/', icon: 'fab fa-facebook', label: 'Facebook' },
   { href: 'https://www.instagram.com/cyberarmorknight/', icon: 'fab fa-instagram', label: 'Instagram' },
+  { href: 'https://medium.com/@cyberaries', icon: 'fab fa-medium', label: 'Medium' },
 ];
 
 const Footer = () => {
@@ -67,6 +68,7 @@ const Footer = () => {
   return (
     <>
       <motion.footer
+        className="footer--black"
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
@@ -80,9 +82,9 @@ const Footer = () => {
               className="footer-logo"
             />
             <p className="footer-description">
-              At Cyber Aries, we deliver proactive threat monitoring, advanced
-              data protection, and enterprise-grade cybersecurity built
-              around your business.
+              Independent cybersecurity audit and testing. ISO/IEC 27001:2022
+              certified. Registered system auditor for NSE, BSE, MCX, CDSL and
+              NSDL.
             </p>
             <motion.div className="footer-social" variants={footerSocialVariants}>
               {socialLinks.map((social) => (
@@ -110,6 +112,9 @@ const Footer = () => {
               <li><Link to="/">Home</Link></li>
               <li><Link to="/services">Our Services</Link></li>
               <li><Link to="/about">About Us</Link></li>
+              <li><Link to="/credentials">Credentials</Link></li>
+              <li><Link to="/which-audit">Which Audit Do I Need?</Link></li>
+              <li><Link to="/faq">Questions and Answers</Link></li>
               <li>
                 <a
                   href="https://medium.com/@cyberaries"
@@ -147,7 +152,7 @@ const Footer = () => {
               <div className="contact-text">
                 <div className="contact-label">Head Office</div>
                 <div className="contact-value">
-                  Hiranandani Business Park, Powai, Mumbai - 400071
+                  6th Floor, Hiranandani Business Park, Powai, Mumbai 400072
                 </div>
               </div>
             </div>
@@ -186,6 +191,7 @@ const Footer = () => {
             <div className="footer-links-bottom">
               <Link to="/terms-conditions">Terms of Service</Link>
               <Link to="/privacy-policy">Privacy Policy</Link>
+              <button type="button" className="footer-cookie-link" onClick={openCookieSettings}>Cookie Settings</button>
             </div>
           </div>
         </div>

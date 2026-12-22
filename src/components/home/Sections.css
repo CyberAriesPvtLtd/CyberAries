@@ -1,0 +1,1136 @@
+/* Home sections and the blocks they share with the audit guide pages:
+   registration map, certificate, clients, services, tables and questions. */
+
+/* ---------- registrations ---------- */
+.hm .hm-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(56px, 7vw, 110px) minmax(200px, 240px) clamp(56px, 7vw, 110px) minmax(0, 1fr);
+  grid-template-rows: auto 342px;
+}
+
+.hm .hm-map h3 {
+  grid-row: 1;
+  padding-bottom: 18px;
+  font-size: 18px;
+  font-stretch: 100%;
+  letter-spacing: 0;
+}
+
+.hm .hm-map .hm-map-a { grid-column: 1; }
+.hm .hm-map .hm-map-b { grid-column: 5; }
+.hm .hm-wire--a { grid-column: 2; }
+.hm .hm-hub { grid-column: 3; }
+.hm .hm-wire--b { grid-column: 4; }
+.hm .hm-bodies--b { grid-column: 5; }
+
+.hm .hm-map > :not(h3) {
+  grid-row: 2;
+}
+
+.hm .hm-bodies {
+  display: grid;
+  grid-auto-rows: 1fr;
+}
+
+.hm .hm-bodies a {
+  display: grid;
+  grid-template-columns: 3.1em minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+  height: 100%;
+  color: var(--ink);
+  font-size: clamp(38px, 3.6vw, 58px);
+  text-decoration: none;
+}
+
+.hm .hm-bodies--b a {
+  padding-left: 20px;
+}
+
+.hm .hm-bodies--b li + li,
+.hm .hm-bodies--a li + li {
+  border-top: 1px solid var(--rule);
+}
+
+.hm .hm-bodies--a a {
+  padding-right: 20px;
+}
+
+.hm .hm-bodies b {
+  font-weight: 760;
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  transition: color 0.25s;
+}
+
+.hm .hm-bodies a:hover b {
+  color: var(--red);
+}
+
+.hm .hm-bodies span {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.hm .hm-bodies small {
+  display: block;
+  width: fit-content;
+  margin-top: 5px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 460;
+  line-height: 1.3;
+  border-bottom: 2px solid var(--red);
+}
+
+.hm .hm-wire {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 3;
+}
+
+.hm .hm-wire path {
+  vector-effect: non-scaling-stroke;
+}
+
+.hm .hm-hub {
+  position: relative;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  aspect-ratio: 1;
+  padding: 26px;
+  color: var(--pale);
+  font-size: 17px;
+  line-height: 1.4;
+  text-align: center;
+  background: var(--k);
+  border-radius: 50%;
+}
+
+.hm .hm-hub b {
+  display: block;
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 720;
+  font-stretch: 112%;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+/* A certificate has a double frame; so does this. */
+.hm .hm-cert {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: 28px 64px;
+  margin-top: 72px;
+  padding: 40px 44px;
+  background: #fff;
+  outline: 1px solid var(--ink);
+  outline-offset: 5px;
+  border: 3px solid var(--ink);
+}
+
+.hm .hm-cert h3 {
+  margin-bottom: 12px;
+  font-size: clamp(25px, 2.5vw, 36px);
+  letter-spacing: -0.02em;
+}
+
+.hm .hm-cert dl > div {
+  display: grid;
+  grid-template-columns: 7.5em 1fr;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.hm .hm-cert dl > div:first-child {
+  padding-top: 4px;
+}
+
+.hm .hm-cert dd {
+  color: var(--ink);
+  font-weight: 620;
+}
+
+.hm .hm-cert-links {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 36px;
+}
+
+.hm .hm-listed {
+  margin-top: 20px;
+  margin-bottom: clamp(40px, 5vw, 64px);
+  font-size: 18px;
+}
+
+.hm .hm-listed a,
+.hm .hm-cert-links a,
+.hm .hm-news .hm-head a,
+.hm .hm-sources a,
+.hm .hm-ind a {
+  font-weight: 640;
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.hm .hm-listed a,
+.hm .hm-cert-links a,
+.hm .hm-news .hm-head a,
+.hm .hm-sources a {
+  color: var(--ink);
+}
+
+.hm .hm-ind a {
+  color: #fff;
+  text-decoration-color: currentColor;
+}
+
+/* ---------- clients ---------- */
+.hm .hm-cl {
+  background: var(--tint);
+}
+
+.hm .hm-logos {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2px;
+}
+
+.hm .hm-logos li {
+  display: grid;
+  place-items: center;
+  height: 118px;
+  padding: 14px;
+  background: #fff;
+}
+
+.hm .hm-logos img {
+  max-width: 80%;
+  max-height: 60px;
+  transition: transform 0.45s var(--ease);
+}
+
+.hm .hm-logos .hm-logos-end {
+  grid-column: var(--from-6) / -1;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 14px 32px;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.hm .hm-logos-end b {
+  font-size: clamp(38px, 3.6vw, 58px);
+  font-stretch: 125%;
+  font-weight: 720;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.hm .hm-logos li:hover img {
+  transform: scale(1.07);
+}
+
+.hm .hm-wall-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 34px;
+  margin-top: 36px;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 620;
+}
+
+/* ---------- services ---------- */
+.hm .hm-cats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 72px;
+}
+
+.hm .hm-cats a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 24px;
+  align-content: start;
+  align-items: baseline;
+  height: 100%;
+  padding: 26px 0 28px;
+  text-decoration: none;
+  border-top: 2px solid var(--ink);
+}
+
+.hm .hm-cats h3 {
+  font-size: clamp(25px, 2.5vw, 36px);
+  letter-spacing: -0.02em;
+  transition: color 0.25s;
+}
+
+.hm .hm-cats p {
+  grid-column: 1;
+}
+
+.hm .hm-cats span {
+  grid-column: 2;
+  grid-row: 1;
+  white-space: nowrap;
+}
+
+.hm .hm-cats a:hover h3,
+.hm .hm-tests a:hover h3,
+.hm .hm-news li a:hover h3 {
+  color: var(--red);
+}
+
+.hm .hm-tests {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px 56px;
+  margin-top: 40px;
+  padding: 52px 48px;
+  background: var(--tint);
+}
+
+.hm .hm-svc {
+  padding-bottom: 112px;
+}
+
+.hm .hm-tests a {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 18px;
+  text-decoration: none;
+}
+
+.hm .hm-tests h3 {
+  font-size: 21px;
+  transition: color 0.25s;
+}
+
+.hm .hm-tests p {
+  margin-top: 6px;
+  font-size: 17px;
+}
+
+.hm .hm-tests svg {
+  width: 32px;
+  height: 32px;
+  color: var(--red);
+  stroke-width: 1.7;
+}
+
+/* ---------- which audit ---------- */
+.hm .hm-find {
+  background: var(--k);
+}
+
+.hm .hm-firms {
+  width: 100%;
+  border-collapse: collapse;
+  line-height: 1.5;
+}
+
+.hm .hm-firms th,
+.hm .hm-firms td {
+  padding: 26px 40px 28px 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+}
+
+.hm .hm-firms thead th {
+  padding: 0 40px 14px 0;
+  color: inherit;
+  font-size: 16px;
+  font-weight: 560;
+  border-bottom: 2px solid var(--ink);
+}
+
+.hm .hm-firms tbody th {
+  width: 27%;
+  color: var(--ink);
+  font-size: clamp(21px, 1.75vw, 26px);
+  font-weight: 680;
+  font-stretch: 108%;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.hm .hm-firms tbody tr {
+  scroll-margin-top: 110px;
+}
+
+.hm .hm-firms td:nth-child(2) {
+  width: 23%;
+}
+
+.hm .hm-firms td:last-child {
+  padding-right: 0;
+}
+
+.hm .hm-firm-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 26px;
+  margin-top: 12px;
+}
+
+.hm .hm-firm-links a {
+  color: var(--ink);
+  font-weight: 640;
+  text-decoration-line: underline;
+  text-decoration-color: var(--red);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.hm .hm-dark .hm-firms th,
+.hm .hm-dark .hm-firms td {
+  border-color: #46292d;
+}
+
+.hm .hm-dark .hm-firms thead th {
+  border-color: var(--red);
+}
+
+.hm .hm-dark .hm-firms tbody th,
+.hm .hm-dark .hm-firm-links a {
+  color: #fff;
+}
+
+.hm .hm-find > .hm-btn {
+  margin-top: 44px;
+}
+
+/* ---------- mission and figures ---------- */
+.hm .hm-mis {
+  background: var(--k);
+}
+
+.hm .hm-mis h3 {
+  font-size: clamp(24px, 2.2vw, 32px);
+}
+
+.hm .hm-mis .hm-big {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: space-between;
+  gap: 32px 48px;
+  margin-top: 26px;
+}
+
+.hm .hm-mis .hm-big b {
+  margin-bottom: 8px;
+}
+
+.hm .hm-mis .hm-big + .hm-big {
+  justify-content: start;
+  column-gap: 88px;
+  margin-top: 52px;
+}
+
+.hm .hm-mis .hm-big + .hm-big b {
+  font-size: clamp(34px, 3.2vw, 46px);
+}
+
+/* ---------- 4D on white ---------- */
+.hm .hm-four:not(.hm-dark) {
+  background: #fff;
+}
+
+.hm .hm-four:not(.hm-dark) li {
+  background: linear-gradient(var(--tint), rgba(247, 241, 241, 0));
+}
+
+.hm .hm-four:not(.hm-dark) li span {
+  color: var(--deep);
+}
+
+/* ---------- insights ---------- */
+.hm .hm-news ul {
+  display: grid;
+  grid-template-columns: 5fr 4fr 4fr;
+  gap: 56px;
+}
+
+.hm .hm-news li a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-top: 24px;
+  text-decoration: none;
+  border-top: 2px solid var(--ink);
+}
+
+.hm .hm-news h3 {
+  font-size: 25px;
+  transition: color 0.25s;
+}
+
+.hm .hm-news li:first-child h3 {
+  font-size: clamp(27px, 2.7vw, 40px);
+  line-height: 1.1;
+}
+
+.hm .hm-news li p {
+  margin: 12px 0 20px;
+}
+
+.hm .hm-news li span {
+  margin-top: auto;
+  font-size: 16px;
+}
+
+/* ---------- questions ---------- */
+.hm .hm-ask-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 80px;
+  align-items: start;
+  background: var(--tint);
+}
+
+.hm .hm-ask-faq > div:first-child {
+  position: sticky;
+  top: 120px;
+}
+
+.hm .hm-ask-faq h2 {
+  font-size: clamp(32px, 3.6vw, 52px);
+}
+
+.hm .hm-ask-faq .hm-go {
+  color: var(--ink);
+}
+
+.hm .hm-faqs {
+  interpolate-size: allow-keywords;
+  border-bottom: 2px solid var(--ink);
+}
+
+.hm .hm-faqs details {
+  border-top: 1px solid #cdb9bb;
+}
+
+.hm .hm-faqs details:first-child {
+  border-top: 2px solid var(--ink);
+}
+
+.hm .hm-faqs summary {
+  display: grid;
+  grid-template-columns: 1fr 24px;
+  gap: 24px;
+  align-items: center;
+  padding: 22px 0;
+  list-style: none;
+  cursor: pointer;
+}
+
+.hm .hm-faqs summary::-webkit-details-marker {
+  display: none;
+}
+
+.hm .hm-faqs h3 {
+  font-size: 22px;
+}
+
+.hm .hm-faqs summary:hover h3 {
+  color: var(--red);
+}
+
+.hm .hm-faqs svg {
+  color: var(--red);
+  transition: transform 0.35s var(--ease);
+}
+
+.hm .hm-faqs [open] svg {
+  transform: rotate(45deg);
+}
+
+.hm .hm-faqs details p {
+  max-width: 40em;
+  padding: 0 48px 26px 0;
+}
+
+.hm .hm-ask-faq--plain {
+  background: #fff;
+}
+
+/* ---------- audit guide pages ---------- */
+.hm .hm-short {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.hm .hm-nowrap {
+  white-space: nowrap;
+}
+
+.hm .hm-short h2 {
+  font-size: clamp(32px, 3.6vw, 52px);
+}
+
+.hm .hm-answer {
+  color: var(--ink);
+  font-size: 21px;
+}
+
+.hm .hm-answer p + p,
+.hm .hm-answer p + h3 {
+  margin-top: 20px;
+}
+
+.hm .hm-answer h3 {
+  margin-bottom: 10px;
+}
+
+.hm .hm-answer li,
+.hm .hm-ticks li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 14px;
+  align-items: baseline;
+  padding: 7px 0;
+  font-size: 18px;
+}
+
+.hm .hm-answer svg,
+.hm .hm-ticks svg {
+  width: 22px;
+  height: 18px;
+}
+
+.hm .hm-rules {
+  background: var(--tint);
+}
+
+.hm .hm-rule {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px 72px;
+  align-items: start;
+  scroll-margin-top: 110px;
+}
+
+.hm .hm-rule + .hm-rule {
+  margin-top: 84px;
+}
+
+.hm .hm-rule h3 {
+  margin-bottom: 12px;
+  font-size: clamp(25px, 2.3vw, 33px);
+  letter-spacing: -0.02em;
+}
+
+.hm .hm-rule table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.hm .hm-rule th,
+.hm .hm-rule td {
+  padding: 17px 22px;
+  text-align: left;
+  vertical-align: top;
+  font-size: 17px;
+  line-height: 1.45;
+  border-bottom: 1px solid var(--rule);
+}
+
+.hm .hm-rule thead th {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  background: var(--k);
+  border: 0;
+}
+
+.hm .hm-rule tbody th {
+  width: 30%;
+  color: var(--ink);
+  font-weight: 640;
+}
+
+.hm .hm-rule-note {
+  margin-top: 16px;
+  font-size: 16px;
+}
+
+.hm .hm-checks > ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 72px;
+}
+
+.hm .hm-checks > ul li {
+  padding: 24px 0 26px;
+  border-top: 1px solid var(--rule);
+}
+
+.hm .hm-checks h3 {
+  margin-bottom: 6px;
+}
+
+.hm .hm-run {
+  background: var(--k);
+}
+
+.hm .hm-run ol {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 32px;
+}
+
+.hm .hm-run li {
+  padding-top: 20px;
+  border-top: 4px solid var(--red);
+}
+
+.hm .hm-run li b {
+  color: #ff9aa5;
+  font-weight: 600;
+}
+
+.hm .hm-run h3 {
+  margin: 4px 0 10px;
+}
+
+.hm .hm-run li p {
+  font-size: 17px;
+}
+
+.hm .hm-get {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px 80px;
+}
+
+.hm .hm-get h2 {
+  margin-bottom: 24px;
+  font-size: clamp(30px, 3.2vw, 46px);
+}
+
+.hm .hm-get > div > p + p {
+  margin-top: 14px;
+}
+
+.hm .hm-ticks li {
+  color: var(--ink);
+}
+
+.hm .hm-sources {
+  padding-top: 56px;
+}
+
+.hm .hm-sources h3 {
+  margin-bottom: 14px;
+}
+
+.hm .hm-sources li {
+  padding: 5px 0;
+}
+
+.hm .hm-sources p {
+  margin-top: 14px;
+  font-size: 16px;
+}
+
+.hm .hm-related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 40px;
+}
+
+.hm .hm-related a {
+  color: var(--ink);
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 680;
+  letter-spacing: -0.015em;
+  text-decoration-line: underline;
+  text-decoration-color: var(--red);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+.hm .hm-dates {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.hm .hm-dates dt {
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: clamp(26px, 2.6vw, 38px);
+  font-weight: 700;
+  font-stretch: 112%;
+  letter-spacing: -0.02em;
+}
+
+.hm .hm-dark .hm-dates dt {
+  color: #fff;
+}
+
+.hm .hm-dates--2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.hm .hm-dates dd b {
+  color: var(--deep);
+}
+
+.hm .hm-dates dd p {
+  margin-top: 8px;
+}
+
+/* ---------- smaller screens ---------- */
+@media (max-width: 1180px) {
+  .hm .hm-map {
+    grid-template-columns: minmax(0, 1fr) 56px 190px 56px minmax(0, 1fr);
+  }
+
+  .hm .hm-bodies a {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    align-content: center;
+    font-size: 36px;
+  }
+
+  .hm .hm-map {
+    grid-template-rows: auto 420px;
+  }
+
+  .hm .hm-hub {
+    padding: 16px;
+    font-size: 15px;
+  }
+
+  .hm .hm-hub b {
+    font-size: 25px;
+  }
+
+  .hm .hm-tests {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hm .hm-cats {
+    column-gap: 40px;
+  }
+
+  .hm .hm-run ol {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hm .hm-news ul {
+    gap: 36px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hm .hm-cert,
+  .hm .hm-short,
+  .hm .hm-rule,
+  .hm .hm-ask-faq,
+  .hm .hm-get,
+  .hm .hm-dates {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hm .hm-ask-faq > div:first-child {
+    position: static;
+  }
+
+  .hm .hm-logos {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .hm .hm-logos .hm-logos-end {
+    grid-column-start: var(--from-5);
+  }
+
+  .hm .hm-news ul {
+    grid-template-columns: 1fr;
+  }
+
+  .hm .hm-mis .hm-big {
+    grid-template-columns: 1fr 1fr;
+    justify-content: stretch;
+  }
+
+  .hm .hm-mis .hm-big + .hm-big {
+    grid-template-columns: repeat(3, auto);
+    column-gap: 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  /* The map becomes one column: exchanges, your firm, depositories. */
+  .hm .hm-map {
+    display: block;
+  }
+
+  .hm .hm-bodies {
+    display: block;
+  }
+
+  .hm .hm-bodies li,
+  .hm .hm-bodies--b li + li {
+    border-top: 1px solid var(--rule);
+  }
+
+  .hm .hm-bodies a {
+    grid-template-columns: 3.3em minmax(0, 1fr);
+    gap: 14px;
+    padding: 16px 0;
+    font-size: 31px;
+  }
+
+  .hm .hm-bodies span {
+    font-size: 16px;
+  }
+
+  .hm .hm-wire {
+    display: none;
+  }
+
+  .hm .hm-hub {
+    aspect-ratio: auto;
+    margin: 40px 0;
+    padding: 20px;
+    font-size: 17px;
+    border-radius: 0;
+  }
+
+  .hm .hm-hub::before,
+  .hm .hm-hub::after {
+    content: '';
+    position: absolute;
+    left: calc(50% - 1.5px);
+    width: 3px;
+    height: 40px;
+    background: var(--red);
+  }
+
+  .hm .hm-hub::before { bottom: 100%; }
+  .hm .hm-hub::after { top: 100%; }
+
+  .hm .hm-map .hm-map-b {
+    padding-top: 14px;
+  }
+
+  .hm .hm-cert {
+    margin-top: 56px;
+    padding: 26px 20px;
+  }
+
+  .hm .hm-cert dl > div {
+    grid-template-columns: 6em 1fr;
+  }
+
+  .hm .hm-logos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hm .hm-logos li {
+    height: 84px;
+    padding: 8px;
+  }
+
+  .hm .hm-logos img {
+    max-width: 88%;
+    max-height: 42px;
+  }
+
+  .hm .hm-logos .hm-logos-end {
+    grid-column-start: var(--from-3);
+    gap: 12px;
+    padding: 8px 14px;
+    font-size: 15px;
+  }
+
+  .hm .hm-logos-end b {
+    font-size: 30px;
+  }
+
+  .hm .hm-wall-names {
+    gap: 8px 22px;
+    font-size: 17px;
+  }
+
+  .hm .hm-cats,
+  .hm .hm-tests,
+  .hm .hm-checks > ul,
+  .hm .hm-run ol {
+    grid-template-columns: 1fr;
+  }
+
+  .hm .hm-svc {
+    padding-bottom: 72px;
+  }
+
+  .hm .hm-tests {
+    gap: 30px;
+    margin-inline: calc(var(--pad) * -1);
+    padding: 40px var(--pad);
+  }
+
+  /* Tables become stacked blocks; each cell carries its column name. */
+  .hm .hm-firms thead,
+  .hm .hm-rule thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .hm .hm-firms tbody,
+  .hm .hm-firms tr,
+  .hm .hm-firms tbody th,
+  .hm .hm-firms td,
+  .hm .hm-rule table,
+  .hm .hm-rule tbody,
+  .hm .hm-rule tr,
+  .hm .hm-rule tbody th,
+  .hm .hm-rule td {
+    display: block;
+    width: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  .hm .hm-firms td:nth-child(2) {
+    width: auto;
+  }
+
+  .hm .hm-firms {
+    display: block;
+  }
+
+  .hm .hm-firms tr {
+    padding: 24px 0 26px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .hm .hm-dark .hm-firms tr {
+    border-color: #46292d;
+  }
+
+  .hm .hm-firms td {
+    margin-top: 10px;
+  }
+
+  .hm .hm-rule tr {
+    padding: 18px 20px 20px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .hm .hm-rule td {
+    margin-top: 10px;
+  }
+
+  .hm .hm-firms td::before,
+  .hm .hm-rule td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .hm .hm-rule td::before {
+    color: var(--ink);
+  }
+
+  .hm .hm-dark .hm-firms td::before {
+    color: #ff9aa5;
+  }
+
+  .hm .hm-rule + .hm-rule {
+    margin-top: 56px;
+  }
+
+  .hm .hm-faqs h3 {
+    font-size: 19px;
+  }
+
+  .hm .hm-faqs details p {
+    padding-right: 0;
+  }
+
+  .hm .hm-answer {
+    font-size: 19px;
+  }
+
+  .hm .hm-mis .hm-big {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    gap: 26px 20px;
+  }
+
+  .hm .hm-mis .hm-big b {
+    font-size: 10.4vw;
+  }
+
+  .hm .hm-mis .hm-big + .hm-big b {
+    font-size: 8vw;
+  }
+
+  .hm .hm-mis .hm-big + .hm-big {
+    column-gap: 22px;
+    font-size: 16px;
+  }
+}
+
+/* ---------- motion ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* The lines run in from the exchanges, reach the firm, then carry on. */
+  .hm-cred.is-in .hm-wire {
+    transition: clip-path 0.9s cubic-bezier(0.6, 0, 0.3, 1) 0.35s;
+    clip-path: inset(0);
+  }
+
+  .hm-cred.is-in .hm-wire--b {
+    transition-delay: 1.25s;
+  }
+
+  .hm-animated .hm-cred:not(.is-in) .hm-wire {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  .hm-cred.is-in .hm-hub {
+    transition: transform 0.7s var(--ease) 0.95s;
+  }
+
+  .hm-animated .hm-cred:not(.is-in) .hm-hub {
+    transform: scale(0.88);
+  }
+
+  .hm .hm-faqs details::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height 0.4s var(--ease), content-visibility 0.4s allow-discrete;
+  }
+
+  .hm .hm-faqs details[open]::details-content {
+    height: auto;
+  }
+}

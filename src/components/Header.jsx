@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronDown } from 'lucide-react';
 import './Header.css';
@@ -44,8 +44,10 @@ const Header = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [closingDropdown, setClosingDropdown] = useState(null);
 
-  const [timeoutId, setTimeoutId] = useState(null);
-  const [closeTimeoutId, setCloseTimeoutId] = useState(null);
+  // Refs, not state: moving straight from one menu to the next fires leave and
+  // enter together, and enter must see the timer that leave has just set.
+  const leaveTimer = useRef(null);
+  const closeTimer = useRef(null);
 
   // Services sidebar tab — driven by URL, overrideable by hover click
   const [activeServiceTab, setActiveServiceTab] = useState(() => getActiveCategory(location.pathname));
@@ -70,13 +72,8 @@ const Header = () => {
   const handleMouseEnter = (dropdown) => {
     // Only work on desktop
     if (window.innerWidth > 968) {
-      if (timeoutId) {
-        clearTimeout(timeoutId);
-      }
-      if (closeTimeoutId) {
-        clearTimeout(closeTimeoutId);
-        setCloseTimeoutId(null);
-      }
+      clearTimeout(leaveTimer.current);
+      clearTimeout(closeTimer.current);
       setClosingDropdown(null);
       setActiveDropdown(dropdown);
     }
@@ -85,20 +82,20 @@ const Header = () => {
   const handleMouseLeave = () => {
     // Only work on desktop
     if (window.innerWidth > 968) {
-      const id = setTimeout(() => {
+      clearTimeout(leaveTimer.current);
+      leaveTimer.current = setTimeout(() => {
         setActiveDropdown((current) => {
           if (current) {
             setClosingDropdown(current);
             // Keep the dropdown mounted just long enough to play its
             // exit animation, then unmount it entirely.
-            const closeId = setTimeout(() => setClosingDropdown(null), 280);
-            setCloseTimeoutId(closeId);
+            clearTimeout(closeTimer.current);
+            closeTimer.current = setTimeout(() => setClosingDropdown(null), 280);
           }
           return null;
         });
 
       }, 150);
-      setTimeoutId(id);
     }
   };
 
@@ -111,6 +108,9 @@ const Header = () => {
   useEffect(() => {
     setActiveServiceTab(getActiveCategory(location.pathname));
     setMobileActiveService(getActiveCategory(location.pathname));
+    // Uncover the page the visitor just opened.
+    setActiveDropdown(null);
+    setClosingDropdown(null);
   }, [location.pathname]);
 
   // Mobile menu handlers
@@ -162,21 +162,21 @@ const Header = () => {
   useEffect(() => {
     return () => {
       document.body.style.overflow = '';
-      if (timeoutId) clearTimeout(timeoutId);
-      if (closeTimeoutId) clearTimeout(closeTimeoutId);
+      clearTimeout(leaveTimer.current);
+      clearTimeout(closeTimer.current);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
-    <header className={`main-header ${isScrolled ? 'scrolled' : ''}`}>
+    <header className={`main-header main-header--black ${isScrolled ? 'scrolled' : ''}`}>
       <div className="header-container">
         {/* Logo */}
         <Link to="/" className="header-logo" onClick={closeMobileMenu}>
           <span className="logo-container">
             <img
               src={logoImage}
-              alt="Cyber Aries Security Solutions"
+              alt="CyberAries"
               className="logo-image"
             />
           </span>
@@ -199,25 +199,32 @@ const Header = () => {
             className="nav-item"
             onMouseEnter={() => handleMouseEnter("company")}
             onMouseLeave={handleMouseLeave}
+            onBlur={(e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) handleMouseLeave(); }}
           >
             <button
               className={`nav-link ${activeDropdown === "company" ? "dropdown-open" : ""}`}
+              onClick={() => handleMouseEnter("company")}
+              aria-haspopup="true"
+              aria-expanded={activeDropdown === "company"}
             >
               Company
               <ChevronDown size={14} className={`nav-chevron ${activeDropdown === "company" ? "rotated" : ""}`} />
             </button>
 
-            {(activeDropdown === "company" || closingDropdown === "company") && (
+            <div style={{ display: activeDropdown === "company" || closingDropdown === "company" ? "contents" : "none" }}>
               <div className={`dropdown-menu dropdown-menu--company ${activeDropdown === "company" ? "is-open" : "is-closing"}`}>
                 <span className="dropdown-pointer" aria-hidden="true" />
                 <Link to="/about" className="dropdown-item">
                   About Us
                 </Link>
+                <Link to="/credentials" className="dropdown-item">
+                  Credentials
+                </Link>
                 <Link to="/careers" className="dropdown-item">
                   Career
                 </Link>
               </div>
-            )}
+            </div>
           </div>
 
           {/* Services */}
@@ -225,15 +232,19 @@ const Header = () => {
             className="nav-item"
             onMouseEnter={() => handleMouseEnter("services")}
             onMouseLeave={handleMouseLeave}
+            onBlur={(e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) handleMouseLeave(); }}
           >
             <button
               className={`nav-link ${activeDropdown === "services" ? "dropdown-open" : ""}`}
+              onClick={() => handleMouseEnter("services")}
+              aria-haspopup="true"
+              aria-expanded={activeDropdown === "services"}
             >
               Services
               <ChevronDown size={14} className={`nav-chevron ${activeDropdown === "services" ? "rotated" : ""}`} />
             </button>
 
-            {(activeDropdown === "services" || closingDropdown === "services") && (
+            <div style={{ display: activeDropdown === "services" || closingDropdown === "services" ? "contents" : "none" }}>
               <div className={`services-mega-menu ${activeDropdown === "services" ? "is-open" : "is-closing"}`}>
                 <span className="dropdown-pointer dropdown-pointer--services" aria-hidden="true" />
                 {/* Sidebar */}
@@ -309,6 +320,24 @@ const Header = () => {
                           className="services-link"
                         >
                           SEBI Cyber Security Audit
+                        </Link>
+                        <Link
+                          to="/services/regulatory/mcx-system-audit"
+                          className="services-link"
+                        >
+                          MCX System Audit
+                        </Link>
+                        <Link
+                          to="/services/regulatory/depository-participant-audit"
+                          className="services-link"
+                        >
+                          CDSL and NSDL Participant Audit
+                        </Link>
+                        <Link
+                          to="/services/regulatory/cscrf-aif-audit"
+                          className="services-link"
+                        >
+                          CSCRF Audit for AIFs
                         </Link>
                       </div>
                       <div className="services-section">
@@ -693,7 +722,7 @@ const Header = () => {
                   </div>
                 </div>
               </div>
-            )}
+            </div>
           </div>
 
           {/* Industries */}
@@ -701,15 +730,19 @@ const Header = () => {
             className="nav-item"
             onMouseEnter={() => handleMouseEnter("industries")}
             onMouseLeave={handleMouseLeave}
+            onBlur={(e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) handleMouseLeave(); }}
           >
             <button
               className={`nav-link ${activeDropdown === "industries" ? "dropdown-open" : ""}`}
+              onClick={() => handleMouseEnter("industries")}
+              aria-haspopup="true"
+              aria-expanded={activeDropdown === "industries"}
             >
               Industries
               <ChevronDown size={14} className={`nav-chevron ${activeDropdown === "industries" ? "rotated" : ""}`} />
             </button>
 
-            {(activeDropdown === "industries" || closingDropdown === "industries") && (
+            <div style={{ display: activeDropdown === "industries" || closingDropdown === "industries" ? "contents" : "none" }}>
               <div className={`dropdown-menu dropdown-menu--industries ${activeDropdown === "industries" ? "is-open" : "is-closing"}`}>
                 <span className="dropdown-pointer" aria-hidden="true" />
                 <Link to="/industries/bfsi" className="dropdown-item">
@@ -731,7 +764,7 @@ const Header = () => {
                   Manufacturing
                 </Link>
               </div>
-            )}
+            </div>
           </div>
 
           {/* Resources */}
@@ -739,15 +772,19 @@ const Header = () => {
             className="nav-item"
             onMouseEnter={() => handleMouseEnter("resources")}
             onMouseLeave={handleMouseLeave}
+            onBlur={(e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) handleMouseLeave(); }}
           >
             <button
               className={`nav-link ${activeDropdown === "resources" ? "dropdown-open" : ""}`}
+              onClick={() => handleMouseEnter("resources")}
+              aria-haspopup="true"
+              aria-expanded={activeDropdown === "resources"}
             >
               Resources
               <ChevronDown size={14} className={`nav-chevron ${activeDropdown === "resources" ? "rotated" : ""}`} />
             </button>
 
-            {(activeDropdown === "resources" || closingDropdown === "resources") && (
+            <div style={{ display: activeDropdown === "resources" || closingDropdown === "resources" ? "contents" : "none" }}>
               <div className={`dropdown-menu dropdown-menu--resources ${activeDropdown === "resources" ? "is-open" : "is-closing"}`}>
                 <span className="dropdown-pointer" aria-hidden="true" />
                 <Link to="/resources/case-studies" className="dropdown-item">
@@ -764,8 +801,14 @@ const Header = () => {
                 <Link to="/resources/news" className="dropdown-item">
                   News & Insights
                 </Link>
+                <Link to="/which-audit" className="dropdown-item">
+                  Which Audit Do I Need?
+                </Link>
+                <Link to="/faq" className="dropdown-item">
+                  Questions and Answers
+                </Link>
               </div>
-            )}
+            </div>
           </div>
 
           {/* Career */}
@@ -845,6 +888,13 @@ const Header = () => {
                       onClick={closeMobileMenu}
                     >
                       About Us
+                    </Link>
+                    <Link
+                      to="/credentials"
+                      className="mobile-dropdown-item"
+                      onClick={closeMobileMenu}
+                    >
+                      Credentials
                     </Link>
                     <Link
                       to="/careers"
@@ -960,6 +1010,24 @@ const Header = () => {
                               onClick={closeMobileMenu}
                             >
                               SEBI Cyber Security Audit
+                            </Link>
+                            <Link
+                              to="/services/regulatory/mcx-system-audit"
+                              onClick={closeMobileMenu}
+                            >
+                              MCX System Audit
+                            </Link>
+                            <Link
+                              to="/services/regulatory/depository-participant-audit"
+                              onClick={closeMobileMenu}
+                            >
+                              CDSL and NSDL Participant Audit
+                            </Link>
+                            <Link
+                              to="/services/regulatory/cscrf-aif-audit"
+                              onClick={closeMobileMenu}
+                            >
+                              CSCRF Audit for AIFs
                             </Link>
                           </div>
                           <div className="mobile-service-group">
@@ -1428,6 +1496,20 @@ const Header = () => {
                       onClick={closeMobileMenu}
                     >
                       News & Insights
+                    </Link>
+                    <Link
+                      to="/which-audit"
+                      className="mobile-dropdown-item"
+                      onClick={closeMobileMenu}
+                    >
+                      Which Audit Do I Need?
+                    </Link>
+                    <Link
+                      to="/faq"
+                      className="mobile-dropdown-item"
+                      onClick={closeMobileMenu}
+                    >
+                      Questions and Answers
                     </Link>
                   </div>
                 )}

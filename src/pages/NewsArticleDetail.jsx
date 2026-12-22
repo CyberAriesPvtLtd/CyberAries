@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Clock, Calendar, CheckSquare } from 'lucide-react';
-import { insightsData, calculateReadingTime } from './NewsAndInsights';
+import { calculateReadingTime } from './NewsAndInsights';
+import { insightsData } from '../data/insights';
 import './NewsArticleDetail.css';
 
 const NewsArticleDetail = () => {
@@ -9,11 +10,6 @@ const NewsArticleDetail = () => {
   const article = insightsData.find(item => item.id === id);
 
   useEffect(() => {
-    if (article) {
-      document.title = `${article.title} | CyberAries`;
-    } else {
-      document.title = "Insight Not Found | CyberAries";
-    }
     window.scrollTo(0, 0);
   }, [article]);
 
@@ -68,7 +64,7 @@ const NewsArticleDetail = () => {
             <div className="takeaways-box">
               <h3 className="takeaways-title">
                 <CheckSquare size={18} className="takeaways-title-icon" />
-                KEY TAKEAWAYS
+                Key takeaways
               </h3>
               <ol className="takeaways-list">
                 {article.takeaways.map((takeaway, index) => (

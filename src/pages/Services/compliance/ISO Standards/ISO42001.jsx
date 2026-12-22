@@ -128,14 +128,14 @@ const ISO42001 = () => {
                                 <div className="i420-hero-badge">
                   <Landmark size={14} className="i420-badge-icon" />
                   <span className="i420-badge-text">
-                    COMPLIANCE <span className="i420-badge-divider">/</span> ISO STANDARDS
+                    Compliance <span className="i420-badge-divider">/</span> ISO standards
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="i420-hero-title">
-                                    <span className="i420-grad">ISO 42001 AI GOVERNANCE CERTIFICATION</span>
+                                    <span className="i420-grad">ISO 42001 AI governance certification</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const ISO42001 = () => {
                     <ScrollReveal direction="up">
                         <div className="i420-hdr">
                             <p className="i420-eyebrow-red">Our Difference</p>
-                            <h2 className="i420-diff-title">THE <span className="i420-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="i420-diff-title">The <span className="i420-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="i420-diff-grid">

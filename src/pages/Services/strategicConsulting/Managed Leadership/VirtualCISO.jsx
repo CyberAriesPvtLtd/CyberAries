@@ -59,7 +59,7 @@ const checklist = [
     'Multi year cybersecurity strategy and roadmap development',
     'Security policy and standards governance framework',
     'Risk register, risk appetite definition, and KRI reporting',
-    'Regulatory compliance programme DPDP Act, CERT In, RBI, SEBI, ISO 27001',
+    'Regulatory compliance programme DPDP Act, CERT-In, RBI, SEBI, ISO 27001',
     'Security architecture review and technology roadmap alignment',
     'Third-party risk management programme design and operation',
     'Security awareness and phishing simulation programme',
@@ -71,7 +71,7 @@ const checklist = [
 
 const why = [
     { icon: <Award size={48} strokeWidth={1.5} />, title: 'Seasoned CISO Leadership', desc: 'Our vCISOs are experienced practitioners with CISO level backgrounds across financial services, healthcare, technology, and critical infrastructure bringing genuine strategic leadership, not junior advisory.' },
-    { icon: <Globe size={48} strokeWidth={1.5} />, title: 'Deep Indian Regulatory Expertise', desc: 'We bring specialist knowledge of CERT In, DPDP Act, RBI cybersecurity frameworks, SEBI CSCRF, and IRDAI guidelines navigating India\'s complex regulatory landscape as a core vCISO capability.' },
+    { icon: <Globe size={48} strokeWidth={1.5} />, title: 'Deep Indian Regulatory Expertise', desc: 'We bring specialist knowledge of CERT-In, DPDP Act, RBI cybersecurity frameworks, SEBI CSCRF, and IRDAI guidelines navigating India\'s complex regulatory landscape as a core vCISO capability.' },
     { icon: <Shield size={48} strokeWidth={1.5} />, title: 'Flexible Engagement Models', desc: 'We offer fractional vCISO engagements at the hours and intensity your organisation needs — from board-level strategy advisory to active programme management and day-to-day security leadership.' },
 ];
 
@@ -145,14 +145,14 @@ const VirtualCISO = () => {
                                 <div className="vciso-hero-badge">
                   <Landmark size={14} className="vciso-badge-icon" />
                   <span className="vciso-badge-text">
-                    STRATEGIC CONSULTING <span className="vciso-badge-divider">/</span> MANAGED LEADERSHIP
+                    Strategic consulting <span className="vciso-badge-divider">/</span> Managed leadership
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="vciso-hero-title">
-                                    <span className="vciso-grad">VIRTUAL CISO <br /> (vCISO) SERVICES</span>
+                                    <span className="vciso-grad">Virtual CISO <br /> (vCISO) services</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -338,7 +338,7 @@ const VirtualCISO = () => {
                     <ScrollReveal direction="up">
                         <div className="vciso-hdr">
                             <p className="vciso-eyebrow-red">Our Difference</p>
-                            <h2 className="vciso-diff-title">THE <span className="vciso-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="vciso-diff-title">The <span className="vciso-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="vciso-diff-grid">

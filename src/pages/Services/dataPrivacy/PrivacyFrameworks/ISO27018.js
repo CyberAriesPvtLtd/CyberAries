@@ -76,13 +76,13 @@ const ISO27018 = () => {
 
   const whyChooseItems = [
     {
-      title: "Partnered with CERT In Empanelled",
-      description: "Recognized by the Government of India for security audits, compliance, and risk management services.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={48} strokeWidth={1.5} />
     },
     {
       title: "Proven Expertise",
-      description: "150+ clients across banking, IT, insurance, healthcare, and manufacturing sectors successfully certified.",
+      description: "100+ clients across banking, IT, insurance, healthcare, and manufacturing sectors.",
       icon: <Users size={48} strokeWidth={1.5} />
     },
     {
@@ -132,13 +132,13 @@ const ISO27018 = () => {
             <div className="iso-27018-hero-badge">
                   <Landmark size={14} className="iso-27018-badge-icon" />
                   <span className="iso-27018-badge-text">
-                    DATA PRIVACY <span className="iso-27018-badge-divider">/</span> PRIVACY FRAMEWORKS
+                    Data privacy <span className="iso-27018-badge-divider">/</span> Privacy frameworks
                   </span>
                 </div>
             <h1 className="iso18-hero-title">
               <span className="iso18-text-gradient">
-                SECURE PII ON <br />
-                PUBLIC CLOUDS
+                Secure PII on <br />
+                public clouds
               </span>
             </h1>
             <p className="iso18-hero-description">
@@ -158,7 +158,7 @@ const ISO27018 = () => {
                 type="button"
                 onClick={() => navigate('/contact')}
               >
-                Start Now &rarr;
+                Start Now
               </button>
             </div>
           </div>
@@ -172,7 +172,7 @@ const ISO27018 = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="iso18-overview-content">
                 <p className="iso18-overview-text">
-                  At <strong>Cyberaries</strong>, we assist organizations in implementing privacy and security measures
+                  At <strong>CyberAries</strong>, we assist organizations in implementing privacy and security measures
                   that meet <strong>ISO 27018 requirements</strong>, safeguarding sensitive customer information stored,
                   processed, or transferred through cloud services. Our approach strengthens privacy governance,
                   contractual transparency, and accountability across cloud operations.
@@ -263,7 +263,7 @@ const ISO27018 = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="iso18-section-header iso18-text-center">
               <p className="iso18-why-eyebrow">Why CyberAries</p>
-              <h2 className="iso18-section-title">Why Choose Cyberaries?</h2>
+              <h2 className="iso18-section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
           <div className="iso18-why-choose-grid">
@@ -287,7 +287,7 @@ const ISO27018 = () => {
         <div className="iso18-container">
           <ScrollReveal animation="fade-up">
             <h2 className="iso18-difference-title">
-              THE <span className="iso18-highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="iso18-highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="iso18-comparison-grid">
@@ -307,7 +307,7 @@ const ISO27018 = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="iso18-comparison-column iso18-cyberaries-col">
                 <h3 className="iso18-comparison-heading iso18-cyberaries-heading">
-                  Cyberaries ISO 27018 Compliance
+                  CyberAries ISO 27018 Compliance
                 </h3>
                 <ul className="iso18-comparison-list">
                   {difference.cyberaries.map((item, idx) => (

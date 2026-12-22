@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, CheckCircle } from 'lucide-react';
-import { caseStudiesData } from './CaseStudies';
+import { caseStudiesData } from '../data/caseStudies';
 import './CaseStudyDetail.css';
 
 const CaseStudyDetail = () => {
@@ -9,11 +9,6 @@ const CaseStudyDetail = () => {
   const item = caseStudiesData.find(cs => cs.id === id);
 
   useEffect(() => {
-    if (item) {
-      document.title = `${item.title} | CyberAries`;
-    } else {
-      document.title = "Case Study Not Found | CyberAries";
-    }
     window.scrollTo(0, 0);
   }, [item]);
 
@@ -108,9 +103,9 @@ const CaseStudyDetail = () => {
             <h3 className="report-heading">Related Services</h3>
             <div className="related-services-links">
               {item.relatedServices.map((service, index) => (
-                <span key={index} className="related-service-chip">
+                <Link key={index} to={service.link} className="related-service-chip">
                   {service.name}
-                </span>
+                </Link>
               ))}
             </div>
           </div>

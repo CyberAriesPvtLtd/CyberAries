@@ -54,7 +54,7 @@ const Manufacturing = () => {
   const solutionsData = [
     {
       title: "OT and ICS Security",
-      description: "Cyberaries provides specialized security solutions for operational technology and industrial control systems, including network segmentation, anomaly detection, and secure remote access.",
+      description: "CyberAries provides specialized security solutions for operational technology and industrial control systems, including network segmentation, anomaly detection, and secure remote access.",
       icon: <Factory size={40} />
     },
     {
@@ -84,7 +84,7 @@ const Manufacturing = () => {
     }
   ];
 
-  // Why Choose Cyberaries Data
+  // Why Choose CyberAries Data
   const whyChooseItems = [
     {
       title: "OT/ICS Security Expertise",
@@ -92,7 +92,7 @@ const Manufacturing = () => {
       icon: <Cog size={50} />
     },
     {
-      title: "350+ Clients Across Different Sectors",
+      title: "100+ Clients Across Different Sectors",
       description: "Proven expertise across diverse industries.",
       icon: <Globe size={50} />
     },
@@ -182,7 +182,7 @@ const Manufacturing = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Our Approach</p>
-              <h2 className="section-title">With Cyberaries, Build Resilient Manufacturing Security</h2>
+              <h2 className="section-title">With CyberAries, Build Resilient Manufacturing Security</h2>
               <p className="section-description">
                 Comprehensive security solutions designed for modern manufacturing and industrial environments
               </p>
@@ -212,7 +212,7 @@ const Manufacturing = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Trusted Partner</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
               <p className="section-description">
                 Trusted by manufacturing organizations across India
               </p>
@@ -235,12 +235,12 @@ const Manufacturing = () => {
         </div>
       </section>
 
-      {/* Cyberaries Difference Section */}
+      {/* CyberAries Difference Section */}
       <section className="cyberaries-difference">
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="highlight-red">CyberAries</span> difference
             </h2>          
           </ScrollReveal>
 
@@ -278,11 +278,11 @@ const Manufacturing = () => {
               </div>
             </ScrollReveal>
 
-            {/* Cyberaries Security Engineering */}
+            {/* CyberAries Security Engineering */}
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries">
                 <h3 className="comparison-heading cyberaries-heading">
-                  CYBERARIES Security Engineering
+                  CyberAries Security Engineering
                 </h3>
                 <ul className="comparison-list">
                   <li className="comparison-item">

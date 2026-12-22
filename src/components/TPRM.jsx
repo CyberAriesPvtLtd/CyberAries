@@ -63,7 +63,7 @@ export default function TPRM(){
           Request Assessment
         </a>
 
-        <a href="/services/tprm" class="tprm-btn-secondary">
+        <a href="/contact" class="tprm-btn-secondary">
           Learn More
         </a>
       </div>

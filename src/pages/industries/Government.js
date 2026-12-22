@@ -77,45 +77,45 @@ const Government = () => {
   const solutionsData = [
     {
       title: "Ensure Compliance with Data Regulations",
-      description: "Cyberaries helps government entities meet stringent data protection and compliance requirements, including data localization mandates, through robust security frameworks and regular audits. Our solutions ensure adherence to national and international standards, safeguarding sensitive citizen data and critical infrastructure.",
+      description: "CyberAries helps government entities meet stringent data protection and compliance requirements, including data localization mandates, through robust security frameworks and regular audits. Our solutions ensure adherence to national and international standards, safeguarding sensitive citizen data and critical infrastructure.",
       icon: <FileCheck size={28} />
     },
     {
       title: "Prevent Data Breaches and Unauthorized Access",
-      description: "Cyberaries deploys advanced security measures, including multi-factor authentication, encryption, and continuous monitoring, to prevent data breaches. Our proactive threat intelligence identifies and mitigates risks before they can compromise critical government systems or citizen information.",
+      description: "CyberAries deploys advanced security measures, including multi-factor authentication, encryption, and continuous monitoring, to prevent data breaches. Our proactive threat intelligence identifies and mitigates risks before they can compromise critical government systems or citizen information.",
       icon: <Shield size={28} />
     },
     {
       title: "Defend Against Hacktivism and State-Sponsored Attacks",
-      description: "Government agencies face sophisticated threats from hacktivists and state-sponsored actors. Cyberaries provides advanced threat detection, incident response capabilities, and security intelligence to defend against targeted attacks, ensuring the integrity and availability of government services.",
+      description: "Government agencies face sophisticated threats from hacktivists and state-sponsored actors. CyberAries provides advanced threat detection, incident response capabilities, and security intelligence to defend against targeted attacks, ensuring the integrity and availability of government services.",
       icon: <Lock size={28} />
     },
     {
       title: "Enhance Security for Legacy Systems",
-      description: "Many government entities rely on legacy systems that are vulnerable to modern cyber threats. Cyberaries offers specialized security solutions to protect these systems, including network segmentation, vulnerability management, and secure integration with modern infrastructure without disrupting critical operations.",
+      description: "Many government entities rely on legacy systems that are vulnerable to modern cyber threats. CyberAries offers specialized security solutions to protect these systems, including network segmentation, vulnerability management, and secure integration with modern infrastructure without disrupting critical operations.",
       icon: <Server size={28} />
     },
     {
       title: "Secure Your Hybrid Cloud Environments",
-      description: "As governments migrate to hybrid cloud environments, Cyberaries ensures seamless security across on-premises and cloud infrastructure. Our solutions provide unified visibility, threat detection, and compliance management, enabling secure digital transformation while maintaining data sovereignty.",
+      description: "As governments migrate to hybrid cloud environments, CyberAries ensures seamless security across on-premises and cloud infrastructure. Our solutions provide unified visibility, threat detection, and compliance management, enabling secure digital transformation while maintaining data sovereignty.",
       icon: <Cloud size={28} />
     },
     {
       title: "Strengthen Data and Service Security",
-      description: "Cyberaries strengthens the security of government digital services through comprehensive protection strategies, including secure application development, API security, and data encryption. We ensure citizens can access government services safely while protecting against cyber threats and data breaches.",
+      description: "CyberAries strengthens the security of government digital services through comprehensive protection strategies, including secure application development, API security, and data encryption. We ensure citizens can access government services safely while protecting against cyber threats and data breaches.",
       icon: <Database size={28} />
     }
   ];
 
-  // Why Choose Cyberaries Data
+  // Why Choose CyberAries Data
   const whyChooseItems = [
     {
-      title: "Partnered with CERT-In Empanelled",
-      description: "Recognized by the Government of India for security audits.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={28} />
     },
     {
-      title: "350+ Clients Across Different Sector",
+      title: "100+ Clients Across Different Sector",
       description: "Proven expertise across diverse industries.",
       icon: <Globe size={28} />
     },
@@ -184,7 +184,7 @@ const Government = () => {
 
             <ScrollReveal animation="fade-up" delay={200}>
               <p className="hero-description">
-                Cyberaries offers cutting-edge cybersecurity solutions tailored for the government sector. As critical infrastructures increasingly face cyber threats, safeguarding national security and public trust is paramount. Our expert team specializes in protecting government entities from ever-evolving cyber threats while ensuring seamless public service delivery.
+                CyberAries offers cutting-edge cybersecurity solutions tailored for the government sector. As critical infrastructures increasingly face cyber threats, safeguarding national security and public trust is paramount. Our expert team specializes in protecting government entities from ever-evolving cyber threats while ensuring seamless public service delivery.
               </p>
             </ScrollReveal>
 
@@ -234,7 +234,7 @@ const Government = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Our Approach</p>
-              <h2 className="section-title">Safeguard Digital Sovereignty with Cyberaries</h2>
+              <h2 className="section-title">Safeguard Digital Sovereignty with CyberAries</h2>
               <p className="section-description">
                 Comprehensive security solutions designed for government operations
               </p>
@@ -265,7 +265,7 @@ const Government = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Trusted Partner</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
               <p className="section-description">
                 Trusted expertise in protecting critical government infrastructure
               </p>
@@ -288,12 +288,12 @@ const Government = () => {
         </div>
       </section>
 
-      {/* Cyberaries Difference Section — Light + grid, matches BFSI Difference section */}
+      {/* CyberAries Difference Section — Light + grid, matches BFSI Difference section */}
       <section className="cyberaries-difference gov-light-section">
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 
@@ -331,11 +331,11 @@ const Government = () => {
               </div>
             </ScrollReveal>
 
-            {/* Cyberaries Security Engineering */}
+            {/* CyberAries Security Engineering */}
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries gov-card gov-card--featured">
                 <h3 className="comparison-heading cyberaries-heading">
-                  CYBERARIES Security Engineering
+                  CyberAries Security Engineering
                 </h3>
                 <ul className="comparison-list">
                   <li className="comparison-item">

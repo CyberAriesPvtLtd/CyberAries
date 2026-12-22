@@ -9,10 +9,6 @@ import { Landmark, TrendingUp, Building2, AppWindow, Code2, Crosshair, Server, C
 // /services/:categorySlug. To bring a new category online later, add
 // a new entry here (and, for each of its domains, a matching entry in
 // solutionDomains.js) — no changes to the page components are needed.
-//
-// `domains[].comingSoon: true` renders a disabled-style "Coming Soon"
-// card instead of an active "View Services" link, for domains that
-// don't have a built page yet.
 // ------------------------------------------------------------------
 
 export const serviceCategories = {

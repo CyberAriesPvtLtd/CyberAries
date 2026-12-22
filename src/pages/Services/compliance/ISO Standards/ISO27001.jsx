@@ -58,7 +58,7 @@ const checklist = [
 
 const why = [
     { icon: <Award size={36} strokeWidth={1.5} />, title: 'ISO 27001 Certified Practitioners', desc: 'Our team includes ISO 27001 Lead Implementers and Lead Auditors with hands-on certification experience across enterprise, BFSI, and government organizations.' },
-    { icon: <Shield size={36} strokeWidth={1.5} />, title: 'CERT In Empanelled', desc: 'Government-recognized cybersecurity firm delivering ISO 27001 implementations with proven regulatory and certification audit credentials.' },
+    { icon: <Shield size={36} strokeWidth={1.5} />, title: 'ISO/IEC 27001:2022 Certified', desc: 'CyberAries holds ISO/IEC 27001:2022 certification itself and is a registered system auditor for NSE, BSE, MCX, CDSL and NSDL.' },
     { icon: <Globe size={36} strokeWidth={1.5} />, title: 'End-to-End Implementation', desc: 'From gap analysis through risk assessment, control implementation, internal audit, and certification audit support — we handle the entire ISMS journey.' },
     { icon: <FileText size={36} strokeWidth={1.5} />, title: 'Audit Ready Documentation', desc: 'We create structured, compliant, and audit ready policies, procedures, and evidence packs tailored to your organization.' },
 ];
@@ -132,14 +132,14 @@ const ISO27001 = () => {
                                 <div className="iso27-hero-badge">
                   <Landmark size={14} className="iso27-badge-icon" />
                   <span className="iso27-badge-text">
-                    COMPLIANCE <span className="iso27-badge-divider">/</span> ISO STANDARDS
+                    Compliance <span className="iso27-badge-divider">/</span> ISO standards
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="iso27-hero-title">
-                                    <span className="iso27-grad">ISO 27001 ISMS CERTIFICATION</span>
+                                    <span className="iso27-grad">ISO 27001 ISMS certification</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -325,7 +325,7 @@ const ISO27001 = () => {
                     <ScrollReveal direction="up">
                         <div className="iso27-hdr">
                             <p className="iso27-eyebrow-red">Our Difference</p>
-                            <h2 className="iso27-diff-title">THE <span className="iso27-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="iso27-diff-title">The <span className="iso27-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="iso27-diff-grid">
@@ -346,7 +346,7 @@ const ISO27001 = () => {
                         <ScrollReveal animation="fade-left" delay={200}>
                             <div className="iso27-diff-card iso27-diff-card--featured">
                                 <h3 className="iso27-diff-heading iso27-diff-heading--ca">
-                                    CYBERARIES ISO 27001 Practice
+                                    CyberAries ISO 27001 Practice
                                 </h3>
                                 <ul className="iso27-diff-list">
                                     {ca.map((item, i) => (

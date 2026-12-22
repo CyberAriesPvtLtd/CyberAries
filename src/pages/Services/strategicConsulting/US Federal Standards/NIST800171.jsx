@@ -145,14 +145,14 @@ const NIST800171 = () => {
                                 <div className="nist171-hero-badge">
                   <Landmark size={14} className="nist171-badge-icon" />
                   <span className="nist171-badge-text">
-                    STRATEGIC CONSULTING <span className="nist171-badge-divider">/</span> US FEDERAL STANDARDS
+                    Strategic consulting <span className="nist171-badge-divider">/</span> US federal standards
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="nist171-hero-title">
-                                    <span className="nist171-grad">NIST SP 800-171 <br /> COMPLIANCE &amp; CMMC</span>
+                                    <span className="nist171-grad">NIST SP 800-171 <br /> compliance &amp; CMMC</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -338,7 +338,7 @@ const NIST800171 = () => {
                     <ScrollReveal direction="up">
                         <div className="nist171-hdr">
                             <p className="nist171-eyebrow-red">Our Difference</p>
-                            <h2 className="nist171-diff-title">THE <span className="nist171-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="nist171-diff-title">The <span className="nist171-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="nist171-diff-grid">

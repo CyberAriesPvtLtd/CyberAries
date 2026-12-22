@@ -8,7 +8,7 @@
 /* Premium Dark Hero styling */
 .bg-dark-cyber-detail {
   position: relative;
-  background-color: #08080a; /* Deep black to match main hero */
+  background-color: #0d0708; /* Deep black to match main hero */
   padding: 120px 0 60px 0;
   overflow: hidden;
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
@@ -22,8 +22,8 @@
   height: 100%;
   background-size: 50px 50px;
   background-image: 
-    linear-gradient(to right, rgba(208, 5, 13, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(208, 5, 13, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(224, 19, 44, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(224, 19, 44, 0.03) 1px, transparent 1px);
 }
 
 .hero-glow-detail {
@@ -32,7 +32,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle at 80% 20%, rgba(208, 5, 13, 0.06) 0%, transparent 60%);
+  background: radial-gradient(circle at 80% 20%, rgba(224, 19, 44, 0.06) 0%, transparent 60%);
 }
 
 .article-hero-content {
@@ -53,18 +53,18 @@
 }
 
 .back-link:hover {
-  color: #F63136;
+  color: #e0132c;
 }
 
 .article-badge-category {
   display: inline-block;
   font-size: 11px;
   font-weight: 700;
-  color: #F63136; /* Bright high-contrast red */
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  border: 1px solid rgba(208, 5, 13, 0.35);
-  background-color: rgba(208, 5, 13, 0.08);
+  color: #e0132c; /* Bright high-contrast red */
+  letter-spacing: 0;
+  text-transform: none;
+  border: 1px solid rgba(224, 19, 44, 0.35);
+  background-color: rgba(224, 19, 44, 0.08);
   padding: 4px 10px;
   border-radius: 4px;
   margin-bottom: 16px;
@@ -116,9 +116,9 @@
 
 /* Takeaways Box */
 .takeaways-box {
-  background-color: #f7f7f9;
+  background-color: #f7f1f1;
   border: 1px solid rgba(0, 0, 0, 0.06);
-  border-radius: 8px;
+  border-radius: 3px;
   padding: 32px;
   margin-bottom: 40px;
 }
@@ -130,13 +130,13 @@
   font-family: var(--heading-font);
   font-size: 14px;
   font-weight: 800;
-  color: #111013;
+  color: #0d0708;
   margin: 0 0 20px 0;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
 }
 
 .takeaways-title-icon {
-  color: #D0050D;
+  color: #e0132c;
 }
 
 .takeaways-list {
@@ -158,20 +158,20 @@
   font-family: var(--heading-font);
   font-size: 15px;
   font-weight: 700;
-  color: #D0050D;
+  color: #e0132c;
   margin-top: 2px;
 }
 
 .takeaway-text {
   font-size: 15px;
-  color: #444455;
+  color: #5a4a4d;
   line-height: 1.5;
 }
 
 /* Rich Content styling */
 .article-content-rich {
   font-size: 17px;
-  color: #222233;
+  color: #1c0f11;
   line-height: 1.85;
   margin-bottom: 48px;
 }
@@ -190,7 +190,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #111013;
+  color: #0d0708;
   font-weight: 700;
   text-decoration: none;
   font-size: 14px;
@@ -198,13 +198,13 @@
 }
 
 .back-to-insights-footer-btn:hover {
-  color: #D0050D;
+  color: #e0132c;
 }
 
 /* NOT FOUND STATE */
 .article-not-found {
   padding: 120px 0;
-  background-color: #f7f7f9;
+  background-color: #f7f1f1;
 }
 
 .back-to-insights-btn {
@@ -212,9 +212,9 @@
   align-items: center;
   gap: 8px;
   color: #ffffff;
-  background-color: #D0050D;
+  background-color: #e0132c;
   padding: 10px 20px;
-  border-radius: 6px;
+  border-radius: 3px;
   text-decoration: none;
   font-weight: 600;
   margin-top: 20px;
@@ -222,7 +222,7 @@
 }
 
 .back-to-insights-btn:hover {
-  background-color: #9D0000;
+  background-color: #a10a1f;
 }
 
 /* RESPONSIVE */

@@ -91,8 +91,8 @@ const CloudPenetrationTesting = () => {
       icon: <Cloud size={30} strokeWidth={1.75} />
     },
     {
-      title: "Partnered with CERT In Empanelled",
-      description: "Government recognized for conducting advanced security assessments.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={30} strokeWidth={1.75} />
     },
     {
@@ -143,13 +143,13 @@ const CloudPenetrationTesting = () => {
             <div className="cpt-hero-badge">
                   <Landmark size={14} className="cpt-badge-icon" />
                   <span className="cpt-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="cpt-badge-divider">/</span> CLOUD SECURITY
+                    Infrastructure & cloud <span className="cpt-badge-divider">/</span> Cloud security
                   </span>
                 </div>
             <h1 className="cpt-hero-title">
               <span className="cpt-text-gradient">
-                CLOUD PENETRATION TESTING <br />
-                &amp; ATTACK SIMULATION
+                Cloud penetration testing <br />
+                &amp; attack simulation
               </span>
             </h1>
             <p className="cpt-hero-description">
@@ -182,14 +182,14 @@ const CloudPenetrationTesting = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="cpt-overview-content">
                 <p className="cpt-overview-text">
-                  At <strong>Cyberaries</strong>, we conduct <strong>advanced cloud penetration testing</strong>{' '}
+                  At <strong>CyberAries</strong>, we conduct <strong>advanced cloud penetration testing</strong>{' '}
                   to uncover security weaknesses through simulated attacks targeting your cloud infrastructure,
                   applications, and services. Our ethical hackers employ real-world tactics to identify vulnerabilities
                   before malicious actors can exploit them.
                 </p>
                 <p className="cpt-overview-text">
                   We help organizations build <strong>resilient, defense in depth cloud security</strong>{' '}
-                  with comprehensive testing coverage and actionable remediation guidance. <strong>Cyberaries</strong> delivers
+                  with comprehensive testing coverage and actionable remediation guidance. <strong>CyberAries</strong> delivers
                   detailed reporting, proof of concept exploits, and ongoing advisory support for continuous security improvement.
                 </p>
               </div>
@@ -273,7 +273,7 @@ const CloudPenetrationTesting = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="cpt-section-header cpt-text-center">
               <p className="cpt-why-eyebrow">Why CyberAries</p>
-              <h2 className="cpt-section-title">Why Choose Cyberaries?</h2>
+              <h2 className="cpt-section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -298,8 +298,8 @@ const CloudPenetrationTesting = () => {
         <div className="cpt-container">
           <ScrollReveal animation="fade-up">
             <h2 className="cpt-difference-title">
-              THE <span className="cpt-highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="cpt-highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -321,7 +321,7 @@ const CloudPenetrationTesting = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="cpt-comparison-column cpt-cyberaries-col">
                 <h3 className="cpt-comparison-heading cpt-cyberaries-heading">
-                  Cyberaries Cloud Penetration Testing
+                  CyberAries Cloud Penetration Testing
                 </h3>
                 <ul className="cpt-comparison-list">
                   {difference.cyberaries.map((item, idx) => (
