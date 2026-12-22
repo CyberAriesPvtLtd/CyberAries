@@ -113,7 +113,7 @@ const Footer = () => {
               <li><Link to="/services">Our Services</Link></li>
               <li><Link to="/about">About Us</Link></li>
               <li><Link to="/credentials">Credentials</Link></li>
-              <li><Link to="/which-audit">Which Test or Audit Do I Need?</Link></li>
+              <li><Link to="/which-audit">Which Test or Audit?</Link></li>
               <li><Link to="/faq">Questions and Answers</Link></li>
               <li>
                 <a
