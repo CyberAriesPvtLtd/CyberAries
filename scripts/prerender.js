@@ -13,6 +13,8 @@ const webpack = require('webpack');
 const paths = require('react-scripts/config/paths');
 const createConfig = require('react-scripts/config/webpack.config');
 
+const { pageCss } = require('./pageCss');
+
 const buildDir = paths.appBuild;
 const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cyberaries-prerender-'));
 
@@ -62,11 +64,23 @@ const main = async () => {
   if (!fontFile) throw new Error('The Archivo font is missing from the build.');
   const preloadFont = `<link rel="preload" href="/static/media/${fontFile}" as="font" type="font/woff2" crossorigin="">`;
 
+  // The site's stylesheet is large because it covers every page. Each page gets
+  // the rules it needs inline, so it can show at once. src/index.js then loads
+  // the whole stylesheet before React takes over.
+  const sheetTag = template.match(/<link href="([^"]+\.css)" rel="stylesheet">/);
+  if (!sheetTag) throw new Error('The stylesheet link is missing from build/index.html.');
+  const [sheetLink, sheetHref] = sheetTag;
+  const cssFor = pageCss(fs.readFileSync(path.join(buildDir, sheetHref), 'utf8'));
+
   const fill = (page, routePath) => {
-    const html = app.render(routePath);
+    // React writes its image preloads ahead of the page. They belong in <head>.
+    const [, preloads, html] = app.render(routePath).match(/^((?:<link [^>]*>)*)([\s\S]*)$/);
     if (!page.noindex && !/<h1[\s>]/.test(html)) throw new Error(`No <h1> rendered for ${routePath}`);
     return template
-      .replace(/<title>.*?<\/title>/, () => renderHead(app.headTags(page)) + preloadFont)
+      .replace(/<title>.*?<\/title>/, () => renderHead(app.headTags(page)) + preloadFont + preloads)
+      .replace(sheetLink, () => `<style>${cssFor(html + template)}</style>`
+        + `<link rel="preload" href="${sheetHref}" as="style" fetchpriority="low" data-site-css="">`
+        + `<noscript>${sheetLink}</noscript>`)
       .replace('<div id="root"></div>', () => `<div id="root">${html}</div>`);
   };
   const write = (file, content) => {

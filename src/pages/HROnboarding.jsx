@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./HROnboarding.css";
-import logoImage from "../images/logos/cyberaries-logo.png";
+import logoImage from "../images/logos/cyberaries-logo.webp";
 
 const initialForm = {
     recordType: "Intern",

@@ -619,7 +619,7 @@
 @media (prefers-reduced-motion: no-preference) {
   .hm-trail {
     animation: hm-enter 0.9s var(--ease) both;
-    animation-delay: calc(0.05s + var(--intro, 0ms));
+    animation-delay: 0.05s;
   }
 
   /* Each row's rule is drawn from the left, then its text appears. */

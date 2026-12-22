@@ -16,7 +16,7 @@ import {
   RotateCcw,
   Home
 } from "lucide-react";
-import logoImage from "../images/logos/cyberaries-logo.png";
+import logoImage from "../images/logos/cyberaries-logo.webp";
 import "./appointment.css";
 
 const MONTH_NAMES = [
