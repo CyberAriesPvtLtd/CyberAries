@@ -33,7 +33,7 @@ const Home = () => (
       <Crescent id="hm-moon-hero" from="#ff2b43" via="#b80c23" to="#4a0611" />
       <div className="hm-intro">
         <p className="hm-by">Trusted by 100+ organisations</p>
-        <h1><Words>Find it before the regulator does.</Words></h1>
+        <h1><Words>Find it before an attacker does.</Words></h1>
         <p className="hm-lead">CyberAries is an independent cybersecurity audit firm in Mumbai. We carry out SEBI, RBI and exchange audits and penetration testing for regulated businesses.</p>
         <ul className="hm-facts">
           <li><Tick order={0} />{isoCertification} certified</li>
