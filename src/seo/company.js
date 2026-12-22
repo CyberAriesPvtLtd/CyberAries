@@ -40,8 +40,7 @@ export const company = {
   ],
   sameAs: [
     'https://www.linkedin.com/company/cyberaries/',
-    'https://x.com/Cyberarmorknigt',
-    'https://www.instagram.com/cyberarmorknight/',
+    'https://www.instagram.com/cyberariespvtltd/',
     'https://medium.com/@cyberaries',
   ],
 };
