@@ -33,7 +33,7 @@ const Home = () => (
       <Crescent id="hm-moon-hero" from="#ff2b43" via="#b80c23" to="#4a0611" />
       <div className="hm-intro">
         <p className="hm-by">Trusted by 100+ organisations</p>
-        <h1><Words>Find it before an attacker does.</Words></h1>
+        <h1><Words>One registered auditor for your exchanges and depositories.</Words></h1>
         <p className="hm-lead">CyberAries is an independent cybersecurity audit firm in Mumbai. We carry out SEBI, RBI and exchange audits and penetration testing for regulated businesses.</p>
         <ul className="hm-facts">
           <li><Tick order={0} />{isoCertification} certified</li>
@@ -48,12 +48,10 @@ const Home = () => (
       <AuditSheet />
     </section>
 
-    {/* Order: who trusts us, what we do, how we work, results, why us, proof, more to read. */}
-    <ClientWall />
-
+    {/* Order: positioning, services, proof, method, trust, next steps. */}
     <section className="hm-sec hm-svc" id="services">
       <Reveal className="hm-head">
-        <h2><Words>Cybersecurity services</Words></h2>
+        <h2><Words>Our services</Words></h2>
         <p>From a single app to your whole network, we test it, tell you what is wrong and show you what to fix first.</p>
       </Reveal>
       <ul className="hm-cats">
@@ -77,6 +75,8 @@ const Home = () => (
       <Link className="hm-btn w" to="/which-audit">See it by type of business</Link>
     </Reveal>
 
+    <Credentials />
+
     <SecureSteps />
 
     <Reveal as="section" className="hm-sec hm-four">
@@ -91,18 +91,9 @@ const Home = () => (
       </ol>
     </Reveal>
 
-    <Reveal as="section" className="hm-sec hm-mis hm-dark">
-      <Crescent id="hm-moon-mission" from="#ff2b43" via="#b80c23" to="#4a0611" />
-      <h2><Words>Your security, our mission</Words></h2>
-      <p>We find the gaps, explain them in plain English and check that the fixes worked. That is how you stay ahead of attackers and ready for regulators.</p>
-      <h3>Trusted. Proven. Secure.</h3>
-      <Facts items={results} />
-      <Facts items={teamFacts} />
-    </Reveal>
-
-    <Reveal as="section" className="hm-sec hm-why">
+    <Reveal as="section" className="hm-sec hm-why hm-tinted">
       <div className="hm-head">
-        <h2><Words>Why companies choose CyberAries</Words></h2>
+        <h2><Words>Why organisations choose CyberAries</Words></h2>
         <p>We look at every part of your security, so your business stays protected and ready for its next audit.</p>
       </div>
       <ul>
@@ -112,9 +103,14 @@ const Home = () => (
       </ul>
     </Reveal>
 
-    <Testimonials />
-
-    <Credentials />
+    <Reveal as="section" className="hm-sec hm-mis hm-dark">
+      <Crescent id="hm-moon-mission" from="#ff2b43" via="#b80c23" to="#4a0611" />
+      <h2><Words>Your security, our mission</Words></h2>
+      <p>We find the gaps, explain them in plain English and check that the fixes worked. That is how you stay ahead of attackers and ready for regulators.</p>
+      <h3>Trusted. Proven. Secure.</h3>
+      <Facts items={results} />
+      <Facts items={teamFacts} />
+    </Reveal>
 
     <Reveal as="section" className="hm-sec hm-ind">
       <h2><Words>We never audit our own work.</Words></h2>
@@ -124,6 +120,10 @@ const Home = () => (
         <p><Link to="/credentials">How we stay independent</Link></p>
       </div>
     </Reveal>
+
+    <Testimonials />
+
+    <ClientWall />
 
     <Reveal as="section" className="hm-sec hm-news">
       <div className="hm-head">

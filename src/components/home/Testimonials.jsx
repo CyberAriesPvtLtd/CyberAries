@@ -22,7 +22,7 @@ const Testimonials = () => {
   return (
     <Reveal as="section" className="hm-sec hm-tst">
       <div className="hm-head">
-        <h2><Words>Hear it from our clients</Words></h2>
+        <h2><Words>What our clients say</Words></h2>
         <div>
           <p>From funds, advisers and fintech companies we have audited and tested.</p>
           <div className="hm-arr">
