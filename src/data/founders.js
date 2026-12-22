@@ -1,5 +1,5 @@
 // Founder details shown on /about, in structured data and in llms.txt.
-// Source: CyberAries Group company profile (October 2026). Add a LinkedIn
+// Source: company profile (October 2026). Add a LinkedIn
 // address only once it is confirmed; the link is hidden when it is empty.
 export const founders = [
   {
@@ -21,17 +21,5 @@ export const founders = [
     listLabel: 'Expertise',
     list: ['Regulatory audits', 'IS audit', 'Governance'],
     linkedin: '',
-  },
-  {
-    name: 'Unnati Shinde',
-    initials: 'US',
-    role: 'Co-Founder & CEO, Arysec',
-    // Arysec is a separate firm. Keep its services out of CyberAries' offer.
-    sisterCompany: true,
-    previously: 'Internal Audit Lead, Pine Labs',
-    bio: 'Runs our sister firms Arysec Consultancy and Arysec Academy, which work separately from CyberAries audits.',
-    listLabel: 'Expertise',
-    list: ['Internal audit', 'Risk & controls', 'Fintech'],
-    linkedin: 'https://www.linkedin.com/in/unnati-shinde-859491219/',
   },
 ];

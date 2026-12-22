@@ -60,8 +60,7 @@ const marqueeRevealVariants = {
 };
 
 // Client roster. Only list a client here once written permission to use its
-// name is on file. Every name below also appears in the Home testimonials or
-// was already shown with a logo. Entries without a logoUrl show initials; to
+// name is on file. Entries without a logoUrl show initials; to
 // add a logo, put the file in src/images/clients/ and import it above.
 const defaultCompanies = [
   { id: 'etonhurst', name: 'Etonhurst', logoUrl: ethonhurstLogo },
@@ -88,6 +87,22 @@ const defaultCompanies = [
   { id: 'twox-capital', name: 'TwoX Capital', logoUrl: twoXCapitalLogo },
   { id: 'river-rocks', name: 'River Rocks' },
   { id: 'sampattika', name: 'Sampattika Fund' },
+  { id: 'prime-securities', name: 'Prime Securities' },
+  { id: 'axilor', name: 'Axilor' },
+  { id: 'eximius-vc', name: 'Eximius VC' },
+  { id: 'mitcon-credentia', name: 'MITCON Credentia Trusteeship' },
+  { id: 'rgsl-group', name: 'RGSL Group' },
+  { id: 'dhaval-vussonji', name: 'Dhaval Vussonji & Partners' },
+  { id: 'hyperface', name: 'Hyperface' },
+  { id: 'pegasus-growth', name: 'Pegasus Growth' },
+  { id: 'matterhorn', name: 'Matterhorn' },
+  { id: 'knightstone-capital', name: 'Knightstone Capital' },
+  { id: 'axia', name: 'Axia Asset Management' },
+  { id: 'onterra-capital', name: 'Onterra Capital' },
+  { id: 'prayog-advisors', name: 'Prayog Advisors' },
+  { id: 'promore', name: 'Promore' },
+  { id: 'relentless-it', name: 'Relentless IT' },
+  { id: 'bharat-edge', name: 'Bharat Edge Group' },
 ];
 
 const TrustedCompanies = ({ companies = defaultCompanies }) => {

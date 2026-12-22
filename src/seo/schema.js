@@ -34,7 +34,7 @@ const organization = {
     closes: '18:00',
   },
   areaServed: { '@type': 'Country', name: 'India' },
-  founder: founders.filter((f) => !f.sisterCompany).map((f) => ({
+  founder: founders.map((f) => ({
     '@type': 'Person',
     name: f.name,
     jobTitle: f.role,
