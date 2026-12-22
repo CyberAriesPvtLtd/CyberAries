@@ -55,7 +55,13 @@ const main = async () => {
   const app = require(path.join(outDir, 'server.js'));
   await app.preloadAll();
 
-  const template = fs.readFileSync(path.join(buildDir, 'index.html'), 'utf8');
+  // data-cfasync="false" tells Cloudflare's Rocket Loader to leave the app's
+  // script alone. It delays scripts, and the tag must come before src.
+  const template = fs.readFileSync(path.join(buildDir, 'index.html'), 'utf8')
+    .replace(/<script defer="defer" src=/g, '<script data-cfasync="false" defer="defer" src=');
+  if (!template.includes('<script data-cfasync="false" defer="defer" src="/static/js/main')) {
+    throw new Error('The app script tag is missing from build/index.html.');
+  }
   if (!template.includes('<div id="root"></div>')) {
     throw new Error('build/index.html is missing or already prerendered. Run `npm run build`.');
   }
