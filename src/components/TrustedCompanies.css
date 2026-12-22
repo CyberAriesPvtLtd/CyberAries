@@ -128,40 +128,32 @@
   padding: 0 15px;
 }
 
-/* Fixed-height stage so every entry — image logo or monogram
-   placeholder — lines up on the same baseline regardless of the
+/* Fixed-height stage so every entry — image logo or name
+   in type — lines up on the same baseline regardless of the
    source logo's natural aspect ratio. */
 .trusted-companies-logo-mark {
-  height: 48px;
+  height: 60px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .trusted-companies-logo-img {
-  height: 40px;
+  height: 56px;
   max-width: 180px;
   width: auto;
   object-fit: contain;
   transition: transform 0.35s ease;
 }
 
-/* Monogram badge shown when no logoUrl is supplied yet — a neutral,
-   enterprise-style stand-in rather than leaving a blank slot. */
-.trusted-companies-logo-placeholder {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(208, 5, 13, 0.06);
-  border: 1px solid rgba(208, 5, 13, 0.16);
-  color: #D0050D;
-  font-size: 0.95rem;
+/* Clients whose logo file is not on hand: the name itself, set in type. */
+.trusted-companies-logo-wordmark {
+  color: #2a2a2a;
+  font-size: 1.15rem;
   font-weight: 700;
-  letter-spacing: 0.5px;
-  transition: transform 0.35s ease, background 0.35s ease, border-color 0.35s ease;
+  line-height: 1.25;
+  max-width: 210px;
+  text-align: center;
 }
 
 .trusted-companies-logo-name {
@@ -175,12 +167,6 @@
 }
 
 .trusted-companies-logo-item:hover .trusted-companies-logo-img {
-  transform: scale(1.08);
-}
-
-.trusted-companies-logo-item:hover .trusted-companies-logo-placeholder {
-  background: rgba(208, 5, 13, 0.1);
-  border-color: rgba(208, 5, 13, 0.3);
   transform: scale(1.08);
 }
 
@@ -209,12 +195,7 @@
   }
 
   .trusted-companies-logo-img {
-    height: 34px;
-  }
-
-  .trusted-companies-logo-placeholder {
-    width: 42px;
-    height: 42px;
+    height: 48px;
   }
 
   .trusted-companies-logo-name {
@@ -251,17 +232,11 @@
   }
 
   .trusted-companies-logo-img {
-    height: 28px;
+    height: 42px;
   }
 
   .trusted-companies-logo-mark {
-    height: 40px;
-  }
-
-  .trusted-companies-logo-placeholder {
-    width: 36px;
-    height: 36px;
-    font-size: 0.8rem;
+    height: 46px;
   }
 
   .trusted-companies-logo-name {
