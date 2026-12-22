@@ -31,7 +31,7 @@ export const auditGuides = {
     extra: { label: 'MCX circulars', url: 'https://www.mcxindia.com' },
     related: [
       { to: '/services/regulatory/nse-cyber-audit', label: 'NSE audit' }, { to: '/services/regulatory/bse-cyber-audit', label: 'BSE audit' },
-      { to: '/services/regulatory/depository-participant-audit', label: 'Depository participant audit' }, { to: '/which-audit', label: 'Which audit do I need?' },
+      { to: '/services/regulatory/depository-participant-audit', label: 'Depository participant audit' }, { to: '/sebi-cscrf-guide', label: 'SEBI categories and dates' },
     ],
   },
 
@@ -59,7 +59,7 @@ export const auditGuides = {
     sourceKeys: ['cscrf', 'clarifications', 'faq'],
     related: [
       { to: '/services/regulatory/sebi-cyber-audit', label: 'SEBI cyber audit' }, { to: '/services/regulatory/nse-cyber-audit', label: 'NSE audit' },
-      { to: '/services/regulatory/mcx-system-audit', label: 'MCX audit' }, { to: '/which-audit', label: 'Which audit do I need?' },
+      { to: '/services/regulatory/mcx-system-audit', label: 'MCX audit' }, { to: '/sebi-cscrf-guide', label: 'SEBI categories and dates' },
     ],
   },
 
@@ -87,7 +87,7 @@ export const auditGuides = {
     sourceKeys: ['cscrf', 'clarifications', 'faq'],
     related: [
       { to: '/services/regulatory/sebi-cyber-audit', label: 'SEBI cyber audit' }, { to: '/services/vulnerability-assessment', label: 'Vulnerability assessment' },
-      { to: '/services/privacy/dpdp', label: 'DPDP assessment' }, { to: '/which-audit', label: 'Which audit do I need?' },
+      { to: '/services/privacy/dpdp', label: 'DPDP assessment' }, { to: '/sebi-cscrf-guide', label: 'SEBI categories and dates' },
     ],
   },
 };

@@ -92,7 +92,7 @@ const organization = {
 // we last read them. Change `reviewed` only after reading them again.
 const cited = (reviewed, ...keys) => ({ reviewed, citation: keys.map((key) => ({ '@type': 'CreativeWork', name: sources[key].label, url: sources[key].url })) });
 const ruled = {
-  '/which-audit': cited('2026-12-22', 'cscrf', 'clarifications', 'faq', 'nseSystem', 'nseCyber', 'bseMaster'),
+  '/sebi-cscrf-guide': cited('2026-12-22', 'cscrf', 'clarifications', 'faq', 'nseSystem', 'nseCyber', 'bseMaster'),
   '/credentials': cited('2026-12-22', 'nseSystem', 'nseCyber', 'cscrf'),
   '/services/regulatory/cscrf-aif-audit': cited('2026-12-22', 'cscrf', 'clarifications', 'faq'),
 };

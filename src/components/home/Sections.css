@@ -339,6 +339,19 @@
   background: var(--k);
 }
 
+.hm .hm-tinted {
+  background: var(--tint);
+}
+
+.hm .hm-tinted .hm-firms th,
+.hm .hm-tinted .hm-firms td {
+  border-bottom-color: #cdb9bb;
+}
+
+.hm .hm-tinted .hm-firms thead th {
+  border-bottom-color: var(--ink);
+}
+
 .hm .hm-firms {
   width: 100%;
   border-collapse: collapse;

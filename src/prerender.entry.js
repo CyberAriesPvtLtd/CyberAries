@@ -11,8 +11,9 @@ import { company, summary } from './seo/company';
 import { founders } from './data/founders';
 import { faqGroups, faqsByPath } from './data/faqs';
 import * as audits from './data/whichAudit';
+import * as needs from './data/needs';
 
-export { allPages, NOT_FOUND, headTags, urlFor, reviewedOn, company, summary, founders, faqGroups, faqsByPath, audits };
+export { allPages, NOT_FOUND, headTags, urlFor, reviewedOn, company, summary, founders, faqGroups, faqsByPath, audits, needs };
 
 export const preloadAll = () => Promise.all(routes.map(({ Page }) => Page.preload()));
 

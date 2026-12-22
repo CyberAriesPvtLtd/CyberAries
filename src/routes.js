@@ -97,6 +97,7 @@ const FedRAMPAssessment = page(() => import('./pages/Services/compliance/Global 
 const ServicesIndex = page(() => import('./pages/Services/ServicesIndex'));
 const AuditGuide = page(() => import('./pages/AuditGuide'));
 const WhichAudit = page(() => import('./pages/WhichAudit'));
+const SebiGuide = page(() => import('./pages/SebiGuide'));
 const Credentials = page(() => import('./pages/Credentials'));
 const FaqPage = page(() => import('./pages/FaqPage'));
 const NotFound = page(() => import('./pages/NotFound'));
@@ -105,7 +106,7 @@ const NotFound = page(() => import('./pages/NotFound'));
 // other page gets the shared black and red theme (src/styles/theme.css).
 const ownDesign = new Set([
   Home, About, Contact, ServicesIndex, ServiceCategoryPage, SolutionDomainPage,
-  AuditGuide, WhichAudit, Credentials, FaqPage, NotFound, GRC, DPDPA, TPRM, AprilFool, HROnboarding,
+  AuditGuide, WhichAudit, SebiGuide, Credentials, FaqPage, NotFound, GRC, DPDPA, TPRM, AprilFool, HROnboarding,
 ]);
 
 export const routes = [
@@ -117,6 +118,7 @@ export const routes = [
   { path: '/careers', Page: Careers },
   { path: '/credentials', Page: Credentials },
   { path: '/which-audit', Page: WhichAudit },
+  { path: '/sebi-cscrf-guide', Page: SebiGuide },
   { path: '/faq', Page: FaqPage },
   { path: '/terms-conditions', Page: TermsConditions },
   { path: '/privacy-policy', Page: PrivacyPolicy },

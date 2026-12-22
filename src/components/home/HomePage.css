@@ -730,7 +730,7 @@
     padding-top:44px;
     gap:40px;
   }
-  .hm .hm-hero>div:first-child {
+  .hm .hm-hero .hm-intro {
     padding:0 var(--pad) 0 0;
   }
   .hm .hm-hero .hm-moon {

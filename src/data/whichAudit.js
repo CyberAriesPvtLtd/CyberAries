@@ -1,6 +1,6 @@
-// Which audits apply to which type of firm. Used on Home (rows with `home`),
-// on /which-audit and in the audit guides. Every figure below was read in the
-// circular named in `sources` (December 2026). Recheck before changing one.
+// SEBI and exchange audit rules, used on /sebi-cscrf-guide and in the audit
+// guides. Every figure below was read in the circular named in `sources`
+// (December 2026). Recheck before changing one.
 
 export const sources = {
   cscrf: { label: 'SEBI, Cybersecurity and Cyber Resilience Framework, 20 August 2024', url: 'https://nsearchives.nseindia.com/content/circulars/INSP63502.pdf' },
@@ -13,61 +13,31 @@ export const sources = {
 
 const reg = (slug) => `/services/regulatory/${slug}`;
 
-export const firms = [
+export const sebiFirms = [
   {
-    id: 'stock-broker', home: true, firm: 'Stock broker or trading member', rules: 'SEBI CSCRF, NSE, BSE and MCX circulars',
+    id: 'stock-broker', title: 'Stock broker or trading member', by: 'SEBI CSCRF, NSE, BSE and MCX circulars',
     need: 'A system audit every six months if you offer algo trading. Otherwise yearly, or once in two years for smaller members. A yearly or half-yearly cyber audit, depending on your SEBI category.',
     links: [{ to: reg('nse-cyber-audit'), label: 'NSE audit' }, { to: reg('bse-cyber-audit'), label: 'BSE audit' }, { to: reg('mcx-system-audit'), label: 'MCX audit' }],
   },
   {
-    id: 'depository-participant', home: true, firm: 'Depository participant', rules: 'SEBI CSCRF, CDSL and NSDL circulars',
+    id: 'depository-participant', title: 'Depository participant', by: 'SEBI CSCRF, CDSL and NSDL circulars',
     need: 'If you are not also a stock broker, SEBI places you in its Qualified category: a cyber audit at least twice a year. If you are, the broker limits decide.',
     links: [{ to: reg('depository-participant-audit'), label: 'CDSL and NSDL audit' }],
   },
   {
-    id: 'fund-manager', home: true, firm: 'AIF or venture fund manager', rules: 'SEBI CSCRF',
+    id: 'fund-manager', title: 'AIF or venture fund manager', by: 'SEBI CSCRF',
     need: 'Vulnerability assessment and penetration testing (VAPT) at least once a year for every size. A yearly cyber audit as well, once the funds you manage pass \u20b93,000 crore.',
     links: [{ to: reg('cscrf-aif-audit'), label: 'CSCRF for funds' }],
   },
   {
-    id: 'merchant-banker', home: true, firm: 'Merchant banker', rules: 'SEBI CSCRF',
+    id: 'merchant-banker', title: 'Merchant banker', by: 'SEBI CSCRF',
     need: 'A cyber audit and VAPT at least once a year. Issue management work such as IPOs puts you in the mid-size category; other merchant bankers are small-size.',
     links: [{ to: reg('sebi-cyber-audit'), label: 'SEBI cyber audit' }],
   },
   {
-    id: 'portfolio-manager', firm: 'Portfolio manager', rules: 'SEBI CSCRF',
+    id: 'portfolio-manager', title: 'Portfolio manager', by: 'SEBI CSCRF',
     need: 'VAPT at least once a year. A yearly cyber audit as well if you manage more than \u20b93,000 crore.',
     links: [{ to: reg('sebi-cyber-audit'), label: 'SEBI cyber audit' }],
-  },
-  {
-    id: 'bank-nbfc', home: true, firm: 'Bank or NBFC', rules: 'RBI directions',
-    need: 'Checks against the RBI cyber security framework or the RBI rules for NBFCs, plus regular penetration testing. We confirm the cycle for your type of licence.',
-    links: [{ to: reg('rbi-cyber-framework'), label: 'Banks' }, { to: reg('rbi-nbfc-guidelines'), label: 'NBFCs' }],
-  },
-  {
-    id: 'payment-operator', firm: 'Payment system operator', rules: 'RBI payment and data storage directions',
-    need: 'A payment system security audit, and an audit showing that payment data is stored only in India.',
-    links: [{ to: reg('rbi-payment-systems'), label: 'Payment systems' }, { to: reg('data-localization'), label: 'Data localisation' }],
-  },
-  {
-    id: 'insurer', home: true, firm: 'Insurer or online insurance platform', rules: 'IRDAI guidelines',
-    need: 'An audit of your self-network platform and the controls around policyholder data.',
-    links: [{ to: reg('irdai-isnp'), label: 'IRDAI audit' }],
-  },
-  {
-    id: 'aadhaar', firm: 'Aadhaar user agency (AUA or KUA)', rules: 'UIDAI requirements',
-    need: 'A security audit of the applications and systems that use Aadhaar authentication.',
-    links: [{ to: reg('uidai-compliance'), label: 'UIDAI audit' }],
-  },
-  {
-    id: 'software', home: true, firm: 'Software or SaaS company', rules: 'Customer contracts, ISO 27001, SOC 2',
-    need: 'Web, mobile, API and cloud penetration testing before a big release or a customer review, and an ISO 27001 or SOC 2 assessment when buyers ask for one.',
-    links: [{ to: '/services/web-app-security', label: 'Web testing' }, { to: '/services/compliance/iso-27001', label: 'ISO 27001' }, { to: '/services/soc-compliance/soc-2', label: 'SOC 2' }],
-  },
-  {
-    id: 'personal-data', firm: 'Any business that holds personal data', rules: 'DPDP Act, 2023 and DPDP Rules, 2025',
-    need: 'A check of your notices, consent, security and response to requests before the main duties begin on 13 May 2027.',
-    links: [{ to: '/services/privacy/dpdp', label: 'DPDP assessment' }],
   },
 ];
 
