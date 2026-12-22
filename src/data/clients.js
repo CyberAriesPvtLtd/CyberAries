@@ -33,6 +33,7 @@ import dhavalVussonjiLogo from '../images/clients/dhaval-vussonji.webp';
 import knightstoneCapitalLogo from '../images/clients/knightstone-capital.webp';
 import matterhornLogo from '../images/clients/matterhorn.webp';
 import sampattikaLogo from '../images/clients/sampattika.webp';
+import tetrationLogo from '../images/clients/tetration.webp';
 
 export const clients = [
   { id: 'prime-securities', name: 'Prime Securities', logo: primeSecuritiesLogo },
@@ -69,7 +70,7 @@ export const clients = [
   { id: 'nc-venture-partners', name: 'NC Venture Partners' },
   { id: 'zero-one-aif', name: 'Zero One AIF' },
   { id: 'superlatives-capital', name: 'Superlatives Capital' },
-  { id: 'trinetra', name: 'Trinetra Strategic' },
+  { id: 'trinetra', name: 'Tetration Ventures (Trinetra Strategic)', logo: tetrationLogo, background: '#1e242e' },
   { id: 'value-angels', name: 'Value Angels Network' },
   { id: 'biiig', name: 'BIIIG Management' },
   { id: 'river-rocks', name: 'River Rocks' },

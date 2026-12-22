@@ -128,7 +128,7 @@ const MobileAppSecurity = () => {
   const whyChooseItems = [
     {
       title: "Certified Expertise",
-      description: "Government recognized and experienced mobile security professionals.",
+      description: "An ISO/IEC 27001:2022 certified firm with experienced mobile app testers.",
       icon: <Award size={44} strokeWidth={1.5} />
     },
     {

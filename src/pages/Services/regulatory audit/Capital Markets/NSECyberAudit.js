@@ -21,7 +21,7 @@ const NSECyberAudit = () => {
 
   // Animate hero stats counter
   useEffect(() => {
-    const targets = [500, 98, 10, 100];
+    const targets = [500, 99, 10, 100];
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting && !statsAnimated.current) {
@@ -50,9 +50,9 @@ const NSECyberAudit = () => {
 
   const stats = [
     { number: 500, suffix: "+", label: "Audits Completed" },
-    { number: 98, suffix: "%", label: "Success Rate" },
+    { number: 99, suffix: "%", label: "Client Retention" },
     { number: 10, suffix: "+", label: "Years Experience" },
-    { number: 100, suffix: "%", label: "Compliance Score" }
+    { number: 100, suffix: "+", label: "Clients" }
   ];
 
   const trustItems = [

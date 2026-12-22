@@ -128,7 +128,7 @@ const ThickClientSecurity = () => {
   const whyChooseItems = [
     {
       title: "Certified Expertise",
-      description: "Government recognized and experienced thick client security professionals.",
+      description: "An ISO/IEC 27001:2022 certified firm with experienced thick client testers.",
       icon: <Award size={44} strokeWidth={1.5} />
     },
     {

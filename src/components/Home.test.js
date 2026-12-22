@@ -32,7 +32,7 @@ test('every link on the page goes to a real route', () => {
 
 test('shows every client and testimonial', () => {
   const { container } = show();
-  expect(container.querySelectorAll('.hm-wall li')).toHaveLength(clients.length);
+  expect(container.querySelectorAll('.hm-logos img, .hm-wall-names li')).toHaveLength(clients.length);
   expect(new Set(clients.map((c) => c.id)).size).toBe(46);
   expect(container.querySelectorAll('.hm-car figure')).toHaveLength(testimonials.length);
   expect(testimonials).toHaveLength(26);

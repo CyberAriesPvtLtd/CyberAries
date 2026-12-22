@@ -131,7 +131,7 @@ const APISecurityTesting = () => {
   const whyChooseItems = [
     {
       title: "Certified Expertise",
-      description: "Government recognized and experienced API security professionals.",
+      description: "An ISO/IEC 27001:2022 certified firm with experienced API testers.",
       icon: <Award size={44} strokeWidth={1.5} />
     },
     {

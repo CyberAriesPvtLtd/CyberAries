@@ -214,6 +214,26 @@
   transition: transform 0.45s var(--ease);
 }
 
+.hm .hm-logos .hm-logos-end {
+  grid-column: var(--from-6) / -1;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 14px 32px;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.hm .hm-logos-end b {
+  font-size: clamp(38px, 3.6vw, 58px);
+  font-stretch: 125%;
+  font-weight: 720;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
 .hm .hm-logos li:hover img {
   transform: scale(1.07);
 }
@@ -835,6 +855,10 @@
     grid-template-columns: repeat(5, 1fr);
   }
 
+  .hm .hm-logos .hm-logos-end {
+    grid-column-start: var(--from-5);
+  }
+
   .hm .hm-news ul {
     grid-template-columns: 1fr;
   }
@@ -926,6 +950,17 @@
   .hm .hm-logos img {
     max-width: 88%;
     max-height: 42px;
+  }
+
+  .hm .hm-logos .hm-logos-end {
+    grid-column-start: var(--from-3);
+    gap: 12px;
+    padding: 8px 14px;
+    font-size: 15px;
+  }
+
+  .hm .hm-logos-end b {
+    font-size: 30px;
   }
 
   .hm .hm-wall-names {
