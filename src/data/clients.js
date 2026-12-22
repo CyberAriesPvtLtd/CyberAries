@@ -28,6 +28,11 @@ import rgslGroupLogo from '../images/clients/rgsl-group.webp';
 import theiaVenturesLogo from '../images/clients/theia-ventures.webp';
 import turnaroundLogo from '../images/clients/turnaround.webp';
 import vgCapitalLogo from '../images/clients/vg-capital.webp';
+import axiaLogo from '../images/clients/axia.webp';
+import dhavalVussonjiLogo from '../images/clients/dhaval-vussonji.webp';
+import knightstoneCapitalLogo from '../images/clients/knightstone-capital.webp';
+import matterhornLogo from '../images/clients/matterhorn.webp';
+import sampattikaLogo from '../images/clients/sampattika.webp';
 
 export const clients = [
   { id: 'prime-securities', name: 'Prime Securities', logo: primeSecuritiesLogo },
@@ -68,11 +73,11 @@ export const clients = [
   { id: 'value-angels', name: 'Value Angels Network' },
   { id: 'biiig', name: 'BIIIG Management' },
   { id: 'river-rocks', name: 'River Rocks' },
-  { id: 'sampattika', name: 'Sampattika Fund' },
-  { id: 'dhaval-vussonji', name: 'Dhaval Vussonji & Partners' },
-  { id: 'matterhorn', name: 'Matterhorn' },
-  { id: 'knightstone-capital', name: 'Knightstone Capital' },
-  { id: 'axia', name: 'Axia Asset Management' },
+  { id: 'sampattika', name: 'Sampattika Fund', logo: sampattikaLogo },
+  { id: 'dhaval-vussonji', name: 'Dhaval Vussonji & Partners', logo: dhavalVussonjiLogo },
+  { id: 'matterhorn', name: 'Matterhorn', logo: matterhornLogo },
+  { id: 'knightstone-capital', name: 'Knightstone Capital', logo: knightstoneCapitalLogo, background: '#385143' },
+  { id: 'axia', name: 'Axia Asset Management', logo: axiaLogo, background: '#083b32' },
   { id: 'prayog-advisors', name: 'Prayog Advisors' },
   { id: 'relentless-it', name: 'Relentless IT' },
   { id: 'bharat-edge', name: 'Bharat Edge Group' },

@@ -1,14 +1,20 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { company } from '../seo/company';
+import { faqsByPath } from '../data/faqs';
+import { insightsData } from '../data/insights';
+import { firms } from '../data/whichAudit';
 import AuditSheet, { Tick } from './home/AuditSheet';
+import { Faqs, FirmTable } from './home/Blocks';
 import ClientWall from './home/ClientWall';
+import Credentials from './home/Credentials';
 import SecureSteps from './home/SecureSteps';
 import Testimonials from './home/Testimonials';
 import { CountUp, Crescent, Page, Reveal, Words, prefersReducedMotion } from './home/motion';
 import { categories, fourD, reasons, results, services, teamFacts } from './home/homeContent';
 
-const { isoCertification, isoCertificate, registeredWith } = company;
+const { isoCertification, registeredWith } = company;
+const latest = [...insightsData].sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 3);
 
 const scrollToServices = (event) => {
   event.preventDefault();
@@ -28,7 +34,7 @@ const Home = () => (
       <div className="hm-intro">
         <p className="hm-by">Trusted by 100+ organisations</p>
         <h1><Words>Find it before the regulator does.</Words></h1>
-        <p className="hm-lead">Expert audits, penetration testing and compliance checks from an independent cybersecurity firm.</p>
+        <p className="hm-lead">CyberAries is an independent cybersecurity audit firm in Mumbai. We carry out SEBI, RBI and exchange audits and penetration testing for regulated businesses.</p>
         <ul className="hm-facts">
           <li><Tick order={0} />{isoCertification} certified</li>
           <li><Tick order={1} />Registered auditor: {registeredWith.map((body) => body.short).join(', ')}</li>
@@ -42,18 +48,36 @@ const Home = () => (
       <AuditSheet />
     </section>
 
-    <Reveal as="section" className="hm-reg" amount={6} aria-label="Certification and registrations">
-      <h2 className="hm-reg-title">Registered system auditor for</h2>
-      <ul className="hm-names">
-        {registeredWith.map(({ short, name }, i) => (
-          <li key={short} style={{ '--i': i }}><abbr title={name}>{short}</abbr></li>
+    <Credentials />
+    <ClientWall />
+
+    <section className="hm-sec hm-svc" id="services">
+      <Reveal className="hm-head">
+        <h2><Words>Cybersecurity services</Words></h2>
+        <p>From a single app to your whole network, we test it, tell you what is wrong and show you what to fix first.</p>
+      </Reveal>
+      <ul className="hm-cats">
+        {categories.map(({ slug, name, count, text }) => (
+          <li key={slug}><Link to={`/services/${slug}`}><h3>{name}</h3><p>{text}</p><span>{count} services</span></Link></li>
         ))}
       </ul>
-      <div className="hm-regrow">
-        <p><b>{isoCertification} certified.</b> Certificate {isoCertificate.number}.</p>
-        <p><a href={isoCertificate.verifyUrl} target="_blank" rel="noopener noreferrer">Check with the issuer</a></p>
+      <ul className="hm-tests">
+        {services.map(({ icon: Icon, to, title, text }) => (
+          <li key={title}><Link to={to}><Icon aria-hidden="true" /><div><h3>{title}</h3><p>{text}</p></div></Link></li>
+        ))}
+      </ul>
+    </section>
+
+    <Reveal as="section" className="hm-sec hm-find hm-dark" amount={8}>
+      <div className="hm-head">
+        <h2><Words>Which audit do you need?</Words></h2>
+        <p>Find your type of firm. These are the usual requirements, and we confirm yours before you commit to anything.</p>
       </div>
+      <FirmTable firms={firms.filter(({ home }) => home)} />
+      <Link className="hm-btn w" to="/which-audit">See every type of firm</Link>
     </Reveal>
+
+    <SecureSteps />
 
     <Reveal as="section" className="hm-sec hm-why">
       <div className="hm-head">
@@ -68,39 +92,17 @@ const Home = () => (
     </Reveal>
 
     <Reveal as="section" className="hm-sec hm-mis hm-dark">
-      <Crescent id="hm-moon-mission" from="#e0132c" via="#b30f25" to="#8f0a1b" />
+      <Crescent id="hm-moon-mission" from="#ff2b43" via="#b80c23" to="#4a0611" />
       <h2><Words>Your security, our mission</Words></h2>
       <p>We find the gaps, explain them in plain English and check that the fixes worked. That is how you stay ahead of attackers and ready for regulators.</p>
+      <h3>Trusted. Proven. Secure.</h3>
+      <Facts items={results} />
       <Facts items={teamFacts} />
     </Reveal>
 
-    <SecureSteps />
+    <Testimonials />
 
-    <Reveal as="section" className="hm-sec hm-stats hm-dark">
-      <h2><Words>Trusted. Proven. Secure.</Words></h2>
-      <Facts items={results} />
-    </Reveal>
-
-    <section className="hm-sec hm-svc" id="services">
-      <Reveal className="hm-head">
-        <h2><Words>Cybersecurity services</Words></h2>
-        <p>From a single app to your whole network, we test it, tell you what is wrong and show you what to fix first.</p>
-      </Reveal>
-      <Reveal className="hm-mos">
-        {services.map(({ icon: Icon, tone, to, title, text }, i) => (
-          <Link key={title} to={to} className={tone} style={{ '--i': (i % 3) + Math.floor(i / 3) }}>
-            <Icon aria-hidden="true" /><h3>{title}</h3><p>{text}</p>
-          </Link>
-        ))}
-      </Reveal>
-      <div className="hm-cats">
-        {categories.map(({ slug, name, count }) => (
-          <Link key={slug} to={`/services/${slug}`}>{name} <span>{count} services</span></Link>
-        ))}
-      </div>
-    </section>
-
-    <Reveal as="section" className="hm-sec hm-four hm-dark">
+    <Reveal as="section" className="hm-sec hm-four">
       <div className="hm-head">
         <h2><Words>Our 4D approach to forensics-driven cybersecurity</Words></h2>
         <p>How we turn a security incident into something your team can act on.</p>
@@ -117,11 +119,29 @@ const Home = () => (
       <div>
         <p>If we audit it, we had no part in building it, running it or writing its policies.</p>
         <p>So the report gives your regulator, board and investors an outside view.</p>
+        <p><Link to="/credentials">How we stay independent</Link></p>
       </div>
     </Reveal>
 
-    <Testimonials />
-    <ClientWall />
+    <Reveal as="section" className="hm-sec hm-news">
+      <div className="hm-head">
+        <h2><Words>Latest insights</Words></h2>
+        <p>Short reads on security testing, standards and regulation. <Link to="/resources/news">See all insights</Link></p>
+      </div>
+      <ul>
+        {latest.map(({ id, title, subtitle, date }) => (
+          <li key={id}><Link to={`/resources/news/${id}`}><h3>{title}</h3><p>{subtitle}</p><span>{date}</span></Link></li>
+        ))}
+      </ul>
+    </Reveal>
+
+    <Reveal as="section" className="hm-sec hm-ask-faq">
+      <div>
+        <h2><Words>Questions we are often asked</Words></h2>
+        <p><Link className="hm-go" to="/faq">See all questions</Link></p>
+      </div>
+      <Faqs items={faqsByPath['/']} />
+    </Reveal>
 
     <Reveal as="section" className="hm-sec hm-end hm-dark">
       <Crescent id="hm-moon-end" from="#ff2b43" via="#b80c23" to="#4a0611" />

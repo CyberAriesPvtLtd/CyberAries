@@ -8,6 +8,21 @@ const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
 export const urlFor = (path) => (path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`);
 
+// The services we want to be found for. Leave out anything kept out of search.
+const offered = [
+  ['SEBI CSCRF cyber audit', '/services/regulatory/sebi-cyber-audit'],
+  ['CSCRF audit for AIFs and venture funds', '/services/regulatory/cscrf-aif-audit'],
+  ['NSE system and cyber audit', '/services/regulatory/nse-cyber-audit'],
+  ['BSE system and cyber audit', '/services/regulatory/bse-cyber-audit'],
+  ['MCX system audit', '/services/regulatory/mcx-system-audit'],
+  ['CDSL and NSDL depository participant audit', '/services/regulatory/depository-participant-audit'],
+  ['RBI cyber security framework audit', '/services/regulatory/rbi-cyber-framework'],
+  ['Vulnerability assessment', '/services/vulnerability-assessment'],
+  ['Web application penetration testing', '/services/web-app-security'],
+  ['ISO 27001 assessment', '/services/compliance/iso-27001'],
+  ['DPDP Act assessment', '/services/privacy/dpdp'],
+];
+
 const organization = {
   '@type': ['Organization', 'ProfessionalService'],
   '@id': ORG_ID,
@@ -34,6 +49,14 @@ const organization = {
     closes: '18:00',
   },
   areaServed: { '@type': 'Country', name: 'India' },
+  contactPoint: {
+    '@type': 'ContactPoint', contactType: 'sales', telephone: company.phone, email: company.email, areaServed: 'IN',
+  },
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Cybersecurity audit and testing services',
+    itemListElement: offered.map(([name, path]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, url: urlFor(path) } })),
+  },
   founder: founders.map((f) => ({
     '@type': 'Person',
     name: f.name,
@@ -57,7 +80,7 @@ const organization = {
     recognizedBy: { '@type': 'Organization', name: body.name, url: body.url },
   })),
   knowsAbout: [
-    'SEBI CSCRF', 'Stock broker system audit', 'RBI Cyber Security Framework', 'Vulnerability assessment and penetration testing',
+    'SEBI CSCRF', 'Stock broker system audit', 'Depository participant audit', 'Alternative investment fund cyber compliance', 'RBI Cyber Security Framework', 'Vulnerability assessment and penetration testing',
     'ISO/IEC 27001', 'Digital Personal Data Protection Act, 2023', 'SOC 2', 'Red teaming', 'Cloud security assessment',
   ],
   sameAs: company.sameAs,

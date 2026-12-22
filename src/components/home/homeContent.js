@@ -29,22 +29,22 @@ export const results = [
 ];
 
 export const services = [
-  { icon: Network, tone: 'b', to: '/services/network-security', title: 'Network security', text: 'We test firewalls, intrusion detection and the paths an attacker could take between them.' },
-  { icon: FileLock, tone: 'r', to: '/services/data-privacy', title: 'Data encryption', text: 'We check that sensitive data is encrypted when stored and when sent, and that keys are safe.' },
-  { icon: UserCheck, tone: '', to: '/services/vulnerability-assessment', title: 'Access management', text: 'We review logins, second-step checks and who holds which rights.' },
-  { icon: Activity, tone: '', to: '/services/red-teaming', title: 'Security monitoring', text: 'We test whether your logs and alerts work day and night, and whether anyone acts on them.' },
-  { icon: DatabaseBackup, tone: 'o', to: '/services/compliance/iso-22301', title: 'Backup and recovery', text: 'We check that backups run, stay protected and can actually be restored in time.' },
-  { icon: Settings2, tone: 'r', to: '/services/cloud/config-review', title: 'Security configuration', text: 'We compare servers, cloud accounts and devices with accepted secure settings.' },
+  { icon: Network, to: '/services/network-security', title: 'Network security', text: 'We test firewalls, intrusion detection and the paths an attacker could take between them.' },
+  { icon: FileLock, to: '/services/data-privacy', title: 'Data encryption', text: 'We check that sensitive data is encrypted when stored and when sent, and that keys are safe.' },
+  { icon: UserCheck, to: '/services/vulnerability-assessment', title: 'Access management', text: 'We review logins, second-step checks and who holds which rights.' },
+  { icon: Activity, to: '/services/red-teaming', title: 'Security monitoring', text: 'We test whether your logs and alerts work day and night, and whether anyone acts on them.' },
+  { icon: DatabaseBackup, to: '/services/compliance/iso-22301', title: 'Backup and recovery', text: 'We check that backups run, stay protected and can actually be restored in time.' },
+  { icon: Settings2, to: '/services/cloud/config-review', title: 'Security configuration', text: 'We compare servers, cloud accounts and devices with accepted secure settings.' },
 ];
 
 // Counts are checked against the service data in src/components/Home.test.js.
 export const categories = [
-  { slug: 'regulatory-audit', name: 'Regulatory audit', count: 9 },
-  { slug: 'offensive-security', name: 'Offensive security', count: 8 },
-  { slug: 'infrastructure-cloud', name: 'Infrastructure and cloud', count: 10 },
-  { slug: 'compliance', name: 'Compliance', count: 9 },
-  { slug: 'data-privacy', name: 'Data privacy', count: 7 },
-  { slug: 'strategic-consulting', name: 'Strategic consulting', count: 6 },
+  { slug: 'regulatory-audit', name: 'Regulatory audit', count: 12, text: 'SEBI, NSE, BSE, MCX, CDSL, NSDL, RBI, IRDAI and UIDAI audits.' },
+  { slug: 'offensive-security', name: 'Offensive security', count: 8, text: 'Web, mobile, API and code testing, and red teaming.' },
+  { slug: 'infrastructure-cloud', name: 'Infrastructure and cloud', count: 10, text: 'Cloud, container, network, wireless and firewall reviews.' },
+  { slug: 'compliance', name: 'Compliance', count: 9, text: 'ISO, SOC, PCI DSS and SWIFT assessments.' },
+  { slug: 'data-privacy', name: 'Data privacy', count: 7, text: 'DPDP Act, GDPR, CCPA and HIPAA assessments.' },
+  { slug: 'strategic-consulting', name: 'Strategic consulting', count: 6, text: 'Forensic investigation, ransomware response and NIST assessments.' },
 ];
 
 export const fourD = [

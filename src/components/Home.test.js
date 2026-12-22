@@ -3,6 +3,7 @@ import { render, screen, fireEvent, within } from '@testing-library/react';
 import Home from './Home';
 import { categories, services } from './home/homeContent';
 import { clients } from '../data/clients';
+import { firms } from '../data/whichAudit';
 import { testimonials } from '../data/testimonials';
 import { serviceCategories } from '../data/serviceCategories';
 import { solutionDomains } from '../data/solutionDomains';
@@ -24,7 +25,7 @@ test('category counts match the services listed on the site', () => {
 });
 
 test('every link on the page goes to a real route', () => {
-  const targets = [...services.map((s) => s.to), ...categories.map((c) => `/services/${c.slug}`), '/contact'];
+  const targets = [...services.map((s) => s.to), ...firms.flatMap((f) => f.links.map((l) => l.to)), ...categories.map((c) => `/services/${c.slug}`), '/contact'];
   const paths = routes.map((route) => route.path);
   targets.forEach((to) => expect(paths).toContain(to));
 });

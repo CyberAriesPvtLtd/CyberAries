@@ -80,5 +80,6 @@ import '../pages/Services/compliance/Global Attestations/FedRAMPAssessment.css';
 import '../App.css';
 import '../components/CookieConsent.css';
 import '../components/home/HomePage.css';
+import '../components/home/Sections.css';
 import '../components/home/InnerPages.css';
 import './theme.css';

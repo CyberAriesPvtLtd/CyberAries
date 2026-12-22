@@ -95,13 +95,17 @@ const PCIDSS = page(() => import('./pages/Services/compliance/Global Attestation
 const SWIFTAssessment = page(() => import('./pages/Services/compliance/Global Attestations/SWIFTAssessment'));
 const FedRAMPAssessment = page(() => import('./pages/Services/compliance/Global Attestations/FedRAMPAssessment'));
 const ServicesIndex = page(() => import('./pages/Services/ServicesIndex'));
+const AuditGuide = page(() => import('./pages/AuditGuide'));
+const WhichAudit = page(() => import('./pages/WhichAudit'));
+const Credentials = page(() => import('./pages/Credentials'));
+const FaqPage = page(() => import('./pages/FaqPage'));
 const NotFound = page(() => import('./pages/NotFound'));
 
 // Pages built with the "hm-" components, or with a layout of their own. Every
 // other page gets the shared black and red theme (src/styles/theme.css).
 const ownDesign = new Set([
   Home, About, Contact, ServicesIndex, ServiceCategoryPage, SolutionDomainPage,
-  NotFound, GRC, DPDPA, TPRM, AprilFool, HROnboarding,
+  AuditGuide, WhichAudit, Credentials, FaqPage, NotFound, GRC, DPDPA, TPRM, AprilFool, HROnboarding,
 ]);
 
 export const routes = [
@@ -111,6 +115,9 @@ export const routes = [
   { path: '/contact', Page: Contact },
   { path: '/appointment', Page: Appointment },
   { path: '/careers', Page: Careers },
+  { path: '/credentials', Page: Credentials },
+  { path: '/which-audit', Page: WhichAudit },
+  { path: '/faq', Page: FaqPage },
   { path: '/terms-conditions', Page: TermsConditions },
   { path: '/privacy-policy', Page: PrivacyPolicy },
   { path: '/industries/bfsi', Page: BFSI },
@@ -148,6 +155,10 @@ export const routes = [
   { path: '/services/regulatory/bse-cyber-audit', Page: BSECyberAudit },
   { path: '/services/regulatory/nse-cyber-audit', Page: NSECyberAudit },
   { path: '/services/regulatory/sebi-cyber-audit', Page: SEBICyberAudit },
+  ...['mcx-system-audit', 'depository-participant-audit', 'cscrf-aif-audit'].map((slug) => {
+    const path = `/services/regulatory/${slug}`;
+    return { path, Page: AuditGuide, props: { path } };
+  }),
   { path: '/services/regulatory/data-localization', Page: DataLocalizationAudit },
   { path: '/services/regulatory/irdai-isnp', Page: IRDAIISNPAudit },
   { path: '/services/regulatory/uidai-compliance', Page: UIDAICompliance },

@@ -61,6 +61,12 @@ add('/contact', 'Contact', 'Contact CyberAries | Request a Security Audit Quote'
   'Talk to CyberAries about a SEBI CSCRF audit, RBI audit, system audit or VAPT. Call +91 88284 95202 or email info@cyberaries.com. Office in Powai, Mumbai.', { type: 'contact' });
 add('/appointment', 'Book a Consultation', 'Book a Free 30-Minute Security Consultation | CyberAries',
   'Pick a time for a free 30-minute call with a CyberAries security auditor. Discuss your audit scope, regulatory deadline or penetration testing needs.');
+add('/credentials', 'Credentials', 'Our Credentials: NSE, BSE, MCX, CDSL, NSDL & ISO | CyberAries',
+  'CyberAries is a registered system auditor for NSE, BSE, MCX, CDSL and NSDL and ISO/IEC 27001:2022 certified. See the certificate and how we stay independent.');
+add('/which-audit', 'Which audit do I need?', 'Which Cyber Audit Do I Need? SEBI, NSE & RBI Guide | CyberAries',
+  'Find the cyber and system audits your firm needs, how often and by when. Covers brokers, depository participants, AIFs, banks, NBFCs, insurers and SaaS firms.');
+add('/faq', 'Questions and answers', 'Cyber Audit FAQs: SEBI CSCRF, NSE, BSE & VAPT | CyberAries',
+  'Clear answers on SEBI CSCRF audits, exchange system audits, VAPT, CERT-In sign-off, audit frequency, deadlines and cost.');
 add('/careers', 'Careers', 'Cybersecurity Careers in Mumbai | CyberAries',
   'Join the CyberAries audit and penetration testing team in Mumbai. See what we look for and how to apply.');
 add('/privacy-policy', 'Privacy Policy', 'Privacy Policy | CyberAries',
@@ -132,6 +138,12 @@ service('/services/regulatory/nse-cyber-audit', 'NSE Cyber Security & System Aud
   'NSE system audits and cyber audits for trading members by CyberAries, a registered system auditor for NSE, BSE, MCX, CDSL and NSDL.');
 service('/services/regulatory/bse-cyber-audit', 'BSE Cyber Security & System Audit', REG, D.cap, 'BSE System Audit & Cyber Audit for Brokers | CyberAries',
   'BSE system audits and cyber audits for trading members by CyberAries, a registered system auditor for BSE, NSE, MCX, CDSL and NSDL.');
+service('/services/regulatory/mcx-system-audit', 'MCX System Audit', REG, D.cap, 'MCX System Audit for Commodity Members | CyberAries',
+  'System audit for Multi Commodity Exchange members by a registered system auditor: order flow, risk limits, algo controls, access, logs and disaster recovery.');
+service('/services/regulatory/depository-participant-audit', 'CDSL and NSDL Depository Participant Audit', REG, D.cap, 'CDSL & NSDL Depository Participant Audit | CyberAries',
+  'System and SEBI CSCRF cyber audits for depository participants by a registered auditor for CDSL and NSDL. See your category, audit frequency and deadlines.');
+service('/services/regulatory/cscrf-aif-audit', 'SEBI CSCRF Audit for AIFs and Venture Funds', REG, D.cap, 'SEBI CSCRF Audit for AIFs & Venture Funds | CyberAries',
+  'What SEBI CSCRF asks of AIF and venture fund managers: category by corpus, yearly VAPT, cyber audit above Rs 3,000 crore, and self-certification below it.');
 service('/services/regulatory/data-localization', 'Data Localisation Audit', REG, D.gov, 'RBI Data Localisation Audit Services | CyberAries',
   'Audit of where payment and personal data is stored and processed, mapped to the RBI payment data storage circular.');
 service('/services/regulatory/irdai-isnp', 'IRDAI ISNP Security Audit', REG, D.gov, 'IRDAI ISNP Security Audit for Insurers | CyberAries',
