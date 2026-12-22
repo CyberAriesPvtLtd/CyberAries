@@ -46,6 +46,15 @@ beforeEach(() => {
         });
       }
 
+      if (body.note === "simulate_failure") {
+        return Promise.resolve({
+          status: 502,
+          ok: false,
+          json: () =>
+            Promise.resolve({ success: false, code: "BOOKING_UNAVAILABLE", error: "We could not confirm your booking." })
+        });
+      }
+
       return Promise.resolve({
         ok: true,
         json: () =>
@@ -220,6 +229,28 @@ describe("Appointment Consultation Booking Flow", () => {
     // Click "Book Another Consultation"
     fireEvent.click(screen.getByRole("button", { name: /Book Another Consultation/i }));
     expect(screen.getByTestId("booking-step-1")).toBeInTheDocument();
+  });
+
+  test("offers the Google booking page when the booking cannot be confirmed", async () => {
+    renderAppointment();
+    fireEvent.click(screen.getByTestId("select-consultation-btn"));
+    fireEvent.click(screen.getAllByRole("button").filter(btn =>
+      btn.className.includes("calendar-date-cell") && !btn.disabled
+    )[0]);
+    fireEvent.click(await screen.findByTestId("slot-900am"));
+    fireEvent.click(screen.getByTestId("confirm-slot-btn"));
+
+    fireEvent.change(screen.getByLabelText(/Name/i), { target: { value: "Carol Failure" } });
+    fireEvent.click(screen.getByTestId("submit-booking-btn"));
+    expect(screen.queryByRole("link", { name: /Book on Google Calendar/i })).not.toBeInTheDocument();
+
+    fireEvent.change(screen.getByLabelText(/Email Address/i), { target: { value: "carol@example.com" } });
+    fireEvent.change(screen.getByLabelText(/Note/i), { target: { value: "simulate_failure" } });
+    fireEvent.click(screen.getByTestId("submit-booking-btn"));
+
+    const link = await screen.findByRole("link", { name: /Book on Google Calendar/i });
+    expect(link).toHaveAttribute("href", expect.stringContaining("https://calendar.app.google/"));
+    expect(screen.queryByTestId("booking-step-4")).not.toBeInTheDocument();
   });
 
   test("handles double-booking conflict error with retry action", async () => {
