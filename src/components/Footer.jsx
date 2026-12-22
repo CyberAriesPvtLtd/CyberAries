@@ -80,9 +80,10 @@ const Footer = () => {
               className="footer-logo"
             />
             <p className="footer-description">
-              At Cyber Aries, we deliver proactive threat monitoring, advanced
+              At CyberAries, we deliver proactive threat monitoring, advanced
               data protection, and enterprise-grade cybersecurity built
-              around your business.
+              around your business. ISO/IEC 27001:2022 certified. Registered
+              system auditor for NSE, BSE, MCX, CDSL and NSDL.
             </p>
             <motion.div className="footer-social" variants={footerSocialVariants}>
               {socialLinks.map((social) => (
@@ -147,7 +148,7 @@ const Footer = () => {
               <div className="contact-text">
                 <div className="contact-label">Head Office</div>
                 <div className="contact-value">
-                  Hiranandani Business Park, Powai, Mumbai - 400071
+                  6th Floor, Hiranandani Business Park, Powai, Mumbai 400072
                 </div>
               </div>
             </div>

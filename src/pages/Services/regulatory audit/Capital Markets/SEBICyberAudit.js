@@ -6,6 +6,7 @@ import ctaBgImage from '../../../../images/cta/cta-background.webp';
 /* eslint-disable no-unused-vars */
 import { Shield, Lock, FileText, CheckCircle, Settings, BarChart3, Users, Globe, Database, Bell, Eye, Award, Handshake, RefreshCw, FileCheck, UserCheck, Network, Server, TrendingUp, Activity, Clipboard, Search, Target, Zap, Clock, ChevronDown, ChevronRight, Star, Phone, Mail, Calendar, DollarSign, Check, X, ArrowRight, Landmark } from 'lucide-react';
 /* eslint-enable no-unused-vars */
+import { faqsByPath } from '../../../../data/faqs';
 import './SEBICyberAudit.css';
 
 const SEBICyberAudit = () => {
@@ -57,8 +58,8 @@ const SEBICyberAudit = () => {
   const trustItems = [
     {
       icon: <Shield size={32} />,
-      text: "ISO Accredited",
-      desc: "Our audit processes follow ISO 27001 global standards. Every assessment is conducted under certified, internationally recognised security frameworks."
+      text: "ISO/IEC 27001:2022 Certified",
+      desc: "CyberAries is ISO/IEC 27001:2022 certified, so your audit data is handled under a certified information security management system."
     },
     {
       icon: <Users size={32} />,
@@ -117,18 +118,11 @@ const SEBICyberAudit = () => {
     { num: 4, icon: <Target size={20} />, title: "Penetration Testing", desc: "Controlled real-world attacks are simulated against your trading platforms and critical infrastructure. Exploitable vulnerabilities are safely demonstrated and documented with full evidence." },
     { num: 5, icon: <BarChart3 size={20} />, title: "Gap Analysis", desc: "All findings are mapped against the SEBI cyber security framework to identify every compliance gap. Each gap is rated by severity and linked to the relevant regulatory requirement." },
     { num: 6, icon: <FileCheck size={20} />, title: "Report Delivery", desc: "You receive a comprehensive audit report with executive summary, technical findings, and a compliance matrix. Evidence is packaged to fully support SEBI inspection readiness." },
-    { num: 7, icon: <Handshake size={20} />, title: "Remediation Support", desc: "Our team provides hands-on implementation guidance to help your team close all identified gaps. We review remediation progress and validate that controls are correctly implemented." },
-    { num: 8, icon: <CheckCircle size={20} />, title: "Final Validation", desc: "A closure assessment confirms that all critical findings have been successfully remediated. You receive a compliance sign-off letter to present during SEBI regulatory inspections." }
+    { num: 7, icon: <Handshake size={20} />, title: "Remediation Guidance", desc: "We explain each finding and what to fix first. Your team makes the changes, and we check that the fixes work. This keeps the audit independent." },
+    { num: 8, icon: <CheckCircle size={20} />, title: "Final Validation", desc: "A closure assessment confirms that all critical findings have been successfully remediated. You receive a closure report to present during SEBI regulatory inspections." }
   ];
 
-  const faqs = [
-    { q: "How long does a SEBI audit take?", a: "Typically 2-3 weeks depending on organization size and complexity. We work with your schedule to minimize disruption." },
-    { q: "What's included in the audit cost?", a: "Complete technical assessment, documentation review, penetration testing, gap analysis, detailed reports, and remediation guidance." },
-    { q: "Do you provide remediation support?", a: "Yes! Our Professional and Enterprise packages include hands-on remediation support and implementation guidance." },
-    { q: "How often should we conduct SEBI audits?", a: "SEBI requires periodic audits. We recommend quarterly assessments to maintain continuous compliance." },
-    { q: "Can you help with SEBI compliance too?", a: "Absolutely! Our audits cover all SEBI framework requirements comprehensively comprehensively." },
-    { q: "What deliverables do we receive?", a: "Executive summary, technical report, compliance matrix, gap analysis, and prioritized action plan." }
-  ];
+  const faqs = faqsByPath['/services/regulatory/sebi-cyber-audit'];
 
   const testimonials = [
     { name: "Rajesh Kumar", role: "Compliance Head", company: "Leading Stock Broker", rating: 5, text: "CyberAries helped us achieve full SEBI compliance. Their team is professional and thorough." },
@@ -165,7 +159,8 @@ const SEBICyberAudit = () => {
               </h1>
               <p className="sebi-hero-desc">
                 Comprehensive compliance assessment for SEBI registered entities ensuring
-                adherence to SEBI cyber security and resilience framework requirements.
+                adherence to SEBI cyber security and resilience framework requirements. CyberAries is a registered
+                system auditor for NSE, BSE, MCX, CDSL and NSDL.
               </p>
               <div className="sebi-hero-actions">
                 <button className="sebi-btn-primary" onClick={() => navigate('/contact')}>
@@ -407,7 +402,7 @@ const SEBICyberAudit = () => {
                   {[
                     "Generic checklists not tailored to SEBI requirements",
                     "Limited testing scope and depth",
-                    "Report only — no implementation support",
+                    "Report only, with no explanation or retest",
                     "Annual audit without continuous monitoring",
                     "Limited understanding of SEBI regulatory expectations",
                     "Leaves firms unprepared for SEBI inspections"
@@ -430,7 +425,7 @@ const SEBICyberAudit = () => {
                   {[
                     "SEBI specific framework aligned with latest SEBI circulars",
                     "Comprehensive VAPT across all critical systems",
-                    "Hands-on remediation support and knowledge transfer",
+                    "Clear remediation guidance and a check after fixes",
                     "Continuous compliance monitoring and improvement",
                     "Deep SEBI regulatory expertise and audit experience",
                     "Inspection-ready documentation and evidence management"

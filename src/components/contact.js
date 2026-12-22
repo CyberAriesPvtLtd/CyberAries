@@ -38,10 +38,10 @@ const PHONE_HREF = "tel:+918828495202";
 const EMAIL_SALES = "info@cyberaries.com";
 
 const OFFICE_LINE =
-  "WeWork Lightbridge, 6th Floor, Hiranandani Business Park, Saki Vihar Road, Chandivali, Powai, Mumbai, Maharashtra 400072";
+  "6th Floor, Hiranandani Business Park, Powai, Mumbai 400072";
 const OFFICE_HOURS = "Monday – Friday, 9:00 AM – 6:00 PM IST";
 const MAPS_QUERY = encodeURIComponent(
-  "WeWork Lightbridge, Hiranandani Business Park, Saki Vihar Road, Powai, Mumbai 400072"
+  "Hiranandani Business Park, Powai, Mumbai 400072"
 );
 const MAPS_LINK = `https://www.google.com/maps?q=${MAPS_QUERY}`;
 const MAPS_EMBED = `https://www.google.com/maps?q=${MAPS_QUERY}&output=embed`;
@@ -54,9 +54,8 @@ const RESPONSE_SLA = "one business day";
 // badge. That was an adjective with no evidence anywhere on the page —
 // unbacked trust claims read as filler. These are checkable facts.
 const CREDENTIALS = [
-  "SEBI CSCRF",
-  "ISO 27001",
-  "DPDP Act",
+  "ISO/IEC 27001:2022 certified",
+  "Registered system auditor for NSE, BSE, MCX, CDSL & NSDL",
   "VAPT signed off by a CERT-In empanelled partner",
 ];
 

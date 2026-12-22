@@ -1,0 +1,103 @@
+// Builds the JSON-LD graph for a page. Only state things that are true and
+// visible on the site. Do not add ratings or reviews here.
+import { SITE_URL, company, summary } from './company';
+import { faqsByPath } from '../data/faqs';
+
+const ORG_ID = `${SITE_URL}/#organization`;
+const SITE_ID = `${SITE_URL}/#website`;
+export const urlFor = (path) => (path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`);
+
+const organization = {
+  '@type': ['Organization', 'ProfessionalService'],
+  '@id': ORG_ID,
+  name: company.name,
+  legalName: company.legalName,
+  url: urlFor('/'),
+  description: summary,
+  logo: { '@type': 'ImageObject', url: `${SITE_URL}/cyberaries-logo.png`, width: 868, height: 287 },
+  image: `${SITE_URL}/og-image.png`,
+  telephone: company.phone,
+  email: company.email,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: company.streetAddress,
+    addressLocality: company.city,
+    addressRegion: company.region,
+    postalCode: company.postalCode,
+    addressCountry: company.country,
+  },
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    opens: '09:00',
+    closes: '18:00',
+  },
+  areaServed: { '@type': 'Country', name: 'India' },
+  hasCertification: {
+    '@type': 'Certification',
+    name: company.isoCertification,
+    about: 'Information security management system',
+  },
+  hasCredential: company.registeredWith.map((body) => ({
+    '@type': 'EducationalOccupationalCredential',
+    name: `Registered system auditor, ${body.short}`,
+    credentialCategory: 'Registration',
+    recognizedBy: { '@type': 'Organization', name: body.name, url: body.url },
+  })),
+  knowsAbout: [
+    'SEBI CSCRF', 'Stock broker system audit', 'RBI Cyber Security Framework', 'Vulnerability assessment and penetration testing',
+    'ISO/IEC 27001', 'Digital Personal Data Protection Act, 2023', 'SOC 2', 'Red teaming', 'Cloud security assessment',
+  ],
+  sameAs: company.sameAs,
+};
+
+const website = {
+  '@type': 'WebSite', '@id': SITE_ID, url: urlFor('/'), name: company.name, inLanguage: 'en-IN', publisher: { '@id': ORG_ID },
+};
+
+const webPageTypes = { about: 'AboutPage', contact: 'ContactPage', collection: 'CollectionPage' };
+
+export const buildSchema = (page) => {
+  if (page.noindex) return null;
+  const url = urlFor(page.path);
+  const graph = [organization, website, {
+    '@type': webPageTypes[page.type] || 'WebPage',
+    '@id': `${url}#webpage`,
+    url,
+    name: page.title,
+    description: page.description,
+    inLanguage: 'en-IN',
+    isPartOf: { '@id': SITE_ID },
+    about: { '@id': ORG_ID },
+  }];
+
+  if (page.trail.length) {
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: [...page.trail, page].map((item, i) => ({
+        '@type': 'ListItem', position: i + 1, name: item.name, item: urlFor(item.path),
+      })),
+    });
+  }
+  if (page.type === 'service') {
+    graph.push({
+      '@type': 'Service', '@id': `${url}#service`, name: page.name, serviceType: page.name, description: page.description, url,
+      provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'India' },
+    });
+  }
+  if (page.type === 'article') {
+    graph.push({
+      '@type': 'Article', headline: page.name, description: page.description, datePublished: page.datePublished,
+      mainEntityOfPage: { '@id': `${url}#webpage` }, image: `${SITE_URL}/og-image.png`,
+      author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID },
+    });
+  }
+  const faqs = faqsByPath[page.path];
+  if (faqs) {
+    graph.push({
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    });
+  }
+  return { '@context': 'https://schema.org', '@graph': graph };
+};

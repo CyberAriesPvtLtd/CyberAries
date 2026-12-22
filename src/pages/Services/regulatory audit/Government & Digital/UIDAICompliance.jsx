@@ -61,7 +61,7 @@ const UIDAICompliance = () => {
 
   const whyChooseItems = [
     { title: 'UIDAI Compliance Expertise', description: 'Hands-on experience with UIDAI AUA/KUA certification requirements, technical specifications, and security standards across BFSI, government, and enterprise AUAs.', icon: <Award size={28} /> },
-    { title: 'CERT In Empanelled', description: 'Government-recognized cybersecurity firm with proven regulatory audit credentials, a mandatory requirement for UIDAI AUA/KUA security audits.', icon: <Shield size={28} /> },
+    { title: 'CERT-In Empanelled Partner', description: 'UIDAI AUA/KUA security audits need a CERT-In empanelled auditor. We deliver them together with our CERT-In empanelled partner.', icon: <Shield size={28} /> },
     { title: 'Technical and Regulatory Alignment', description: 'We align technical implementation covering API security, encryption, and audit logging precisely with UIDAI\'s regulatory evidence requirements for certification.', icon: <CheckCircle size={28} /> },
   ];
 

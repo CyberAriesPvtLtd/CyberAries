@@ -4,7 +4,6 @@ import './TermsConditions.css';
 
 const TermsConditions = () => {
   useEffect(() => {
-    document.title = "Terms of Service | CyberAries";
     window.scrollTo(0, 0);
   }, []);
 

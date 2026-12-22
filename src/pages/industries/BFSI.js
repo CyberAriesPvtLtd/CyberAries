@@ -95,8 +95,8 @@ const BFSI = () => {
   // Why Choose Cyberaries Data
   const whyChooseItems = [
     {
-      title: "Partnered CERT-In Empanelled",
-      description: "Recognized by the Government of India for security audits.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={28} />
     },
     {

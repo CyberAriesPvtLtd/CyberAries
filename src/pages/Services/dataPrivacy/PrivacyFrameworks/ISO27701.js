@@ -77,8 +77,8 @@ const ISO27701 = () => {
 
   const whyChooseItems = [
     {
-      title: "Partnered with CERT In Empanelled",
-      description: "Recognized by the Government of India for security audits, compliance, and risk management services.",
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={48} strokeWidth={1.5} />
     },
     {

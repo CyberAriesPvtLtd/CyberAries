@@ -320,7 +320,9 @@ const expertiseTitleRef = useRef(null);
               real risk first, then build defenses that hold up under
               pressure, not just on paper. That commitment has shaped how we
               work with every client, and it's the same standard we hold
-              ourselves to as threats continue to evolve.
+              ourselves to as threats continue to evolve. CyberAries is
+              ISO/IEC 27001:2022 certified and a registered system auditor
+              for NSE, BSE, MCX, CDSL and NSDL.
             </p>
             <a href="/contact" className="about-exp-cta-btn">
               Start For Free

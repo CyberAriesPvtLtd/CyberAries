@@ -54,7 +54,7 @@ const checklist = [
 ];
 
 const why = [
-    { icon: <Award size={36} strokeWidth={1.5} />, title: 'Indian Privacy Law Specialists', desc: 'Our team has deep expertise in Indian data protection law — from SPDI Rules through CERT-In directions to the DPDP Act 2023 — with direct CERT-In empanelment and regulatory experience.' },
+    { icon: <Award size={36} strokeWidth={1.5} />, title: 'Indian Privacy Law Specialists', desc: 'Our team has deep expertise in Indian data protection law — from SPDI Rules through CERT-In directions to the DPDP Act 2023 — and hands-on regulatory audit experience.' },
     { icon: <Globe size={36} strokeWidth={1.5} />, title: 'Practical DPDP Act Compliance', desc: 'We translate DPDP Act 2023 obligations into operational procedures consent notices, Data Principal rights workflows, grievance mechanisms designed to work within Indian business contexts.' },
     { icon: <Shield size={36} strokeWidth={1.5} />, title: 'Regulatory Ready Compliance Posture', desc: 'We build compliance programmes designed for the Data Protection Board of India documented, auditable, and responsive to the evolving DPDP Act rulebook as government notifications are issued.' },
 ];

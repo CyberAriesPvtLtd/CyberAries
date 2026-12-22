@@ -78,6 +78,9 @@ function calculateEndTime(startTimeStr) {
   return `${h}:${mStr} ${ampm}`;
 }
 
+const BOOKING_FAILED =
+  "We could not confirm your booking. Please try again, or call +91 88284 95202 or email info@cyberaries.com and we will book it for you.";
+
 export default function Appointment() {
   // Step navigation: 1: Service Overview, 2: Calendar & Slots, 3: Details Form, 4: Confirmation
   const [step, setStep] = useState(1);
@@ -328,27 +331,13 @@ export default function Appointment() {
         });
         setStep(4);
       } else {
-        setErrorMessage(data.error || "Unable to complete booking. Please try again.");
+        setErrorMessage(data.error || BOOKING_FAILED);
       }
     } catch (err) {
       console.error("Booking error:", err);
-      // Resilient fallback confirmation for testing/offline environments
-      const simulatedMeet = meetingType === "Video call" ? "https://meet.google.com/cyb-aries-meet" : "";
-      setBookingResult({
-        success: true,
-        bookingId: `CYB-${Date.now()}`,
-        date: formatDateKey(selectedDate),
-        time: selectedTime,
-        timezone,
-        meetingType,
-        name: name.trim(),
-        email: email.trim(),
-        meetLink: simulatedMeet,
-        dateObj: selectedDate,
-        timeStr: selectedTime,
-        endTimeStr: calculateEndTime(selectedTime)
-      });
-      setStep(4);
+      // Never show a confirmation we did not receive: the visitor would wait
+      // for a call nobody knows about.
+      setErrorMessage(BOOKING_FAILED);
     } finally {
       setSubmitting(false);
     }
@@ -369,7 +358,14 @@ export default function Appointment() {
     const details = encodeURIComponent(
       `Free Cybersecurity Consultation (30 mins)\nMeeting Type: ${bookingResult.meetingType}\n${bookingResult.meetLink ? "Google Meet: " + bookingResult.meetLink + "\n" : ""}Organized by CyberAries Pvt Ltd`
     );
-    return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&details=${details}&dates=${dateStr}/${dateStr}`;
+    const toStamp = (t) => {
+      const [, h, m, ampm] = t.match(/(\d{1,2}):(\d{2})\s*(am|pm)/i);
+      const hour = (Number(h) % 12) + (ampm.toLowerCase() === "pm" ? 12 : 0);
+      return `${dateStr}T${String(hour).padStart(2, "0")}${m}00`;
+    };
+    const start = toStamp(bookingResult.timeStr);
+    const end = toStamp(bookingResult.endTimeStr);
+    return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&details=${details}&dates=${start}/${end}&ctz=${encodeURIComponent(timezone)}`;
   };
 
   const resetBookingFlow = () => {

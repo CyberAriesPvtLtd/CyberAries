@@ -173,8 +173,8 @@ const DataLocalizationAudit = () => {
       icon: <Award size={28} />,
     },
     {
-      title: 'CERT In Empanelled',
-      description: 'Government recognized cybersecurity firm with proven regulatory audit credentials across Indian financial sector and government clients.',
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Shield size={28} />,
     },
     {

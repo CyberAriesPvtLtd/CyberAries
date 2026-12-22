@@ -4,7 +4,6 @@ import './TermsConditions.css'; // Inherit same design system styles from Terms 
 
 const PrivacyPolicy = () => {
   useEffect(() => {
-    document.title = "Privacy Policy | CyberAries";
     window.scrollTo(0, 0);
   }, []);
 

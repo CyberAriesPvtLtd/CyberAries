@@ -90,9 +90,9 @@ const whyChooseItems = [
     icon: <Monitor size={48} strokeWidth={1.5} />,
   },
   {
-    title: 'Partnered with CERT In Empanelled',
+    title: 'CERT-In Empanelled Partner',
     description:
-      'Government recognized security firm with proven endpoint security deployments across BFSI, government, and enterprise sectors.',
+      'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
     icon: <Award size={48} strokeWidth={1.5} />,
   },
   {

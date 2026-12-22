@@ -84,8 +84,8 @@ const RedTeaming = () => {
   // Why Choose Data
   const whyChooseItems = [
     {
-      title: 'Partnered with CERT In Empanelled Experts',
-      description: 'Recognized by the Government of India for security audits.',
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={30} strokeWidth={1.75} />
     },
     {

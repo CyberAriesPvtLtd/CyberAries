@@ -2,7 +2,6 @@
    Privacy Policy — Scoped Styles (prefix: pp-)
    All class names prefixed with "pp-" to avoid collisions
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
 
 /* ---- Wrapper ---- */
 .pp-wrapper {

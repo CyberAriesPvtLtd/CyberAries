@@ -84,8 +84,8 @@ const SourceCodeReview = () => {
   // Why Choose Data
   const whyChooseItems = [
     {
-      title: 'CERT In Empanelled Experts',
-      description: 'Audit services delivered in partnership with government-recognized security empanelled firms.',
+      title: 'CERT-In Empanelled Partner',
+      description: 'Where CERT-In empanelled sign-off is required, we deliver the audit with our CERT-In empanelled partner.',
       icon: <Award size={30} strokeWidth={1.75} />
     },
     {

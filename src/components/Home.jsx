@@ -840,7 +840,7 @@ const Home = () => {
                   >
                     <ShieldCheck aria-hidden="true" />
                   </motion.span>
-                  <span>ISO 27001 Certified Team</span>
+                  <span>ISO/IEC 27001:2022 Certified</span>
                 </motion.div>
                 <motion.div className="hero-feature" variants={heroFeatureItemVariants}>
                   <motion.span
@@ -850,7 +850,7 @@ const Home = () => {
                   >
                     <Landmark aria-hidden="true" />
                   </motion.span>
-                  <span>SEBI & RBI Compliance Experts</span>
+                  <span>Registered Auditor: NSE, BSE & MCX</span>
                 </motion.div>
                 <motion.div className="hero-feature" variants={heroFeatureItemVariants}>
                   <motion.span

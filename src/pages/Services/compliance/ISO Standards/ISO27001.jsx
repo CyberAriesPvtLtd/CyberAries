@@ -58,7 +58,7 @@ const checklist = [
 
 const why = [
     { icon: <Award size={36} strokeWidth={1.5} />, title: 'ISO 27001 Certified Practitioners', desc: 'Our team includes ISO 27001 Lead Implementers and Lead Auditors with hands-on certification experience across enterprise, BFSI, and government organizations.' },
-    { icon: <Shield size={36} strokeWidth={1.5} />, title: 'CERT In Empanelled', desc: 'Government-recognized cybersecurity firm delivering ISO 27001 implementations with proven regulatory and certification audit credentials.' },
+    { icon: <Shield size={36} strokeWidth={1.5} />, title: 'ISO/IEC 27001:2022 Certified', desc: 'CyberAries holds ISO/IEC 27001:2022 certification itself and is a registered system auditor for NSE, BSE, MCX, CDSL and NSDL.' },
     { icon: <Globe size={36} strokeWidth={1.5} />, title: 'End-to-End Implementation', desc: 'From gap analysis through risk assessment, control implementation, internal audit, and certification audit support — we handle the entire ISMS journey.' },
     { icon: <FileText size={36} strokeWidth={1.5} />, title: 'Audit Ready Documentation', desc: 'We create structured, compliant, and audit ready policies, procedures, and evidence packs tailored to your organization.' },
 ];
