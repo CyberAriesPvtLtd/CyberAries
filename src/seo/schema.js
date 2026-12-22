@@ -78,6 +78,7 @@ const organization = {
     name: `Registered system auditor, ${body.short}`,
     credentialCategory: 'Registration',
     recognizedBy: { '@type': 'Organization', name: body.name, url: body.url },
+    ...(body.listUrl && { url: body.listUrl }),
   })),
   knowsAbout: [
     'SEBI CSCRF', 'Stock broker system audit', 'Depository participant audit', 'Alternative investment fund cyber compliance', 'RBI Cyber Security Framework', 'Vulnerability assessment and penetration testing',

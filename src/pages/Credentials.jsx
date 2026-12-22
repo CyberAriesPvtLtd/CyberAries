@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { founders } from '../data/founders';
 import { sources } from '../data/whichAudit';
 import { certIn } from '../data/auditGuides';
-import { Certificate, RegistrationMap } from '../components/home/Credentials';
+import { Certificate, PublicLists, RegistrationMap } from '../components/home/Credentials';
 import { Sources } from '../components/home/Blocks';
 import { Crescent, Page, PageHero, Reveal, Words } from '../components/home/motion';
 
@@ -28,6 +28,7 @@ const Credentials = () => (
         <p>Three exchanges and two depositories. Choose one to see what its audit covers.</p>
       </div>
       <RegistrationMap />
+      <PublicLists />
       <Certificate />
     </Reveal>
 

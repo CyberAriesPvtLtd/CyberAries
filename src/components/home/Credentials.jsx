@@ -43,6 +43,14 @@ export const RegistrationMap = () => (
   </div>
 );
 
+// Bodies that publish their list of auditors, so a visitor can check us there.
+export const PublicLists = () => registeredWith.filter(({ listUrl }) => listUrl).map(({ short, listUrl }) => (
+  <p className="hm-listed" key={short}>
+    {short} publishes its list of empanelled system auditors, and CyberAries is on it.{' '}
+    <a href={listUrl} target="_blank" rel="noopener noreferrer">Check it with {short}</a>
+  </p>
+));
+
 export const Certificate = ({ children }) => (
   <div className="hm-cert">
     <div>

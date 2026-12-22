@@ -29,8 +29,10 @@ export const company = {
     scope: 'Vulnerability assessment and penetration testing (VAPT), governance, risk and compliance (GRC) audits, and employee security awareness programmes',
     verifyUrl: 'https://www.mmscertification.com/activeclients.aspx',
   },
+  // listUrl: the body's public list of its auditors. NSE gives this address in
+  // circular INSP73850 of 22 April 2026.
   registeredWith: [
-    { short: 'NSE', name: 'National Stock Exchange of India', url: 'https://www.nseindia.com' },
+    { short: 'NSE', name: 'National Stock Exchange of India', url: 'https://www.nseindia.com', listUrl: 'https://inspection.nseindia.com/empanelment_auditor/auditor/viewEmpanelledAuditors/' },
     { short: 'BSE', name: 'BSE Limited', url: 'https://www.bseindia.com' },
     { short: 'MCX', name: 'Multi Commodity Exchange of India', url: 'https://www.mcxindia.com' },
     { short: 'CDSL', name: 'Central Depository Services (India) Limited', url: 'https://www.cdslindia.com' },

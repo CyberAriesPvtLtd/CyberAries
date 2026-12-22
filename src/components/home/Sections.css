@@ -167,6 +167,13 @@
   gap: 12px 36px;
 }
 
+.hm .hm-listed {
+  margin-top: 20px;
+  margin-bottom: clamp(40px, 5vw, 64px);
+  font-size: 18px;
+}
+
+.hm .hm-listed a,
 .hm .hm-cert-links a,
 .hm .hm-news .hm-head a,
 .hm .hm-sources a,
@@ -178,6 +185,7 @@
   text-underline-offset: 6px;
 }
 
+.hm .hm-listed a,
 .hm .hm-cert-links a,
 .hm .hm-news .hm-head a,
 .hm .hm-sources a {

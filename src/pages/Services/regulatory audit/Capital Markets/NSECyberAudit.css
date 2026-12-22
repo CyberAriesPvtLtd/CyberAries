@@ -217,6 +217,12 @@
   max-width: 560px;
 }
 
+.nse-hero-desc a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .nse-hero-actions {
   display: flex;
   gap: 1rem;

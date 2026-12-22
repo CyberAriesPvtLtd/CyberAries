@@ -7,7 +7,10 @@ import ctaBgImage from '../../../../images/cta/cta-background.webp';
 import { Shield, Lock, FileText, CheckCircle, Settings, BarChart3, Users, Globe, Database, Bell, Eye, Award, Handshake, RefreshCw, FileCheck, UserCheck, Network, Server, TrendingUp, Activity, Clipboard, Search, Target, Zap, Clock, ChevronDown, ChevronRight, Star, Phone, Mail, Calendar, DollarSign, Check, X, ArrowRight, Landmark } from 'lucide-react';
 /* eslint-enable no-unused-vars */
 import { faqsByPath } from '../../../../data/faqs';
+import { company } from '../../../../seo/company';
 import './NSECyberAudit.css';
+
+const nseListUrl = company.registeredWith.find(({ short }) => short === 'NSE').listUrl;
 
 const NSECyberAudit = () => {
   const navigate = useNavigate();
@@ -160,7 +163,8 @@ const NSECyberAudit = () => {
               <p className="nse-hero-desc">
                 Comprehensive compliance assessment for NSE trading members ensuring
                 adherence to SEBI and NSE cyber security requirements. CyberAries is a
-                registered system auditor for NSE, BSE, MCX, CDSL and NSDL.
+                registered system auditor for NSE, BSE, MCX, CDSL and NSDL.{' '}
+                <a href={nseListUrl} target="_blank" rel="noopener noreferrer">See us on NSE’s auditor list</a>.
               </p>
               <div className="nse-hero-actions">
                 <button className="nse-btn-primary" onClick={() => navigate('/contact')}>
