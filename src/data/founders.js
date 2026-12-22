@@ -20,6 +20,6 @@ export const founders = [
     bio: 'Has led regulatory audits as an external auditor. Responsible for audit method, report quality and evidence standards.',
     listLabel: 'Expertise',
     list: ['Regulatory audits', 'IS audit', 'Governance'],
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/swapnilbandekar/',
   },
 ];

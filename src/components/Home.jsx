@@ -383,7 +383,7 @@ const statsEnterpriseDividerVariants = {
 // and the stagger animation without repeating markup four times.
 const enterpriseStats = [
   { id: 'clients', value: 100, suffix: '+', decimals: 0, label: 'Enterprise Clients' },
-  { id: 'projects', value: 5000, suffix: '+', decimals: 0, label: 'Projects Delivered' },
+  { id: 'projects', value: 500, suffix: '+', decimals: 0, label: 'Projects Delivered' },
   { id: 'vulnerabilities', value: 10000, suffix: '+', decimals: 0, label: 'Vulnerabilities Assessed' },
   { id: 'retention', value: 99, suffix: '%', decimals: 0, label: 'Client Retention' }
 ];

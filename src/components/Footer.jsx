@@ -49,6 +49,7 @@ const socialLinks = [
   { href: 'https://www.linkedin.com/company/cyberaries/', icon: 'fab fa-linkedin', label: 'LinkedIn' },
   { href: 'https://x.com/Cyberarmorknigt', icon: 'fab fa-twitter', label: 'Twitter / X' },
   { href: 'https://www.instagram.com/cyberarmorknight/', icon: 'fab fa-instagram', label: 'Instagram' },
+  { href: 'https://medium.com/@cyberaries', icon: 'fab fa-medium', label: 'Medium' },
 ];
 
 const Footer = () => {
