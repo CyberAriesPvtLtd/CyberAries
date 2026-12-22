@@ -4,6 +4,7 @@ import ScrollToTop from './components/ScrollToTop';
 import Seo from './components/Seo';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import CookieConsent from './components/CookieConsent';
 import { routes } from './routes';
 
 // Router-agnostic page shell, shared by the browser app and the prerenderer.
@@ -26,6 +27,7 @@ export const AppShell = () => (
       </Suspense>
       <Footer />
     </div>
+    <CookieConsent />
     <Seo />
   </>
 );

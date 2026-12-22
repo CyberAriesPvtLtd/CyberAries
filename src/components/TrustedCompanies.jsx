@@ -59,23 +59,35 @@ const marqueeRevealVariants = {
   }
 };
 
-// Real client roster, matched to the logo pack provided (Ethonhurst,
-// NAFA, OTP Ventures, Samara Capital). Logo files live at
-// src/images/clients/ and are imported above so the bundler resolves
-// them, matching the convention already used elsewhere in this project
-// (e.g. the CTA background image). To swap or add clients, pass a
-// `companies` prop with the same shape.
+// Client roster. Only list a client here once written permission to use its
+// name is on file. Every name below also appears in the Home testimonials or
+// was already shown with a logo. Entries without a logoUrl show initials; to
+// add a logo, put the file in src/images/clients/ and import it above.
 const defaultCompanies = [
-  { id: 'ethonhurst', name: 'Ethonhurst', logoUrl: ethonhurstLogo },
+  { id: 'etonhurst', name: 'Etonhurst', logoUrl: ethonhurstLogo },
+  { id: 'vg-capital', name: 'VG Capital' },
   { id: 'nafa', name: 'NAFA', logoUrl: nafaLogo },
+  { id: 'theia-ventures', name: 'Theia Ventures' },
   { id: 'otp-ventures', name: 'OTP Ventures', logoUrl: otpVenturesLogo },
+  { id: 'eraya-capital', name: 'Eraya Capital' },
+  { id: 'point-one', name: 'Point One' },
   { id: 'samara-capital', name: 'Samara Capital', logoUrl: samaraCapitalLogo },
+  { id: 'akalpya-capital', name: 'Akalpya Capital' },
   { id: 'arali-ventures', name: 'Arali Ventures', logoUrl: araliVenturesLogo },
+  { id: 'infinite-circles', name: 'Infinite Circles' },
   { id: 'kitara-capital', name: 'Kitara Capital', logoUrl: kitaraCapitalLogo },
+  { id: 'nc-venture-partners', name: 'NC Venture Partners' },
+  { id: 'zero-one-aif', name: 'Zero One AIF' },
   { id: 'profes-capital', name: 'Profes Capital', logoUrl: profesCapitalLogo },
+  { id: 'superlatives-capital', name: 'Superlatives Capital' },
   { id: 'soonicorn-ventures', name: 'Soonicorn Ventures', logoUrl: soonicornVenturesLogo },
+  { id: 'trinetra', name: 'Trinetra Strategic' },
+  { id: 'value-angels', name: 'Value Angels Network' },
   { id: 'sunrise', name: 'Sunrise', logoUrl: sunriseLogo },
-  { id: 'twox-capital', name: 'TwoX Capital', logoUrl: twoXCapitalLogo }
+  { id: 'biiig', name: 'BIIIG Management' },
+  { id: 'twox-capital', name: 'TwoX Capital', logoUrl: twoXCapitalLogo },
+  { id: 'river-rocks', name: 'River Rocks' },
+  { id: 'sampattika', name: 'Sampattika Fund' },
 ];
 
 const TrustedCompanies = ({ companies = defaultCompanies }) => {
@@ -113,7 +125,10 @@ const TrustedCompanies = ({ companies = defaultCompanies }) => {
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          <div className="trusted-companies-marquee-track">
+          <div
+            className="trusted-companies-marquee-track"
+            style={{ '--company-count': companies.length }}
+          >
             {marqueeLogos.map((company, index) => (
               <div
                 className="trusted-companies-logo-item"

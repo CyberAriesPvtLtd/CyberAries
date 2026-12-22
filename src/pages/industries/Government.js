@@ -115,7 +115,7 @@ const Government = () => {
       icon: <Award size={28} />
     },
     {
-      title: "350+ Clients Across Different Sector",
+      title: "100+ Clients Across Different Sector",
       description: "Proven expertise across diverse industries.",
       icon: <Globe size={28} />
     },

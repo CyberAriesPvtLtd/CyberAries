@@ -92,7 +92,7 @@ const Manufacturing = () => {
       icon: <Cog size={50} />
     },
     {
-      title: "350+ Clients Across Different Sectors",
+      title: "100+ Clients Across Different Sectors",
       description: "Proven expertise across diverse industries.",
       icon: <Globe size={50} />
     },

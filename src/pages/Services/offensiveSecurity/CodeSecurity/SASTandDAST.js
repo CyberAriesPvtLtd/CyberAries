@@ -168,7 +168,7 @@ const SASTandDAST = () => {
     {
       num: '02',
       title: 'Proven Track Record',
-      description: '350+ clients across banking, IT, insurance, healthcare, and manufacturing.',
+      description: '100+ clients across banking, IT, insurance, healthcare, and manufacturing.',
       icon: <Globe size={30} />
     },
     {

@@ -34,7 +34,7 @@ We provide comprehensive security assessment, vulnerability management, complian
 
 ### 🏆 Key Highlights
 
-- ✓ **350+ Enterprise Clients** across BFSI, Healthcare, Manufacturing, and IT
+- ✓ **100+ Enterprise Clients** across BFSI, Healthcare, Manufacturing, and IT
 - ✓ **Comprehensive Security Services** - VAPT, Compliance, Advisory, and Incident Response
 - ✓ **24/7 Security Operations** with rapid incident response capabilities
 - ✓ **Forensics-First Approach** to threat detection and analysis
@@ -247,7 +247,7 @@ Security compliance for payment service providers:
 ## ⭐ Why Choose CyberAries?
 
 ### ✓ Proven Expertise
-**350+ successful engagements** across diverse industries with measurable security improvements and risk reduction.
+**100+ successful engagements** across diverse industries with measurable security improvements and risk reduction.
 
 ### ✓ Forensics-Driven Approach
 Our unique **4D methodology** (Deconstruct, Decipher, Develop, Disseminate) ensures thorough analysis and actionable intelligence.

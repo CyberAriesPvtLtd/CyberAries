@@ -94,7 +94,8 @@
   display: flex;
   align-items: center;
   width: max-content;
-  animation: trustedCompaniesScroll 32s linear infinite;
+  /* Per-company time keeps the speed the same however many are listed. */
+  animation: trustedCompaniesScroll calc(var(--company-count, 10) * 3.2s) linear infinite;
   will-change: transform;
 }
 
@@ -240,7 +241,7 @@
 
   /* Single moving row, slowed down for a calmer feel on small screens */
   .trusted-companies-marquee-track {
-    animation-duration: 46s;
+    animation-duration: calc(var(--company-count, 10) * 4.6s);
   }
 
   .trusted-companies-logo-item {

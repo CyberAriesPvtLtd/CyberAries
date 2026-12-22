@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, MotionConfig, animate, AnimatePresence } from 'framer-motion';
 import FourDApproach from "./FourDApproach";
 import TrustedCompanies from "./TrustedCompanies";
+import Credentials from "./Credentials";
 import './Home.css';
 
 
@@ -381,7 +382,7 @@ const statsEnterpriseDividerVariants = {
 // Structured as data so it can drive the divider, the CountUp value,
 // and the stagger animation without repeating markup four times.
 const enterpriseStats = [
-  { id: 'clients', value: 400, suffix: '+', decimals: 0, label: 'Enterprise Clients' },
+  { id: 'clients', value: 100, suffix: '+', decimals: 0, label: 'Enterprise Clients' },
   { id: 'projects', value: 5000, suffix: '+', decimals: 0, label: 'Projects Delivered' },
   { id: 'vulnerabilities', value: 10000, suffix: '+', decimals: 0, label: 'Vulnerabilities Assessed' },
   { id: 'retention', value: 99, suffix: '%', decimals: 0, label: 'Client Retention' }
@@ -643,7 +644,7 @@ const Home = () => {
     {
       name: 'Rishabh Valecha',
       role: 'Principal',
-      company: 'Trineta Strategic Advisors',
+      company: 'Trinetra Strategic Advisors',
       badge: 'Incident Response Planning',
       date: 'December 2024',
       rating: 5.0,
@@ -881,6 +882,8 @@ const Home = () => {
           </MotionConfig>
         </div>
       </section>
+
+      <Credentials />
 
       <section className="features-section">
         <div className="container">

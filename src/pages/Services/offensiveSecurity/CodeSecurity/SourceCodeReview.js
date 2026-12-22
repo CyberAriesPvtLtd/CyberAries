@@ -90,7 +90,7 @@ const SourceCodeReview = () => {
     },
     {
       title: 'Proven Enterprise Expertise',
-      description: 'Over 350+ clients successfully audited across banking, fintech, healthcare, and IT sectors.',
+      description: '100+ clients successfully audited across banking, fintech, healthcare, and IT sectors.',
       icon: <Users size={30} strokeWidth={1.75} />
     },
     {

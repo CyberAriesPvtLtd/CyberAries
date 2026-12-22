@@ -1,0 +1,99 @@
+/* Cookie notice. Both buttons look the same on purpose: neither answer is
+   pushed over the other. */
+.cookie-consent {
+  position: fixed;
+  z-index: 99999;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  max-width: 1160px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 50px rgba(0, 0, 0, 0.45);
+  padding: 22px 26px;
+  font-family: "Lexend", sans-serif;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.cookie-consent:focus {
+  outline: none;
+}
+
+.cookie-consent-text {
+  flex: 1;
+}
+
+.cookie-consent h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #181818;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.cookie-consent p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #333333;
+  margin: 0;
+}
+
+.cookie-consent a {
+  color: #c8102e;
+  text-decoration: underline;
+}
+
+.cookie-consent-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.cookie-consent button {
+  font: 600 14px "Lexend", sans-serif;
+  border-radius: 999px;
+  padding: 12px 22px;
+  border: 1.5px solid #c8102e;
+  background: #ffffff;
+  color: #c8102e;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.cookie-consent button:hover {
+  background: #fdf2f3;
+}
+
+.cookie-consent button:focus-visible,
+.footer-cookie-link:focus-visible {
+  outline: 3px solid #181818;
+  outline-offset: 2px;
+}
+
+.footer-cookie-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.65);
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .cookie-consent {
+    flex-direction: column;
+    align-items: stretch;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .cookie-consent-actions button {
+    flex: 1;
+  }
+}

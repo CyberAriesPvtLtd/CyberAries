@@ -22,7 +22,7 @@ const PrivacyPolicy = () => {
           <p className="terms-page-subtitle">
             This policy explains how CyberAries Pvt Ltd collects, uses, stores and shares personal data through our website and in the course of providing our services. It also sets out how long we keep information, who we share it with, and the rights you can exercise over your own data.
           </p>
-          <p className="terms-last-updated">Last Updated: August 25, 2026</p>
+          <p className="terms-last-updated">Last Updated: December 22, 2026</p>
         </div>
       </header>
 
@@ -73,7 +73,7 @@ const PrivacyPolicy = () => {
                 <li>Newsletter sign-ups: your email address, which is the only field the sign-up form has.</li>
                 <li>Correspondence: the content of emails, call notes and meeting notes created when you contact us directly.</li>
                 <li>Server logs: your IP address, browser type and version, operating system, referring page, the pages you viewed, and the date and time of each request.</li>
-                <li>Cookies and similar storage: the record of the cookie choice you made, and, where analytics is running and you have agreed to it, aggregated information about how the site is used.</li>
+                <li>Cookies and similar storage: the record of the cookie choice you made, and, if you accept analytics cookies, information about how you use the site, such as the pages you open, what you click and how far you scroll.</li>
               </ul>
             </section>
 
@@ -102,10 +102,10 @@ const PrivacyPolicy = () => {
             <section className="terms-doc-section">
               <h2 className="terms-section-heading">5. Cookies, Analytics and Server Logs</h2>
               <p className="terms-paragraph">
-                Our website uses a small amount of browser storage, in two categories. The strictly necessary category keeps the site working, holds the record of the cookie choice you made, and supports the protection sitting in front of the site and its forms. The analytics category is optional, and anything in it is set only where you have agreed through our consent control, or where the law that applies to you permits measurement without consent. Our cookie policy describes both categories in detail.
+                Our website uses a small amount of browser storage, in two categories. The strictly necessary category keeps the site working, holds the record of the cookie choice you made, and supports the protection sitting in front of the site and its forms. The analytics category is optional, and anything in it is set only after you press Accept on our cookie notice. The tools in that category are listed below.
               </p>
               <p className="terms-paragraph">
-                We do not currently run an analytics provider on this site. If we add one, it will sit behind the consent control, we will configure it to gather as little as the purpose needs, and we will not attempt to identify you from it or match it against your enquiry records.
+                If you accept, we load three tools: Google Analytics, which counts visits and page views; Microsoft Clarity, which records clicks, scrolling and page movement so we can see where the site is hard to use; and the LinkedIn Insight Tag, which tells us which LinkedIn posts and adverts bring people here and may let LinkedIn link the visit to your LinkedIn account. If you reject, or make no choice, none of them load. We do not match this information against your enquiry records. You can change your answer at any time with the Cookie Settings link at the foot of every page.
               </p>
               <p className="terms-paragraph">
                 You can clear or block cookies and other browser storage through your browser settings at any time. Clearing this site's stored data also clears the answer you gave to our consent control, so you will be asked again on your next visit. Blocking strictly necessary storage may stop parts of the site from working. Server logs are separate: they are generated automatically for security and diagnostics, and they are kept apart from marketing data.
@@ -157,7 +157,7 @@ const PrivacyPolicy = () => {
               <ul className="terms-bullet-list">
                 <li>Hosting and infrastructure providers, who run the servers and content delivery network behind this website.</li>
                 <li>Email delivery and communication providers, who transmit our replies, resource downloads and newsletter.</li>
-                <li>Analytics providers, where analytics is running, who process website usage data on our instructions and nothing more.</li>
+                <li>Google, Microsoft and LinkedIn, only if you accept analytics cookies. They receive website usage data through the tools described in section 5, and handle it under their own privacy terms as well as our settings.</li>
                 <li>Recruitment and applicant tracking tools, where those are used to manage job applications.</li>
                 <li>Professional advisers such as accountants, auditors and lawyers, where they need the data in order to advise us.</li>
                 <li>Government bodies, regulators, courts and law enforcement agencies, where a legal obligation requires disclosure.</li>

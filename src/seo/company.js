@@ -19,6 +19,16 @@ export const company = {
   postalCode: '400072',
   country: 'IN',
   isoCertification: 'ISO/IEC 27001:2022',
+  // From the certificate. Expires 12 Oct 2029; surveillance audits are due
+  // 13 Sep 2027 and 13 Sep 2028.
+  isoCertificate: {
+    number: '26MEQXY67',
+    issuer: 'Magnitude Management Services LLC',
+    validFrom: '2026-10-13',
+    expires: '2029-10-12',
+    scope: 'Vulnerability assessment and penetration testing (VAPT), governance, risk and compliance (GRC) audits, and employee security awareness programmes',
+    verifyUrl: 'https://www.mmscertification.com/activeclients.aspx',
+  },
   registeredWith: [
     { short: 'NSE', name: 'National Stock Exchange of India', url: 'https://www.nseindia.com' },
     { short: 'BSE', name: 'BSE Limited', url: 'https://www.bseindia.com' },

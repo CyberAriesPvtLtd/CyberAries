@@ -8,8 +8,9 @@ import { allPages, NOT_FOUND } from './seo/pages';
 import { headTags } from './seo/head';
 import { urlFor } from './seo/schema';
 import { company, summary } from './seo/company';
+import { founders } from './data/founders';
 
-export { allPages, NOT_FOUND, headTags, urlFor, company, summary };
+export { allPages, NOT_FOUND, headTags, urlFor, company, summary, founders };
 
 export const preloadAll = () => Promise.all(routes.map(({ Page }) => Page.preload()));
 

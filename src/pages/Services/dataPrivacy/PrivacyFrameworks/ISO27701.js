@@ -83,7 +83,7 @@ const ISO27701 = () => {
     },
     {
       title: "Proven Expertise",
-      description: "150+ clients across banking, IT, insurance, healthcare, and manufacturing sectors successfully certified.",
+      description: "100+ clients across banking, IT, insurance, healthcare, and manufacturing sectors.",
       icon: <Users size={48} strokeWidth={1.5} />
     },
     {

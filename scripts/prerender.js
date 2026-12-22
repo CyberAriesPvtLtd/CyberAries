@@ -81,14 +81,15 @@ const main = async () => {
     '</urlset>', '',
   ].join('\n'));
 
-  const { company } = app;
+  const { company, founders } = app;
   const sections = [...new Set(indexed.map((page) => page.section))];
   write('llms.txt', [
     `# ${company.name}`, '',
     `> ${app.summary}`, '',
     '## Key facts', '',
     `- Legal name: ${company.legalName}`,
-    `- Certification: ${company.isoCertification}`,
+    `- Certification: ${company.isoCertification}, certificate ${company.isoCertificate.number}, issued by ${company.isoCertificate.issuer}, valid to ${company.isoCertificate.expires}. Scope: ${company.isoCertificate.scope}.`,
+    ...founders.map((f) => `- ${f.sisterCompany ? 'Group co-founder' : 'Founder'}: ${f.name}, ${f.role}`),
     `- Registered system auditor for: ${company.registeredWith.map((r) => `${r.name} (${r.short})`).join(', ')}`,
     '- CERT-In: audits that need CERT-In empanelled sign-off are delivered with a CERT-In empanelled partner. CyberAries does not claim its own CERT-In empanelment.',
     '- Independence: CyberAries audits and tests. It does not implement the controls it audits.',

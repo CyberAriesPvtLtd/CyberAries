@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import "./about.css";
+import Founders from "./Founders";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ShieldAlert, Lock, BadgeCheck, ShieldCheck, Users, Handshake, Settings2, Target, Compass, ArrowRight } from "lucide-react";
 
@@ -440,6 +441,8 @@ const expertiseTitleRef = useRef(null);
         </div>
       </section>
       
+      <Founders />
+
       <section className="about-cta-section">
         <div className="about-cta-container">
           <div className="about-cta-content" ref={ctaRef}>

@@ -82,3 +82,6 @@ import '../pages/Services/compliance/Global Attestations/PCIDSS.css';
 import '../pages/Services/compliance/Global Attestations/SWIFTAssessment.css';
 import '../pages/Services/compliance/Global Attestations/FedRAMPAssessment.css';
 import '../App.css';
+import '../components/Credentials.css';
+import '../components/Founders.css';
+import '../components/CookieConsent.css';

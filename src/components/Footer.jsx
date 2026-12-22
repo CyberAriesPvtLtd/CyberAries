@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
+import { openCookieSettings } from '../consent';
 import './Footer.css';
 
 // ------------------------------------------------------------------
@@ -47,7 +48,6 @@ const backToTopTransition = { duration: 0.3, ease: [0.25, 0.1, 0.25, 1] };
 const socialLinks = [
   { href: 'https://www.linkedin.com/company/cyberaries/', icon: 'fab fa-linkedin', label: 'LinkedIn' },
   { href: 'https://x.com/Cyberarmorknigt', icon: 'fab fa-twitter', label: 'Twitter / X' },
-  { href: 'https://www.linkedin.com/company/cyberariespvtltd/', icon: 'fab fa-facebook', label: 'Facebook' },
   { href: 'https://www.instagram.com/cyberarmorknight/', icon: 'fab fa-instagram', label: 'Instagram' },
 ];
 
@@ -187,6 +187,7 @@ const Footer = () => {
             <div className="footer-links-bottom">
               <Link to="/terms-conditions">Terms of Service</Link>
               <Link to="/privacy-policy">Privacy Policy</Link>
+              <button type="button" className="footer-cookie-link" onClick={openCookieSettings}>Cookie Settings</button>
             </div>
           </div>
         </div>

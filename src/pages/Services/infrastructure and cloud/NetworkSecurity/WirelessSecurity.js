@@ -86,7 +86,7 @@ const WirelessSecurity = () => {
     },
     {
       title: "Proven Expertise",
-      description: "350+ clients across banking, IT, insurance, healthcare, and manufacturing.",
+      description: "100+ clients across banking, IT, insurance, healthcare, and manufacturing.",
       icon: <Users size={30} strokeWidth={1.75} />
     },
     {

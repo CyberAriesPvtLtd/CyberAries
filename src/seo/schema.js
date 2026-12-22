@@ -2,6 +2,7 @@
 // visible on the site. Do not add ratings or reviews here.
 import { SITE_URL, company, summary } from './company';
 import { faqsByPath } from '../data/faqs';
+import { founders } from '../data/founders';
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
@@ -33,10 +34,21 @@ const organization = {
     closes: '18:00',
   },
   areaServed: { '@type': 'Country', name: 'India' },
+  founder: founders.filter((f) => !f.sisterCompany).map((f) => ({
+    '@type': 'Person',
+    name: f.name,
+    jobTitle: f.role,
+    ...(f.linkedin && { sameAs: [f.linkedin] }),
+  })),
   hasCertification: {
     '@type': 'Certification',
     name: company.isoCertification,
     about: 'Information security management system',
+    certificationIdentification: company.isoCertificate.number,
+    issuedBy: { '@type': 'Organization', name: company.isoCertificate.issuer },
+    validFrom: company.isoCertificate.validFrom,
+    expires: company.isoCertificate.expires,
+    url: company.isoCertificate.verifyUrl,
   },
   hasCredential: company.registeredWith.map((body) => ({
     '@type': 'EducationalOccupationalCredential',
