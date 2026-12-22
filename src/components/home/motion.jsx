@@ -8,43 +8,28 @@ import { Link } from 'react-router-dom';
 export const prefersReducedMotion = () =>
   typeof window !== 'undefined' && !!window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// On a direct visit the prerendered hero is already on screen with its entrance
-// under way when React replaces it. This finds when that entrance began, so the
-// new copy can carry on from the same point instead of starting again. Later
-// pages in the same visit play their entrance from the beginning.
-let firstPage = true;
-const introStart = () => {
-  if (!firstPage || typeof document === 'undefined') return null;
-  return document.querySelector('.hm-hero .hm-moon svg')?.getAnimations?.()[0]?.startTime ?? null;
-};
-
+// "hm-animated" switches on the entrances of the sections below the hero. It is
+// only added once this code runs.
 export const Page = ({ children }) => {
-  const [start] = useState(introStart);
   const [animated, setAnimated] = useState(false);
-  const main = useRef(null);
+  useLayoutEffect(() => setAnimated(true), []);
 
-  useLayoutEffect(() => {
-    firstPage = false;
-    if (start !== null) main.current.style.setProperty('--intro', `${Math.round(start - document.timeline.currentTime)}ms`);
-    setAnimated(true);
-  }, [start]);
-
-  return <main className={`hm${animated ? ' hm-animated' : ''}`} ref={main}>{children}</main>;
+  return <main className={`hm${animated ? ' hm-animated' : ''}`}>{children}</main>;
 };
 
 const InViewContext = createContext(true);
 
 // True from the first time the element scrolls into view.
-const useSeen = (ref, amount) => {
+export const useSeen = (ref, amount, threshold = 0) => {
   const [seen, setSeen] = useState(false);
   useEffect(() => {
     if (!('IntersectionObserver' in window)) { setSeen(true); return undefined; }
     const observer = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) { setSeen(true); observer.disconnect(); }
-    }, { rootMargin: `0px 0px -${amount}% 0px` });
+    }, { rootMargin: `0px 0px -${amount}% 0px`, threshold });
     observer.observe(ref.current);
     return () => observer.disconnect();
-  }, [ref, amount]);
+  }, [ref, amount, threshold]);
   return seen;
 };
 

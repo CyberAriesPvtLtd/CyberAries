@@ -1,59 +1,26 @@
-import React, { useState, useEffect } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
 import { openCookieSettings } from '../consent';
+import footerLogo from '../images/logos/cyberaries-logo-white.webp';
+import Icon from './Icon';
+import { useSeen } from './home/motion';
 import './Footer.css';
 
-// ------------------------------------------------------------------
-// Footer animation variants — same philosophy as the rest of the
-// homepage: container staggers its children in on first view,
-// social icons stagger in slightly after the columns.
-// ------------------------------------------------------------------
-const footerContainerVariants = {
-  hidden: {},
-  visible: {
-    transition: { staggerChildren: 0.12, delayChildren: 0.05 },
-  },
-};
-
-const footerColumnVariants = {
-  hidden: { opacity: 0, y: 24 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.55, ease: [0.25, 0.1, 0.25, 1] },
-  },
-};
-
-const footerSocialVariants = {
-  hidden: {},
-  visible: {
-    transition: { staggerChildren: 0.08, delayChildren: 0.2 },
-  },
-};
-
-const footerSocialIconVariants = {
-  hidden: { opacity: 0, y: 10, scale: 0.85 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    scale: 1,
-    transition: { duration: 0.35, ease: [0.25, 0.1, 0.25, 1] },
-  },
-};
-
-const backToTopTransition = { duration: 0.3, ease: [0.25, 0.1, 0.25, 1] };
-
 const socialLinks = [
-  { href: 'https://www.linkedin.com/company/cyberaries/', icon: 'fab fa-linkedin', label: 'LinkedIn' },
-  { href: 'https://x.com/Cyberarmorknigt', icon: 'fab fa-twitter', label: 'Twitter / X' },
-  { href: 'https://www.instagram.com/cyberarmorknight/', icon: 'fab fa-instagram', label: 'Instagram' },
-  { href: 'https://medium.com/@cyberaries', icon: 'fab fa-medium', label: 'Medium' },
+  { href: 'https://www.linkedin.com/company/cyberaries/', icon: 'linkedin', label: 'LinkedIn' },
+  { href: 'https://www.instagram.com/cyberariespvtltd/', icon: 'instagram', label: 'Instagram' },
+  { href: 'https://medium.com/@cyberaries', icon: 'medium', label: 'Medium' },
 ];
 
 const Footer = () => {
   const [showBackToTop, setShowBackToTop] = useState(false);
+  // The columns rise in when the footer scrolls into view. They are only hidden
+  // once this code runs, so the prerendered footer is readable without it.
+  const footer = useRef(null);
+  const seen = useSeen(footer, 0, 0.15);
+  const [ready, setReady] = useState(false);
+  useLayoutEffect(() => setReady(true), []);
 
   useEffect(() => {
     const handleScroll = () => setShowBackToTop(window.scrollY > 300);
@@ -67,46 +34,39 @@ const Footer = () => {
 
   return (
     <>
-      <motion.footer
-        className="footer--black"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, amount: 0.15 }}
-        variants={footerContainerVariants}
-      >
+      <footer className={`footer--black${ready && !seen ? ' is-waiting' : ''}`} ref={footer}>
         <div className="footer-grid">
-          <motion.div className="footer-about" variants={footerColumnVariants}>
+          <div className="footer-col footer-about">
             <img
-              src="/cyberaries1-logo.png"
+              src={footerLogo}
               alt="CyberAries logo"
               className="footer-logo"
+              width="475"
+              height="120"
+              loading="lazy"
             />
             <p className="footer-description">
               Independent cybersecurity audit and testing. ISO/IEC 27001:2022
               certified. Registered system auditor for NSE, BSE, MCX, CDSL and
               NSDL.
             </p>
-            <motion.div className="footer-social" variants={footerSocialVariants}>
+            <div className="footer-social">
               {socialLinks.map((social) => (
-                <motion.a
+                <a
                   key={social.label}
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-icon"
                   aria-label={social.label}
-                  variants={footerSocialIconVariants}
-                  whileHover={{ y: -3 }}
-                  whileTap={{ scale: 0.92 }}
-                  transition={{ duration: 0.25, ease: 'easeOut' }}
                 >
-                  <i className={social.icon}></i>
-                </motion.a>
+                  <Icon name={social.icon} />
+                </a>
               ))}
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>
 
-          <motion.div variants={footerColumnVariants}>
+          <div className="footer-col">
             <h3 className="footer-title">Company</h3>
             <ul className="footer-links">
               <li><Link to="/">Home</Link></li>
@@ -128,9 +88,9 @@ const Footer = () => {
               <li><Link to="/careers">Career</Link></li>
               <li><Link to="/contact">Contact</Link></li>
             </ul>
-          </motion.div>
+          </div>
 
-          <motion.div variants={footerColumnVariants}>
+          <div className="footer-col">
             <h3 className="footer-title">Our Services</h3>
             <ul className="footer-links">
               <li><Link to="/services/regulatory-audit">Regulatory Audit</Link></li>
@@ -140,14 +100,14 @@ const Footer = () => {
               <li><Link to="/services/data-privacy">Data Privacy</Link></li>
               <li><Link to="/services/strategic-consulting">Strategic Consulting</Link></li>
             </ul>
-          </motion.div>
+          </div>
 
-          <motion.div className="footer-contact" variants={footerColumnVariants}>
+          <div className="footer-col footer-contact">
             <h3 className="footer-title">Contact Us</h3>
 
             <div className="contact-item">
               <span className="contact-icon">
-                <i className="fas fa-map-marker-alt"></i>
+                <Icon name="location" />
               </span>
               <div className="contact-text">
                 <div className="contact-label">Head Office</div>
@@ -159,7 +119,7 @@ const Footer = () => {
 
             <div className="contact-item">
               <span className="contact-icon">
-                <i className="fas fa-phone"></i>
+                <Icon name="phone" />
               </span>
               <div className="contact-text">
                 <div className="contact-label">Call Us</div>
@@ -171,7 +131,7 @@ const Footer = () => {
 
             <div className="contact-item">
               <span className="contact-icon">
-                <i className="fas fa-envelope"></i>
+                <Icon name="envelope" />
               </span>
               <div className="contact-text">
                 <div className="contact-label">Email Us</div>
@@ -180,7 +140,7 @@ const Footer = () => {
                 </a>
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
 
         <div className="footer-bottom">
@@ -195,26 +155,16 @@ const Footer = () => {
             </div>
           </div>
         </div>
-      </motion.footer>
+      </footer>
 
-      <AnimatePresence>
-        {showBackToTop && (
-          <motion.button
-            type="button"
-            className="back-to-top"
-            onClick={scrollToTop}
-            aria-label="Back to top"
-            initial={{ opacity: 0, y: 16, scale: 0.9 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 16, scale: 0.9 }}
-            transition={backToTopTransition}
-            whileHover={{ y: -4 }}
-            whileTap={{ scale: 0.92 }}
-          >
-            <ArrowUp size={20} strokeWidth={2.5} />
-          </motion.button>
-        )}
-      </AnimatePresence>
+      <button
+        type="button"
+        className={`back-to-top${showBackToTop ? ' is-shown' : ''}`}
+        onClick={scrollToTop}
+        aria-label="Back to top"
+      >
+        <ArrowUp size={20} strokeWidth={2.5} />
+      </button>
     </>
   );
 };

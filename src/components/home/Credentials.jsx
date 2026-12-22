@@ -72,8 +72,8 @@ export const Certificate = ({ children }) => (
 const Credentials = () => (
   <Reveal as="section" className="hm-sec hm-cred" amount={24}>
     <div className="hm-head">
-      <h2><Words>One registered auditor for your exchanges and depositories</Words></h2>
-      <p>Many firms answer to more than one of these. CyberAries is registered as a system auditor with all five.</p>
+      <h2><Words>Industry recognition and accreditations</Words></h2>
+      <p>CyberAries is a registered system auditor for three exchanges and two depositories, and is certified to ISO/IEC 27001:2022.</p>
     </div>
     <RegistrationMap />
     <Certificate><Link to="/credentials">See all our credentials</Link></Certificate>

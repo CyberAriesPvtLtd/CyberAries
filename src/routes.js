@@ -114,7 +114,8 @@ export const routes = [
   { path: '/', Page: Home },
   { path: '/about', Page: About },
   { path: '/contact', Page: Contact },
-  { path: '/appointment', Page: Appointment },
+  // Its calendar depends on today's date, so the prerendered copy is redrawn.
+  { path: '/appointment', Page: Appointment, redraw: true },
   { path: '/careers', Page: Careers },
   { path: '/credentials', Page: Credentials },
   { path: '/which-audit', Page: WhichAudit },

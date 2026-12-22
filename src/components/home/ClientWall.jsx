@@ -11,7 +11,7 @@ const lastCell = Object.fromEntries([6, 5, 3].map((cols) => [`--from-${cols}`, (
 const ClientWall = () => (
   <Reveal as="section" className="hm-sec hm-cl" amount={12}>
     <div className="hm-head">
-      <h2><Words>Leading enterprises trust CyberAries</Words></h2>
+      <h2><Words>Trusted by businesses</Words></h2>
       <p>Venture funds, merchant bankers, trustees, wealth managers and fintech companies.</p>
     </div>
     <div className="hm-wall">

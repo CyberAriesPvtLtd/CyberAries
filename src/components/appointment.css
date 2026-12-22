@@ -703,6 +703,35 @@
   text-align: left;
 }
 
+.error-google-link {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 10px 18px;
+  border-radius: 3px;
+  background-color: #e0132c;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.error-google-link:hover {
+  background-color: #a10a1f;
+  color: #ffffff;
+}
+
+.google-booking-note {
+  margin: 18px 0 0;
+  font-size: 0.95rem;
+}
+
+.google-booking-note a {
+  color: #1c0f11;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #e0132c;
+  text-underline-offset: 4px;
+}
+
 /* Booking Confirm Button */
 .booking-submit-btn {
   background-color: #1c0f11;

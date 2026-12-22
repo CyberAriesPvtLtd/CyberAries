@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronDown } from 'lucide-react';
 import './Header.css';
-import logoImage from '../images/logos/cyberaries-logo.png';
+import logoImage from '../images/logos/cyberaries-logo.webp';
 
 // Map any known service URL path prefix to its sidebar category key
 const getActiveCategory = (pathname) => {
@@ -178,6 +178,8 @@ const Header = () => {
               src={logoImage}
               alt="CyberAries"
               className="logo-image"
+              width="363"
+              height="120"
             />
           </span>
         </Link>

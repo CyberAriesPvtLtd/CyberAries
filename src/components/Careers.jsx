@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';  
+import Icon from './Icon';
 import './Careers.css';
 
 const Careers = () => {
@@ -178,7 +179,7 @@ const Careers = () => {
 
         {displayedJobs.length === 0 ? (
           <div className="empty-msg">
-            <i className="fas fa-briefcase"></i>
+            <Icon name="briefcase" />
             No positions found matching your criteria.<br />Try adjusting your filters.
           </div>
         ) : (
@@ -192,8 +193,8 @@ const Careers = () => {
                       <div className="job-badge">{job.dept}</div>
                     </div>
                     <div className="job-meta">
-                      <span><i className="fas fa-map-marker-alt"></i> {job.location}</span>
-                      <span><i className="fas fa-briefcase"></i> {job.exp} yrs</span>
+                      <span><Icon name="location" /> {job.location}</span>
+                      <span><Icon name="briefcase" /> {job.exp} yrs</span>
                     </div>
                     <p className="job-summary">
   {job.bullets[0]}
@@ -205,7 +206,7 @@ const Careers = () => {
                       className="apply-btn"
                       onClick={() => openModal(job)}
                     >
-                      Apply Now <i className="fas fa-arrow-right"></i>
+                      Apply Now <Icon name="arrowRight" />
                     </button>
                   </div>
                 </li>
@@ -239,7 +240,7 @@ const Careers = () => {
               info@cyberaries.com
             </a>
             <p className="note">
-              <i className="fas fa-info-circle"></i> Email subject will auto-fill with the job title and reference ID. Please attach your CV and cover letter.
+              <Icon name="info" /> Email subject will auto-fill with the job title and reference ID. Please attach your CV and cover letter.
             </p>
           </div>
         </div>

@@ -16,7 +16,7 @@ import {
   RotateCcw,
   Home
 } from "lucide-react";
-import logoImage from "../images/logos/cyberaries-logo.png";
+import logoImage from "../images/logos/cyberaries-logo.webp";
 import "./appointment.css";
 
 const MONTH_NAMES = [
@@ -78,6 +78,10 @@ function calculateEndTime(startTimeStr) {
   return `${h}:${mStr} ${ampm}`;
 }
 
+// Google's own booking page for the same consultation. It works even when our
+// form cannot reach the calendar.
+const GOOGLE_BOOKING_PAGE = "https://calendar.app.google/4GFSzhyHvSv41A7UA";
+
 const BOOKING_FAILED =
   "We could not confirm your booking. Please try again, or call +91 88284 95202 or email info@cyberaries.com and we will book it for you.";
 
@@ -105,6 +109,7 @@ export default function Appointment() {
   const [submitting, setSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
   const [slotUnavailableError, setSlotUnavailableError] = useState(false);
+  const [bookingFailed, setBookingFailed] = useState(false);
 
   // Booking Result State
   const [bookingResult, setBookingResult] = useState(null);
@@ -188,6 +193,7 @@ export default function Appointment() {
   const handleConfirmSlot = (slotStr) => {
     setSelectedTime(slotStr);
     setErrorMessage("");
+    setBookingFailed(false);
     setStep(3);
   };
 
@@ -275,6 +281,7 @@ export default function Appointment() {
   const handleSubmitBooking = async (e) => {
     e.preventDefault();
     setErrorMessage("");
+    setBookingFailed(false);
     setSlotUnavailableError(false);
 
     if (!name.trim()) {
@@ -332,12 +339,14 @@ export default function Appointment() {
         setStep(4);
       } else {
         setErrorMessage(data.error || BOOKING_FAILED);
+        setBookingFailed(res.status >= 500);
       }
     } catch (err) {
       console.error("Booking error:", err);
       // Never show a confirmation we did not receive: the visitor would wait
       // for a call nobody knows about.
       setErrorMessage(BOOKING_FAILED);
+      setBookingFailed(true);
     } finally {
       setSubmitting(false);
     }
@@ -429,6 +438,9 @@ export default function Appointment() {
                   </div>
                 </div>
               </button>
+              <p className="google-booking-note">
+                You can also <a href={GOOGLE_BOOKING_PAGE} target="_blank" rel="noopener noreferrer">pick a time on Google Calendar</a>.
+              </p>
             </div>
           </div>
         )}
@@ -764,6 +776,11 @@ export default function Appointment() {
                           >
                             Choose another time
                           </button>
+                        )}
+                        {bookingFailed && (
+                          <a className="error-google-link" href={GOOGLE_BOOKING_PAGE} target="_blank" rel="noopener noreferrer">
+                            Book on Google Calendar instead
+                          </a>
                         )}
                       </div>
                     </div>
