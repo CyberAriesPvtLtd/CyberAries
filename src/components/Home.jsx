@@ -48,7 +48,7 @@ const Home = () => (
       <AuditSheet />
     </section>
 
-    <Credentials />
+    {/* Order: who trusts us, what we do, how we work, results, why us, proof, more to read. */}
     <ClientWall />
 
     <section className="hm-sec hm-svc" id="services">
@@ -79,6 +79,27 @@ const Home = () => (
 
     <SecureSteps />
 
+    <Reveal as="section" className="hm-sec hm-four">
+      <div className="hm-head">
+        <h2><Words>Our 4D approach to forensics-driven cybersecurity</Words></h2>
+        <p>How we turn a security incident into something your team can act on.</p>
+      </div>
+      <ol>
+        {fourD.map(({ title, color, text }, i) => (
+          <li key={title} style={{ '--n': i, '--c': color }}><span>Stage {i + 1}</span><h3>{title}</h3><p>{text}</p></li>
+        ))}
+      </ol>
+    </Reveal>
+
+    <Reveal as="section" className="hm-sec hm-mis hm-dark">
+      <Crescent id="hm-moon-mission" from="#ff2b43" via="#b80c23" to="#4a0611" />
+      <h2><Words>Your security, our mission</Words></h2>
+      <p>We find the gaps, explain them in plain English and check that the fixes worked. That is how you stay ahead of attackers and ready for regulators.</p>
+      <h3>Trusted. Proven. Secure.</h3>
+      <Facts items={results} />
+      <Facts items={teamFacts} />
+    </Reveal>
+
     <Reveal as="section" className="hm-sec hm-why">
       <div className="hm-head">
         <h2><Words>Why companies choose CyberAries</Words></h2>
@@ -91,28 +112,9 @@ const Home = () => (
       </ul>
     </Reveal>
 
-    <Reveal as="section" className="hm-sec hm-mis hm-dark">
-      <Crescent id="hm-moon-mission" from="#ff2b43" via="#b80c23" to="#4a0611" />
-      <h2><Words>Your security, our mission</Words></h2>
-      <p>We find the gaps, explain them in plain English and check that the fixes worked. That is how you stay ahead of attackers and ready for regulators.</p>
-      <h3>Trusted. Proven. Secure.</h3>
-      <Facts items={results} />
-      <Facts items={teamFacts} />
-    </Reveal>
-
     <Testimonials />
 
-    <Reveal as="section" className="hm-sec hm-four">
-      <div className="hm-head">
-        <h2><Words>Our 4D approach to forensics-driven cybersecurity</Words></h2>
-        <p>How we turn a security incident into something your team can act on.</p>
-      </div>
-      <ol>
-        {fourD.map(({ title, color, text }, i) => (
-          <li key={title} style={{ '--n': i, '--c': color }}><span>Stage {i + 1}</span><h3>{title}</h3><p>{text}</p></li>
-        ))}
-      </ol>
-    </Reveal>
+    <Credentials />
 
     <Reveal as="section" className="hm-sec hm-ind">
       <h2><Words>We never audit our own work.</Words></h2>
