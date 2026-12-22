@@ -1,3 +1,5 @@
+import { serviceFaqs } from './serviceFaqs';
+
 // FAQs keyed by page path. The page shows them and the same text is published
 // as FAQPage structured data, so what search engines read always matches what
 // visitors see.
@@ -57,6 +59,7 @@ export const faqGroups = [
 const guide = (items) => [...items, certInSign, fixes];
 
 export const faqsByPath = {
+  ...serviceFaqs,
   '/': [what, registrations, whichAudit, howOften, certInSign, fixes, outside],
   '/faq': faqGroups.flatMap((group) => group.items),
   '/services/regulatory/mcx-system-audit': guide([

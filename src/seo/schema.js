@@ -3,6 +3,7 @@
 import { SITE_URL, company, summary } from './company';
 import { faqsByPath } from '../data/faqs';
 import { founders } from '../data/founders';
+import { sources } from '../data/whichAudit';
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
@@ -87,6 +88,16 @@ const organization = {
   sameAs: company.sameAs,
 };
 
+// Pages that explain a rule: the circulars they were written from, and the day
+// we last read them. Change `reviewed` only after reading them again.
+const cited = (reviewed, ...keys) => ({ reviewed, citation: keys.map((key) => ({ '@type': 'CreativeWork', name: sources[key].label, url: sources[key].url })) });
+const ruled = {
+  '/which-audit': cited('2026-12-22', 'cscrf', 'clarifications', 'faq', 'nseSystem', 'nseCyber', 'bseMaster'),
+  '/credentials': cited('2026-12-22', 'nseSystem', 'nseCyber', 'cscrf'),
+  '/services/regulatory/cscrf-aif-audit': cited('2026-12-22', 'cscrf', 'clarifications', 'faq'),
+};
+export const reviewedOn = (path) => ruled[path]?.reviewed;
+
 const website = {
   '@type': 'WebSite', '@id': SITE_ID, url: urlFor('/'), name: company.name, inLanguage: 'en-IN', publisher: { '@id': ORG_ID },
 };
@@ -105,6 +116,7 @@ export const buildSchema = (page) => {
     inLanguage: 'en-IN',
     isPartOf: { '@id': SITE_ID },
     about: { '@id': ORG_ID },
+    ...(ruled[page.path] && { lastReviewed: ruled[page.path].reviewed, reviewedBy: { '@id': ORG_ID }, citation: ruled[page.path].citation }),
   }];
 
   if (page.trail.length) {

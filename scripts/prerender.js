@@ -79,19 +79,17 @@ const main = async () => {
   write('404.html', fill(app.NOT_FOUND, '/page-not-found'));
 
   const indexed = app.allPages.filter((page) => !page.noindex);
+  const lastmod = (page) => page.datePublished || app.reviewedOn(page.path);
   write('sitemap.xml', [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    ...indexed.map((page) => `  <url><loc>${app.urlFor(page.path)}</loc>${page.datePublished ? `<lastmod>${page.datePublished}</lastmod>` : ''}</url>`),
+    ...indexed.map((page) => `  <url><loc>${app.urlFor(page.path)}</loc>${lastmod(page) ? `<lastmod>${lastmod(page)}</lastmod>` : ''}</url>`),
     '</urlset>', '',
   ].join('\n'));
 
   const { company, founders } = app;
   const sections = [...new Set(indexed.map((page) => page.section))];
-  write('llms.txt', [
-    `# ${company.name}`, '',
-    `> ${app.summary}`, '',
-    '## Key facts', '',
+  const facts = [
     `- Legal name: ${company.legalName}`,
     `- Certification: ${company.isoCertification}, certificate ${company.isoCertificate.number}, issued by ${company.isoCertificate.issuer}, valid to ${company.isoCertificate.expires}. Scope: ${company.isoCertificate.scope}.`,
     ...founders.map((f) => `- Founder: ${f.name}, ${f.role}`),
@@ -100,10 +98,45 @@ const main = async () => {
     '- Independence: CyberAries audits and tests. It does not implement the controls it audits.',
     `- Office: ${company.streetAddress}, ${company.city} ${company.postalCode}, India`,
     `- Contact: ${company.email}, ${company.phone}`, '',
+  ];
+  write('llms.txt', [
+    `# ${company.name}`, '',
+    `> ${app.summary}`, '',
+    '## Key facts', '',
+    ...facts,
+    '## Full text', '',
+    `- [Audit rules and answers in one file](${app.urlFor('/llms-full.txt')}): which audits each type of firm needs, how often, the SEBI category limits, deadlines, sources and every question we answer.`, '',
     ...sections.flatMap((section) => [
       `## ${section}`, '',
       ...indexed.filter((page) => page.section === section).map((page) => `- [${page.name}](${app.urlFor(page.path)}): ${page.description}`), '',
     ]),
+  ].join('\n'));
+
+  // The rules and answers as plain text, from the same data the pages use.
+  const { audits } = app;
+  const table = ({ title, intro, head, rows, note }) => [
+    `### ${title}`, '', intro, '',
+    `| ${head.join(' | ')} |`, `|${head.map(() => ' --- |').join('')}`, ...rows.map((row) => `| ${row.join(' | ')} |`), '',
+    ...(note ? [note, ''] : []),
+  ];
+  const answers = (items) => items.flatMap(({ q, a }) => [`### ${q}`, '', a, '']);
+  const general = new Set(app.faqGroups.flatMap((group) => group.items.map(({ q }) => q)));
+  write('llms-full.txt', [
+    `# ${company.name}: cyber audit rules and answers`, '',
+    `> ${app.summary}`, '',
+    'You may quote this with a link to the page named in each section. Rules change, so check the circular before you act on it.', '',
+    '## Key facts', '', ...facts,
+    `## Which audit does each type of firm need?`, '', `Page: ${app.urlFor('/which-audit')}`, '',
+    '| Firm | Rules | What it usually needs |', '| --- | --- | --- |',
+    ...audits.firms.map(({ firm, rules, need }) => `| ${firm} | ${rules} | ${need} |`), '',
+    ...[audits.cyberAuditCycle, audits.brokerCategory, audits.fundCategory, audits.otherCategories, audits.brokerSystemAudit, audits.afterAudit].flatMap(table),
+    '### Dates to know', '', ...audits.dates.map(([day, what]) => `- ${day}: ${what}`), '',
+    `### Sources, read ${app.reviewedOn('/which-audit')}`, '', ...Object.values(audits.sources).map(({ label, url }) => `- [${label}](${url})`), '',
+    ...app.faqGroups.flatMap((group) => [`## ${group.title}`, '', `Page: ${app.urlFor('/faq')}`, '', ...answers(group.items)]),
+    ...indexed.filter(({ path: p }) => app.faqsByPath[p] && !['/', '/faq'].includes(p)).flatMap((page) => {
+      const own = app.faqsByPath[page.path].filter(({ q }) => !general.has(q));
+      return own.length ? [`## ${page.name}`, '', `Page: ${app.urlFor(page.path)}`, '', ...answers(own)] : [];
+    }),
   ].join('\n'));
 
   fs.rmSync(outDir, { recursive: true, force: true });

@@ -5,6 +5,8 @@ import Seo from './components/Seo';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import CookieConsent from './components/CookieConsent';
+import ServiceFaqs from './components/home/ServiceFaqs';
+import { serviceFaqs } from './data/serviceFaqs';
 import { routes } from './routes';
 
 // Router-agnostic page shell, shared by the browser app and the prerenderer.
@@ -16,7 +18,12 @@ export const AppShell = () => (
       <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
         <Routes>
           {routes.map(({ path, Page, props, themed }) => (
-            <Route key={path} path={path} element={themed ? <div className="tp"><Page {...props} /></div> : <Page {...props} />} />
+            <Route key={path} path={path} element={(
+              <>
+                {themed ? <div className="tp"><Page {...props} /></div> : <Page {...props} />}
+                {serviceFaqs[path] && <ServiceFaqs path={path} />}
+              </>
+            )} />
           ))}
 
           {/* Old URLs. vercel.json redirects these on the server too. */}
