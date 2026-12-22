@@ -63,8 +63,10 @@ add('/appointment', 'Book a Consultation', 'Book a Free 30-Minute Security Consu
   'Pick a time for a free 30-minute call with a CyberAries security auditor. Discuss your audit scope, regulatory deadline or penetration testing needs.');
 add('/credentials', 'Credentials', 'Our Credentials: NSE, BSE, MCX, CDSL, NSDL & ISO | CyberAries',
   'CyberAries is a registered system auditor for NSE, BSE, MCX, CDSL and NSDL and ISO/IEC 27001:2022 certified. See the certificate and how we stay independent.');
-add('/which-audit', 'Which audit do I need?', 'Which Cyber Audit Do I Need? SEBI, NSE & RBI Guide | CyberAries',
-  'Find the cyber and system audits your firm needs, how often and by when. Covers brokers, depository participants, AIFs, banks, NBFCs, insurers and SaaS firms.');
+add('/which-audit', 'Which test or audit do I need?', 'Which Security Test or Audit Do You Need? | CyberAries',
+  'Find the right VAPT, red team, code review, ISO 27001, SOC 2, privacy, forensic or regulatory audit for your goal and type of business.');
+add('/sebi-cscrf-guide', 'SEBI CSCRF guide', 'SEBI CSCRF Guide: Categories, Audit Frequency, Dates | CyberAries',
+  'Find your SEBI CSCRF category, how often you need a cyber audit, system audit and VAPT, and the deadlines. For brokers, DPs, AIFs and portfolio managers.');
 add('/faq', 'Questions and answers', 'Cyber Audit FAQs: SEBI CSCRF, NSE, BSE & VAPT | CyberAries',
   'Clear answers on SEBI CSCRF audits, exchange system audits, VAPT, CERT-In sign-off, audit frequency, deadlines and cost.');
 add('/careers', 'Careers', 'Cybersecurity Careers in Mumbai | CyberAries',

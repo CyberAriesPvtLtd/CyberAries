@@ -105,7 +105,7 @@ const main = async () => {
     '## Key facts', '',
     ...facts,
     '## Full text', '',
-    `- [Audit rules and answers in one file](${app.urlFor('/llms-full.txt')}): which audits each type of firm needs, how often, the SEBI category limits, deadlines, sources and every question we answer.`, '',
+    `- [Services, audit rules and answers in one file](${app.urlFor('/llms-full.txt')}): which test or audit fits each goal and type of business, the SEBI category limits, deadlines, sources and every question we answer.`, '',
     ...sections.flatMap((section) => [
       `## ${section}`, '',
       ...indexed.filter((page) => page.section === section).map((page) => `- [${page.name}](${app.urlFor(page.path)}): ${page.description}`), '',
@@ -113,7 +113,10 @@ const main = async () => {
   ].join('\n'));
 
   // The rules and answers as plain text, from the same data the pages use.
-  const { audits } = app;
+  const { audits, needs } = app;
+  const needTable = (head, rows) => [
+    `| ${head.join(' | ')} |`, '| --- | --- | --- |', ...rows.map(({ title, by, need }) => `| ${title} | ${by} | ${need} |`), '',
+  ];
   const table = ({ title, intro, head, rows, note }) => [
     `### ${title}`, '', intro, '',
     `| ${head.join(' | ')} |`, `|${head.map(() => ' --- |').join('')}`, ...rows.map((row) => `| ${row.join(' | ')} |`), '',
@@ -122,16 +125,18 @@ const main = async () => {
   const answers = (items) => items.flatMap(({ q, a }) => [`### ${q}`, '', a, '']);
   const general = new Set(app.faqGroups.flatMap((group) => group.items.map(({ q }) => q)));
   write('llms-full.txt', [
-    `# ${company.name}: cyber audit rules and answers`, '',
+    `# ${company.name}: security testing and audit answers`, '',
     `> ${app.summary}`, '',
     'You may quote this with a link to the page named in each section. Rules change, so check the circular before you act on it.', '',
     '## Key facts', '', ...facts,
-    `## Which audit does each type of firm need?`, '', `Page: ${app.urlFor('/which-audit')}`, '',
-    '| Firm | Rules | What it usually needs |', '| --- | --- | --- |',
-    ...audits.firms.map(({ firm, rules, need }) => `| ${firm} | ${rules} | ${need} |`), '',
+    '## Which test or audit do you need?', '', `Page: ${app.urlFor('/which-audit')}`, '',
+    ...needTable(needs.goalHead, needs.goals),
+    '### By type of business', '', ...needTable(needs.sectorHead, needs.sectors),
+    '## SEBI CSCRF guide', '', `Page: ${app.urlFor('/sebi-cscrf-guide')}`, '',
+    ...needTable(['If you are a', 'Rules', 'What you usually need'], audits.sebiFirms),
     ...[audits.cyberAuditCycle, audits.brokerCategory, audits.fundCategory, audits.otherCategories, audits.brokerSystemAudit, audits.afterAudit].flatMap(table),
     '### Dates to know', '', ...audits.dates.map(([day, what]) => `- ${day}: ${what}`), '',
-    `### Sources, read ${app.reviewedOn('/which-audit')}`, '', ...Object.values(audits.sources).map(({ label, url }) => `- [${label}](${url})`), '',
+    `### Sources, read ${app.reviewedOn('/sebi-cscrf-guide')}`, '', ...Object.values(audits.sources).map(({ label, url }) => `- [${label}](${url})`), '',
     ...app.faqGroups.flatMap((group) => [`## ${group.title}`, '', `Page: ${app.urlFor('/faq')}`, '', ...answers(group.items)]),
     ...indexed.filter(({ path: p }) => app.faqsByPath[p] && !['/', '/faq'].includes(p)).flatMap((page) => {
       const own = app.faqsByPath[page.path].filter(({ q }) => !general.has(q));

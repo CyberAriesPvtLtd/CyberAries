@@ -15,16 +15,16 @@ export const Faqs = ({ items }) => (
   </div>
 );
 
-// Type of firm, the rules, what they ask for and where to read more.
-export const FirmTable = ({ firms }) => (
+// A goal or type of firm, what applies, and where to read more.
+export const NeedTable = ({ head, rows }) => (
   <table className="hm-firms">
-    <thead><tr><th scope="col">If you are a</th><th scope="col">Rules</th><th scope="col">What you usually need</th></tr></thead>
+    <thead><tr>{head.map((cell) => <th key={cell} scope="col">{cell}</th>)}</tr></thead>
     <tbody>
-      {firms.map(({ id, firm, rules, need, links }) => (
+      {rows.map(({ id, title, by, need, links }) => (
         <tr key={id} id={id}>
-          <th scope="row">{firm}</th>
-          <td data-label="Rules">{rules}</td>
-          <td data-label="What you usually need">
+          <th scope="row">{title}</th>
+          <td data-label={head[1]}>{by}</td>
+          <td data-label={head[2]}>
             {need}
             <span className="hm-firm-links">{links.map(({ to, label }) => <Link key={to} to={to}>{label}</Link>)}</span>
           </td>

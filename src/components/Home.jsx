@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom';
 import { company } from '../seo/company';
 import { faqsByPath } from '../data/faqs';
 import { insightsData } from '../data/insights';
-import { firms } from '../data/whichAudit';
+import { goalHead, goals } from '../data/needs';
 import AuditSheet, { Tick } from './home/AuditSheet';
-import { Faqs, FirmTable } from './home/Blocks';
+import { Faqs, NeedTable } from './home/Blocks';
 import ClientWall from './home/ClientWall';
 import Credentials from './home/Credentials';
 import SecureSteps from './home/SecureSteps';
@@ -70,11 +70,11 @@ const Home = () => (
 
     <Reveal as="section" className="hm-sec hm-find hm-dark" amount={8}>
       <div className="hm-head">
-        <h2><Words>Which audit do you need?</Words></h2>
-        <p>Find your type of firm. These are the usual requirements, and we confirm yours before you commit to anything.</p>
+        <h2><Words>Which test or audit do you need?</Words></h2>
+        <p>Start with what you want to achieve. We agree the exact scope with you before you commit to anything.</p>
       </div>
-      <FirmTable firms={firms.filter(({ home }) => home)} />
-      <Link className="hm-btn w" to="/which-audit">See every type of firm</Link>
+      <NeedTable head={goalHead} rows={goals} />
+      <Link className="hm-btn w" to="/which-audit">See it by type of business</Link>
     </Reveal>
 
     <SecureSteps />
