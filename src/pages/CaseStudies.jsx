@@ -36,7 +36,7 @@ const CaseStudies = () => {
       <section className="case-intro-section bg-light-cases">
         <div className="container">
           <div className="section-header-minimal-cases text-center">
-            <span className="accent-label-red">SELECTED ENGAGEMENTS</span>
+            <span className="accent-label-red">Selected engagements</span>
             <h2 className="section-title-editorial-cases">Real-World Security Challenges. Practical Outcomes.</h2>
             <p className="case-intro-lead">
               CyberAries delivers custom-fit consulting, audits, assessments, and technical validations. 
@@ -66,20 +66,20 @@ const CaseStudies = () => {
                   ))}
                 </div>
                 <Link to={`/resources/case-studies/${caseStudiesData[0].id}`} className="view-case-link">
-                  VIEW CASE STUDY <ArrowRight size={16} />
+                  View case study <ArrowRight size={16} />
                 </Link>
               </div>
               <div className="featured-case-right">
                 {/* Abstract Geometric Cybersecurity Shield Graphic */}
                 <div className="network-abstract-graphic">
                   <svg width="220" height="220" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" className="glowing-svg-shield">
-                    <circle cx="120" cy="120" r="100" stroke="rgba(208, 5, 13, 0.15)" strokeWidth="1" strokeDasharray="4 4" />
-                    <circle cx="120" cy="120" r="85" stroke="rgba(208, 5, 13, 0.25)" strokeWidth="1.5" />
+                    <circle cx="120" cy="120" r="100" stroke="rgba(224, 19, 44, 0.15)" strokeWidth="1" strokeDasharray="4 4" />
+                    <circle cx="120" cy="120" r="85" stroke="rgba(224, 19, 44, 0.25)" strokeWidth="1.5" />
                     <line x1="120" y1="20" x2="120" y2="220" stroke="rgba(255, 255, 255, 0.05)" strokeWidth="1" />
                     <line x1="20" y1="120" x2="220" y2="120" stroke="rgba(255, 255, 255, 0.05)" strokeWidth="1" />
                     <path d="M120 45 L175 65 V125 C175 165 145 188 120 195 C95 188 65 165 65 125 V65 L120 45 Z" 
-                          fill="rgba(208, 5, 13, 0.05)" 
-                          stroke="#D0050D" 
+                          fill="rgba(224, 19, 44, 0.05)" 
+                          stroke="#e0132c" 
                           strokeWidth="2.5" 
                           strokeLinejoin="round"
                           className="shield-path-glow" />
@@ -87,8 +87,8 @@ const CaseStudies = () => {
                           stroke="rgba(255, 255, 255, 0.25)" 
                           strokeWidth="1.5" 
                           strokeDasharray="3 3" />
-                    <path d="M112 120 H128 M120 112 V128" stroke="#D0050D" strokeWidth="2" />
-                    <circle cx="120" cy="120" r="115" stroke="rgba(208, 5, 13, 0.85)" strokeWidth="2.5" strokeDasharray="15 35" className="radar-sweep" />
+                    <path d="M112 120 H128 M120 112 V128" stroke="#e0132c" strokeWidth="2" />
+                    <circle cx="120" cy="120" r="115" stroke="rgba(224, 19, 44, 0.85)" strokeWidth="2.5" strokeDasharray="15 35" className="radar-sweep" />
                   </svg>
                 </div>
               </div>
@@ -115,7 +115,7 @@ const CaseStudies = () => {
                 </div>
                 <div className="case-card-footer">
                   <Link to={`/resources/case-studies/${item.id}`} className="case-card-arrow-link">
-                    VIEW CASE STUDY <ArrowRight size={14} className="card-arrow" />
+                    View case study <ArrowRight size={14} className="card-arrow" />
                   </Link>
                 </div>
               </div>
@@ -128,7 +128,7 @@ const CaseStudies = () => {
       <section className="case-methodology-section bg-light-cases">
         <div className="container">
           <div className="section-header-minimal-cases text-center">
-            <span className="accent-label-red">METHODOLOGY</span>
+            <span className="accent-label-red">Methodology</span>
             <h2 className="section-title-editorial-cases">How We Approach Security Challenges</h2>
           </div>
           <div className="methodology-grid">
@@ -160,7 +160,7 @@ const CaseStudies = () => {
       <section className="case-outcomes-section bg-white-grid-cases">
         <div className="container">
           <div className="section-header-minimal-cases text-center">
-            <span className="accent-label-red">IMPACT</span>
+            <span className="accent-label-red">Impact</span>
             <h2 className="section-title-editorial-cases">What Our Engagements Deliver</h2>
           </div>
           <div className="outcomes-grid">
@@ -213,8 +213,8 @@ const CaseStudies = () => {
       {/* 6. DARK CTA SECTION */}
       <section className="case-cta bg-dark-cyber-cases-cta" style={{ backgroundImage: `url(${ctaBg})` }}>
         <div className="container text-center">
-          <span className="accent-label-red">CONTACT US</span>
-          <h2 className="cta-title">SECURITY CHALLENGE? LET'S TALK.</h2>
+          <span className="accent-label-red">Contact us</span>
+          <h2 className="cta-title">Security challenge? let's talk.</h2>
           <p className="cta-description">
             Whether you're preparing for certification, strengthening security controls, assessing risk, 
             or improving compliance readiness, CyberAries can help you build a practical roadmap.

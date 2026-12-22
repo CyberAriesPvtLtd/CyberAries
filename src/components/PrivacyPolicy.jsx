@@ -17,7 +17,7 @@ const PrivacyPolicy = () => {
             <span className="breadcrumb-separator-terms">/</span>
             <span className="breadcrumb-active-terms">Privacy Policy</span>
           </div>
-          <span className="terms-eyebrow-red">LEGAL</span>
+          <span className="terms-eyebrow-red">Legal</span>
           <h1 className="terms-page-title">Privacy Policy</h1>
           <p className="terms-page-subtitle">
             This policy explains how CyberAries Pvt Ltd collects, uses, stores and shares personal data through our website and in the course of providing our services. It also sets out how long we keep information, who we share it with, and the rights you can exercise over your own data.

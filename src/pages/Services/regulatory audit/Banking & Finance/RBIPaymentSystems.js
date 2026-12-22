@@ -238,7 +238,7 @@ const RBIPaymentSystems = () => {
                 <div className="rbi-payment-hero-badge">
                   <Landmark size={14} className="rbi-payment-badge-icon" />
                   <span className="rbi-payment-badge-text">
-                    BANKING SECTOR <span className="rbi-payment-badge-divider">/</span> COMPLIANCE
+                    Banking sector <span className="rbi-payment-badge-divider">/</span> Compliance
                   </span>
                 </div>
               </ScrollReveal>
@@ -419,47 +419,47 @@ const RBIPaymentSystems = () => {
                 <div className="pay-ctrl-circle-wrap">
                   <svg className="pay-ctrl-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 
-                    <path d="M200,200 L200,20 A180,180 0 0,0 20,200 Z" fill="#1a1a1a"/>
-                    <path d="M200,200 L200,20 A180,180 0 0,1 380,200 Z" fill="#C1121F"/>
-                    <path d="M200,200 L20,200 A180,180 0 0,0 200,380 Z" fill="#C1121F"/>
-                    <path d="M200,200 L380,200 A180,180 0 0,1 200,380 Z" fill="#8B0000"/>
+                    <path d="M200,200 L200,20 A180,180 0 0,0 20,200 Z" fill="#170c0e"/>
+                    <path d="M200,200 L200,20 A180,180 0 0,1 380,200 Z" fill="#e0132c"/>
+                    <path d="M200,200 L20,200 A180,180 0 0,0 200,380 Z" fill="#e0132c"/>
+                    <path d="M200,200 L380,200 A180,180 0 0,1 200,380 Z" fill="#a10a1f"/>
 
                     <line x1="200" y1="20" x2="200" y2="380" stroke="rgba(255,255,255,0.3)" strokeWidth="2"/>
                     <line x1="20" y1="200" x2="380" y2="200" stroke="rgba(255,255,255,0.3)" strokeWidth="2"/>
 
-                    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(193,18,31,0.3)" strokeWidth="1.5"/>
+                    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(224, 19, 44,0.3)" strokeWidth="1.5"/>
                     <circle cx="200" cy="200" r="152" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="1" strokeDasharray="4 4"/>
 
                     <circle cx="200" cy="200" r="72" fill="white"/>
-                    <circle cx="200" cy="200" r="72" fill="none" stroke="rgba(193,18,31,0.2)" strokeWidth="1.5"/>
+                    <circle cx="200" cy="200" r="72" fill="none" stroke="rgba(224, 19, 44,0.2)" strokeWidth="1.5"/>
 
-                    <text x="121" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">SECURITY</text>
-                    <text x="121" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">CONTROLS</text>
+                    <text x="121" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Security</text>
+                    <text x="121" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Controls</text>
 
-                    <text x="279" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">DETECT</text>
-                    <text x="279" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; PREVENT</text>
+                    <text x="279" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Detect</text>
+                    <text x="279" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; prevent</text>
 
-                    <text x="121" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">GOVERN</text>
-                    <text x="121" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; COMPLY</text>
+                    <text x="121" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Govern</text>
+                    <text x="121" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; comply</text>
 
-                    <text x="279" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">TEST</text>
-                    <text x="279" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; VALIDATE</text>
+                    <text x="279" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Test</text>
+                    <text x="279" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; validate</text>
 
-                    <line x1="28" y1="28" x2="0" y2="0" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
-                    <line x1="28" y1="372" x2="0" y2="400" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
-                    <line x1="372" y1="28" x2="400" y2="0" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
-                    <line x1="372" y1="372" x2="400" y2="400" stroke="rgba(193,18,31,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="28" y1="28" x2="0" y2="0" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="28" y1="372" x2="0" y2="400" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="372" y1="28" x2="400" y2="0" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="372" y1="372" x2="400" y2="400" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
 
-                    <circle cx="28" cy="28" r="5.5" fill="#C1121F"/>
-                    <circle cx="372" cy="28" r="5.5" fill="#C1121F"/>
-                    <circle cx="28" cy="372" r="5.5" fill="#C1121F"/>
-                    <circle cx="372" cy="372" r="5.5" fill="#C1121F"/>
+                    <circle cx="28" cy="28" r="5.5" fill="#e0132c"/>
+                    <circle cx="372" cy="28" r="5.5" fill="#e0132c"/>
+                    <circle cx="28" cy="372" r="5.5" fill="#e0132c"/>
+                    <circle cx="372" cy="372" r="5.5" fill="#e0132c"/>
 
                   </svg>
 
                   <div className="pay-ctrl-center-text">
                     <span className="pay-ctrl-center-num">12+</span>
-                    <span className="pay-ctrl-center-label">AUDIT<br/>COVERAGE<br/>AREAS</span>
+                    <span className="pay-ctrl-center-label">Audit<br/>coverage<br/>areas</span>
                   </div>
                 </div>
               </ScrollReveal>
@@ -539,7 +539,7 @@ const RBIPaymentSystems = () => {
         <div className="pay-container">
           <ScrollReveal animation="fade-up" triggerOnce={false}>
             <h2 className="pay-difference-title">
-              THE <span className="pay-diff-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="pay-diff-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 
@@ -569,7 +569,7 @@ const RBIPaymentSystems = () => {
             <ScrollReveal animation="fade-left" delay={200} triggerOnce={false}>
               <div className="pay-diff-card pay-diff-card--featured">
                 <h3 className="pay-diff-heading pay-diff-heading--ca">
-                  CYBERARIES Payment Security
+                  CyberAries Payment Security
                 </h3>
                 <ul className="pay-diff-list">
                   {[

@@ -6,11 +6,11 @@ import heroBg from '../images/news-insights/news-insights-hero.webp';
 import { insightsData } from '../data/insights';
 
 export const calculateReadingTime = (text) => {
-  if (!text) return "1 MIN READ";
+  if (!text) return "1 min read";
   const wordsPerMinute = 225;
   const words = text.trim().split(/\s+/).length;
   const minutes = Math.max(1, Math.ceil(words / wordsPerMinute));
-  return `${minutes} MIN READ`;
+  return `${minutes} min read`;
 };
 
 const NewsAndInsights = () => {
@@ -58,7 +58,7 @@ const NewsAndInsights = () => {
       <section className="featured-insight-section bg-light">
         <div className="container">
           <div className="section-header-minimal">
-            <span className="accent-label-red">FEATURED INSIGHT</span>
+            <span className="accent-label-red">Featured insight</span>
           </div>
           <div className="featured-card">
             <div className="featured-card-content">
@@ -70,7 +70,7 @@ const NewsAndInsights = () => {
               <h2 className="featured-title">{insightsData[0].title}</h2>
               <p className="featured-desc">{insightsData[0].subtitle}</p>
               <Link to={`/resources/news/${insightsData[0].id}`} className="read-more-btn">
-                READ INSIGHT <ArrowRight size={16} className="btn-arrow" />
+                Read insight <ArrowRight size={16} className="btn-arrow" />
               </Link>
             </div>
           </div>
@@ -81,8 +81,8 @@ const NewsAndInsights = () => {
       <section className="latest-insights-section bg-white-grid">
         <div className="container">
           <div className="section-header-minimal">
-            <span className="accent-label-red">PUBLICATIONS</span>
-            <h2 className="section-title-editorial">LATEST INSIGHTS</h2>
+            <span className="accent-label-red">Publications</span>
+            <h2 className="section-title-editorial">Latest insights</h2>
           </div>
 
           <div className="insights-grid">
@@ -95,7 +95,7 @@ const NewsAndInsights = () => {
                 <div className="card-footer-editorial">
                   <span className="card-read-time">{calculateReadingTime(insight.content)}</span>
                   <Link to={`/resources/news/${insight.id}`} className="card-link-editorial">
-                    READ INSIGHT <ArrowRight size={14} className="link-arrow" />
+                    Read insight <ArrowRight size={14} className="link-arrow" />
                   </Link>
                 </div>
               </div>
@@ -108,11 +108,11 @@ const NewsAndInsights = () => {
       <section className="explore-categories-section bg-light">
         <div className="container">
           <div className="section-header-minimal">
-            <span className="accent-label-red">CATEGORIES</span>
-            <h2 className="section-title-editorial">EXPLORE OUR INSIGHTS</h2>
+            <span className="accent-label-red">Categories</span>
+            <h2 className="section-title-editorial">Explore our insights</h2>
           </div>
           <div className="categories-grid">
-            <div className="category-card-editorial" onClick={() => handleCategoryChange("CYBERSECURITY INSIGHTS")}>
+            <div className="category-card-editorial" onClick={() => handleCategoryChange("Cybersecurity insights")}>
               <div className="category-card-icon">
                 <Shield size={24} className="cat-icon" />
               </div>
@@ -121,7 +121,7 @@ const NewsAndInsights = () => {
               <p className="category-card-text">Technical, actionable, and practical cybersecurity knowledge designed for security practitioners and technology leaders.</p>
             </div>
 
-            <div className="category-card-editorial" onClick={() => handleCategoryChange("GRC & COMPLIANCE")}>
+            <div className="category-card-editorial" onClick={() => handleCategoryChange("GRC and compliance")}>
               <div className="category-card-icon">
                 <BookOpen size={24} className="cat-icon" />
               </div>
@@ -130,7 +130,7 @@ const NewsAndInsights = () => {
               <p className="category-card-text">Expert reviews on frameworks such as ISO, RBI Guidelines, DPDP, compliance, privacy, risk management, and governance standards.</p>
             </div>
 
-            <div className="category-card-editorial" onClick={() => handleCategoryChange("CYBERARIES UPDATES")}>
+            <div className="category-card-editorial" onClick={() => handleCategoryChange("CyberAries updates")}>
               <div className="category-card-icon">
                 <Bell size={24} className="cat-icon" />
               </div>
@@ -150,30 +150,30 @@ const NewsAndInsights = () => {
               className={`filter-tab ${activeCategory === "ALL" ? "is-active" : ""}`}
               onClick={() => setActiveCategory("ALL")}
             >
-              ALL
+              All
             </button>
             <button 
-              className={`filter-tab ${activeCategory === "CYBERSECURITY INSIGHTS" ? "is-active" : ""}`}
-              onClick={() => setActiveCategory("CYBERSECURITY INSIGHTS")}
+              className={`filter-tab ${activeCategory === "Cybersecurity insights" ? "is-active" : ""}`}
+              onClick={() => setActiveCategory("Cybersecurity insights")}
             >
-              CYBERSECURITY INSIGHTS
+              Cybersecurity insights
             </button>
             <button 
-              className={`filter-tab ${activeCategory === "GRC & COMPLIANCE" ? "is-active" : ""}`}
-              onClick={() => setActiveCategory("GRC & COMPLIANCE")}
+              className={`filter-tab ${activeCategory === "GRC and compliance" ? "is-active" : ""}`}
+              onClick={() => setActiveCategory("GRC and compliance")}
             >
-              GRC & COMPLIANCE
+              GRC and compliance
             </button>
             <button 
-              className={`filter-tab ${activeCategory === "CYBERARIES UPDATES" ? "is-active" : ""}`}
-              onClick={() => setActiveCategory("CYBERARIES UPDATES")}
+              className={`filter-tab ${activeCategory === "CyberAries updates" ? "is-active" : ""}`}
+              onClick={() => setActiveCategory("CyberAries updates")}
             >
-              CYBERARIES UPDATES
+              CyberAries updates
             </button>
           </div>
 
           <div className="filtered-results-container">
-            {activeCategory === "CYBERARIES UPDATES" ? (
+            {activeCategory === "CyberAries updates" ? (
               /* Intentional Empty State */
               <div className="insights-empty-state">
                 <div className="empty-state-icon">
@@ -207,7 +207,7 @@ const NewsAndInsights = () => {
                     </h3>
                     <p className="list-subtitle">{insight.subtitle}</p>
                     <Link to={`/resources/news/${insight.id}`} className="list-read-more">
-                      READ INSIGHT <ArrowRight size={14} className="list-arrow" />
+                      Read insight <ArrowRight size={14} className="list-arrow" />
                     </Link>
                   </div>
                 ))}

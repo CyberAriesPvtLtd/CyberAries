@@ -144,14 +144,14 @@ const RansomwareRecovery = () => {
                                 <div className="rr-hero-badge">
                   <Landmark size={14} className="rr-badge-icon" />
                   <span className="rr-badge-text">
-                    STRATEGIC CONSULTING <span className="rr-badge-divider">/</span> FORENSICS & RECOVERY
+                    Strategic consulting <span className="rr-badge-divider">/</span> Forensics & recovery
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="rr-hero-title">
-                                    <span className="rr-grad">RANSOMWARE RECOVERY <br /> &amp; INCIDENT RESPONSE</span>
+                                    <span className="rr-grad">Ransomware recovery <br /> &amp; incident response</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -337,7 +337,7 @@ const RansomwareRecovery = () => {
                     <ScrollReveal direction="up">
                         <div className="rr-hdr">
                             <p className="rr-eyebrow-red">Our Difference</p>
-                            <h2 className="rr-diff-title">THE <span className="rr-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="rr-diff-title">The <span className="rr-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="rr-diff-grid">

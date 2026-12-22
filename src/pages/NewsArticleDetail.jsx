@@ -64,7 +64,7 @@ const NewsArticleDetail = () => {
             <div className="takeaways-box">
               <h3 className="takeaways-title">
                 <CheckSquare size={18} className="takeaways-title-icon" />
-                KEY TAKEAWAYS
+                Key takeaways
               </h3>
               <ol className="takeaways-list">
                 {article.takeaways.map((takeaway, index) => (

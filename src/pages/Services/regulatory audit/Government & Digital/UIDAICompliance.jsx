@@ -166,7 +166,7 @@ const UIDAICompliance = () => {
                 <div className="uak-hero-badge">
                   <Landmark size={14} className="uak-badge-icon" />
                   <span className="uak-badge-text">
-                    GOVERNMENT & DIGITAL <span className="uak-badge-divider">/</span> COMPLIANCE
+                    Government & digital <span className="uak-badge-divider">/</span> Compliance
                   </span>
                 </div>
               </ScrollReveal>
@@ -340,7 +340,7 @@ const UIDAICompliance = () => {
         <div className="uak-container">
           <ScrollReveal direction="up" delay={0} triggerOnce={false}>
             <h2 className="uak-difference-title">
-              THE <span className="uak-diff-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="uak-diff-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="uak-diff-grid">

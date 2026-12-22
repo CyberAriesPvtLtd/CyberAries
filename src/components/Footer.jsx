@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
 import { openCookieSettings } from '../consent';
@@ -53,7 +53,6 @@ const socialLinks = [
 ];
 
 const Footer = () => {
-  const { pathname } = useLocation();
   const [showBackToTop, setShowBackToTop] = useState(false);
 
   useEffect(() => {
@@ -69,7 +68,7 @@ const Footer = () => {
   return (
     <>
       <motion.footer
-        className={pathname === '/' ? 'footer--home' : undefined}
+        className="footer--black"
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}

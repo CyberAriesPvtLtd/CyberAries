@@ -9,10 +9,10 @@
   max-width: 1160px;
   margin: 0 auto;
   background: #ffffff;
-  border-radius: 16px;
-  box-shadow: 0 12px 50px rgba(0, 0, 0, 0.45);
+  border-radius: 3px;
+  box-shadow: none;
   padding: 22px 26px;
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   display: flex;
   gap: 24px;
   align-items: center;
@@ -29,7 +29,7 @@
 .cookie-consent h2 {
   font-size: 17px;
   font-weight: 700;
-  color: #181818;
+  color: #170c0e;
   line-height: 1.5;
   margin: 0;
 }
@@ -37,12 +37,12 @@
 .cookie-consent p {
   font-size: 15px;
   line-height: 1.55;
-  color: #333333;
+  color: #382e30;
   margin: 0;
 }
 
 .cookie-consent a {
-  color: #c8102e;
+  color: #e0132c;
   text-decoration: underline;
 }
 
@@ -52,23 +52,23 @@
 }
 
 .cookie-consent button {
-  font: 600 14px "Lexend", sans-serif;
-  border-radius: 999px;
+  font: 600 14px Archivo, sans-serif;
+  border-radius: 3px;
   padding: 12px 22px;
-  border: 1.5px solid #c8102e;
+  border: 1.5px solid #e0132c;
   background: #ffffff;
-  color: #c8102e;
+  color: #e0132c;
   white-space: nowrap;
   cursor: pointer;
 }
 
 .cookie-consent button:hover {
-  background: #fdf2f3;
+  background: #f7f1f1;
 }
 
 .cookie-consent button:focus-visible,
 .footer-cookie-link:focus-visible {
-  outline: 3px solid #181818;
+  outline: 3px solid #170c0e;
   outline-offset: 2px;
 }
 

@@ -146,13 +146,13 @@ const VisualizationSetup = () => {
             <div className="virt-hero-badge">
                   <Landmark size={14} className="virt-badge-icon" />
                   <span className="virt-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="virt-badge-divider">/</span> IT INFRASTRUCTURE
+                    Infrastructure & cloud <span className="virt-badge-divider">/</span> IT infrastructure
                   </span>
                 </div>
             <h1 className="virt-hero-title">
               <span className="virt-text-gradient">
-                VIRTUALIZATION &amp; <br />
-                PLATFORM SETUP
+                Virtualization &amp; <br />
+                platform setup
               </span>
             </h1>
             <p className="virt-hero-description">
@@ -301,7 +301,7 @@ const VisualizationSetup = () => {
         <div className="virt-container">
           <ScrollReveal animation="fade-up">
             <h2 className="virt-difference-title">
-              THE <span className="virt-highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="virt-highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="virt-comparison-grid">

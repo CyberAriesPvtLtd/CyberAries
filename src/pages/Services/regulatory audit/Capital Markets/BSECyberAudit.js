@@ -151,11 +151,11 @@ const BSECyberAudit = () => {
               <div className="bse-hero-badge">
                   <Landmark size={14} className="bse-badge-icon" />
                   <span className="bse-badge-text">
-                    CAPITAL MARKETS <span className="bse-badge-divider">/</span> REGULATORY AUDIT
+                    Capital markets <span className="bse-badge-divider">/</span> Regulatory audit
                   </span>
                 </div>
               <h1 className="bse-hero-title">
-                <span className="bse-text-gradient">BSE Cyber Security<br />Audit Services</span>
+                <span className="bse-text-gradient">BSE Cyber Security{' '}<br />Audit Services</span>
               </h1>
               <p className="bse-hero-desc">
                 Comprehensive compliance assessment for BSE trading members ensuring
@@ -389,7 +389,7 @@ const BSECyberAudit = () => {
         <div className="container">
           <ScrollReveal direction="up" triggerOnce={false}>
             <h2 className="bse-difference-title">
-              THE <span className="bse-difference-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="bse-difference-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 

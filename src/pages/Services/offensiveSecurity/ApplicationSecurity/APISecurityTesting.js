@@ -189,11 +189,11 @@ const APISecurityTesting = () => {
             <div className="apisecuritytesting-hero-badge">
                   <Landmark size={14} className="apisecuritytesting-badge-icon" />
                   <span className="apisecuritytesting-badge-text">
-                    OFFENSIVE SECURITY <span className="apisecuritytesting-badge-divider">/</span> APPLICATION SECURITY
+                    Offensive security <span className="apisecuritytesting-badge-divider">/</span> Application security
                   </span>
                 </div>
             <h1 className="hero-title">
-              <span className="text-gradient">API SECURITY<br />TESTING</span>
+              <span className="text-gradient">API security{' '}<br />testing</span>
             </h1>
             <p className="hero-description">
               Protect the APIs that power your data exchange before attackers abuse them. Our manual and
@@ -202,7 +202,7 @@ const APISecurityTesting = () => {
             </p>
             <div className="hero-actions">
               <button className="btn btn-primary" onClick={() => navigate('/contact')}>
-                Start Security Assessment &rarr;
+                Start Security Assessment
               </button>
               <button className="btn btn-secondary" onClick={scrollToApproach}>
                 View Methodology
@@ -249,7 +249,7 @@ const APISecurityTesting = () => {
         <div className="container">
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
-              <p className="section-eyebrow">WHAT WE TEST</p>
+              <p className="section-eyebrow">What we test</p>
               <h2 className="section-title">Six API security surfaces. One complete interface assessment.</h2>
             </div>
           </ScrollReveal>
@@ -264,7 +264,7 @@ const APISecurityTesting = () => {
                   </div>
                   <div className="central-node-text">
                     <span className="node-text-sub">API</span>
-                    <span className="node-text-main">SECURITY TESTING</span>
+                    <span className="node-text-main">Security testing</span>
                   </div>
                 </div>
               </ScrollReveal>
@@ -289,7 +289,7 @@ const APISecurityTesting = () => {
                   <div className="category-header">
                     <div className="category-meta">
                       <span className="category-number">01</span>
-                      <span className="category-label">ACCESS</span>
+                      <span className="category-label">Access</span>
                     </div>
                     <div className="category-icon">
                       <Lock size={18} />
@@ -316,7 +316,7 @@ const APISecurityTesting = () => {
                   <div className="category-header">
                     <div className="category-meta">
                       <span className="category-number">02</span>
-                      <span className="category-label">APPLICATION</span>
+                      <span className="category-label">Application</span>
                     </div>
                     <div className="category-icon">
                       <Code size={18} />
@@ -343,7 +343,7 @@ const APISecurityTesting = () => {
                   <div className="category-header">
                     <div className="category-meta">
                       <span className="category-number">03</span>
-                      <span className="category-label">DATA</span>
+                      <span className="category-label">Data</span>
                     </div>
                     <div className="category-icon">
                       <Database size={18} />
@@ -391,19 +391,19 @@ const APISecurityTesting = () => {
             {[
               {
                 id: "01",
-                name: "DISCOVER",
+                name: "Discover",
                 flow: "Scoping → Recon → Modeling",
                 steps: [approachSteps[0], approachSteps[1], approachSteps[2]]
               },
               {
                 id: "02",
-                name: "TEST",
+                name: "Test",
                 flow: "Access → Fuzzing → Logic",
                 steps: [approachSteps[3], approachSteps[4], approachSteps[5]]
               },
               {
                 id: "03",
-                name: "VALIDATE",
+                name: "Validate",
                 flow: "Limits → Reporting → Verifying",
                 steps: [approachSteps[6], approachSteps[7], approachSteps[8]]
               }
@@ -504,8 +504,8 @@ const APISecurityTesting = () => {
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -557,7 +557,7 @@ const APISecurityTesting = () => {
                 Get a structured assessment of your API ecosystem's security posture, vulnerabilities, and remediation priorities.
               </p>
               <button className="btn btn-primary btn-large" onClick={() => navigate('/contact')}>
-                Request a Security Assessment &rarr;
+                Request a Security Assessment
               </button>
             </div>
           </ScrollReveal>

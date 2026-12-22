@@ -5,11 +5,11 @@
 /* 1. Page Background & Font */
 .terms-page {
   min-height: 100vh;
-  font-family: 'Lexend', sans-serif;
-  color: #1a1a1f; /* Premium dark text */
+  font-family: Archivo, sans-serif;
+  color: #170c0e; /* Premium dark text */
   position: relative;
   overflow-x: hidden;
-  background-color: #f7f7f9;
+  background-color: #f7f1f1;
 }
 
 /* White Header Section */
@@ -25,7 +25,7 @@
 
 /* Off-White Content Section */
 .terms-content-section.bg-off-white {
-  background-color: #f7f7f9;
+  background-color: #f7f1f1;
   padding: 60px 0 80px 0;
 }
 
@@ -51,13 +51,13 @@
 }
 
 .breadcrumb-link-terms {
-  color: #666677;
+  color: #5a4a4d;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .breadcrumb-link-terms:hover {
-  color: #D0050D;
+  color: #e0132c;
 }
 
 .breadcrumb-separator-terms {
@@ -65,7 +65,7 @@
 }
 
 .breadcrumb-active-terms {
-  color: #111013;
+  color: #0d0708;
   font-weight: 500;
 }
 
@@ -73,17 +73,17 @@
   display: inline-block;
   font-size: 12px;
   font-weight: 700;
-  color: #D0050D;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  color: #e0132c;
+  letter-spacing: 0;
+  text-transform: none;
   margin-bottom: 12px;
 }
 
 .terms-page-title {
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 42px;
   font-weight: 800;
-  color: #111013;
+  color: #0d0708;
   line-height: 1.2;
   margin-bottom: 16px;
   letter-spacing: -0.015em;
@@ -91,24 +91,24 @@
 
 .terms-page-subtitle {
   font-size: 18px;
-  color: #444455;
+  color: #5a4a4d;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
 .terms-last-updated {
   font-size: 13px;
-  color: #888899;
+  color: #9a878a;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 /* 4. Divider */
 .terms-section-divider {
   border: 0;
   height: 1px;
-  background-color: rgba(208, 5, 13, 0.15); /* Subtle red accent divider */
+  background-color: rgba(224, 19, 44, 0.15); /* Subtle red accent divider */
   margin: 40px 0;
 }
 
@@ -124,19 +124,19 @@
 }
 
 .terms-section-heading {
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 22px;
   font-weight: 700;
-  color: #D0050D; /* Red legal section headings */
+  color: #e0132c; /* Red legal section headings */
   margin-bottom: 16px;
-  border-left: 3px solid #D0050D; /* CyberAries red highlight border */
+  border-left: 3px solid #e0132c; /* CyberAries red highlight border */
   padding-left: 12px;
 }
 
 .terms-paragraph {
   font-size: 16px;
   line-height: 1.75;
-  color: #333344;
+  color: #413638;
   margin-bottom: 16px;
 }
 
@@ -146,16 +146,16 @@
 
 /* Links */
 .terms-mail-link {
-  color: #D0050D;
+  color: #e0132c;
   text-decoration: none;
   font-weight: 600;
   transition: color 0.2s ease, border-color 0.2s ease;
-  border-bottom: 1px solid rgba(208, 5, 13, 0.2);
+  border-bottom: 1px solid rgba(224, 19, 44, 0.2);
 }
 
 .terms-mail-link:hover {
-  color: #9D0000;
-  border-bottom-color: #9D0000;
+  color: #a10a1f;
+  border-bottom-color: #a10a1f;
 }
 
 /* Lists */
@@ -170,7 +170,7 @@
 .terms-bullet-list li {
   font-size: 15px;
   line-height: 1.6;
-  color: #444455;
+  color: #5a4a4d;
   list-style-type: square;
 }
 

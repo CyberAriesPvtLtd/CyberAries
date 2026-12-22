@@ -7,13 +7,13 @@
 ================================ */
 
 :root {
-  --ca-red: #D0050D;
-  --ca-red-15: rgba(208, 5, 13, 0.15);
-  --ca-red-30: rgba(208, 5, 13, 0.30);
-  --ca-red-45: rgba(208, 5, 13, 0.45);
-  --ca-bg-1: #090909;
-  --ca-bg-2: #0E0E0E;
-  --ca-bg-3: #111111;
+  --ca-red: #e0132c;
+  --ca-red-15: rgba(224, 19, 44, 0.15);
+  --ca-red-30: rgba(224, 19, 44, 0.30);
+  --ca-red-45: rgba(224, 19, 44, 0.45);
+  --ca-bg-1: #0d0708;
+  --ca-bg-2: #0d0708;
+  --ca-bg-3: #0d0708;
   --ca-text-100: #FFFFFF;
   --ca-text-75: rgba(255, 255, 255, 0.75);
   --ca-text-55: rgba(255, 255, 255, 0.55);
@@ -36,9 +36,9 @@
   inset: 0;
   z-index: 0;
   background:
-    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(208, 5, 13, 0.10), transparent 60%),
-    radial-gradient(ellipse 60% 45% at 85% 100%, rgba(208, 5, 13, 0.08), transparent 65%),
-    radial-gradient(ellipse 50% 40% at 8% 85%, rgba(208, 5, 13, 0.05), transparent 60%),
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(224, 19, 44, 0.10), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 85% 100%, rgba(224, 19, 44, 0.08), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 8% 85%, rgba(224, 19, 44, 0.05), transparent 60%),
     linear-gradient(180deg, var(--ca-bg-1) 0%, var(--ca-bg-2) 45%, var(--ca-bg-3) 100%);
 }
 
@@ -52,8 +52,8 @@
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    radial-gradient(circle at 22% 28%, rgba(208, 5, 13, 0.35) 0.5px, transparent 1px),
-    radial-gradient(circle at 68% 62%, rgba(208, 5, 13, 0.3) 0.5px, transparent 1px),
+    radial-gradient(circle at 22% 28%, rgba(224, 19, 44, 0.35) 0.5px, transparent 1px),
+    radial-gradient(circle at 68% 62%, rgba(224, 19, 44, 0.3) 0.5px, transparent 1px),
     radial-gradient(circle at 88% 18%, rgba(255, 255, 255, 0.25) 0.5px, transparent 1px),
     radial-gradient(circle at 12% 78%, rgba(255, 255, 255, 0.2) 0.5px, transparent 1px),
     radial-gradient(ellipse 140% 100% at 50% 50%, transparent 40%, rgba(0, 0, 0, 0.55) 100%);
@@ -93,7 +93,7 @@
   position: relative;
   display: inline-block;
 
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
 
   font-size: clamp(2.6rem, 4vw, 3.3rem);
 
@@ -107,8 +107,7 @@
 
   margin-bottom: 22px;
 
-  text-shadow:
-      0 0 24px rgba(208,5,13,.22);
+  text-shadow: none;
 
   padding-bottom: 22px;
 }
@@ -124,7 +123,7 @@
   border-radius: 3px;
   transform: translateX(-50%);
   background: linear-gradient(90deg, transparent, var(--ca-red), transparent);
-  box-shadow: 0 0 16px rgba(208, 5, 13, 0.7);
+  box-shadow: none;
   animation: underlineGrow 1.1s 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
@@ -134,7 +133,7 @@
 
 .timeline-subtitle {
 
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
 
   font-size: 1.05rem;
 
@@ -148,7 +147,7 @@
 
   line-height: 1.85;
 
-  letter-spacing: .15px;
+  letter-spacing: 0;
 }
 
 /* ================================
@@ -165,10 +164,10 @@
   position: relative;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 40%),
-    linear-gradient(160deg, rgba(17, 17, 17, 0.75) 0%, rgba(9, 9, 9, 0.75) 100%);
-  border-radius: 18px;
+    linear-gradient(160deg, rgba(13, 7, 8, 0.75) 0%, rgba(13, 7, 8, 0.75) 100%);
+  border-radius: 3px;
   overflow: hidden;
-  box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.6);
+  box-shadow: none;
   border: 1px solid rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -186,21 +185,21 @@
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(208, 5, 13, 0.5), transparent);
+  background: linear-gradient(90deg, transparent, rgba(224, 19, 44, 0.5), transparent);
 }
 
 .timeline-card.active {
   opacity: 1;
   transform: translateY(0);
-  border-color: rgba(208, 5, 13, 0.35);
-  box-shadow: 0 24px 50px -18px rgba(208, 5, 13, 0.25), 0 0 0 1px rgba(208, 5, 13, 0.12) inset;
+  border-color: rgba(224, 19, 44, 0.35);
+  box-shadow: 0 24px 50px -18px rgba(224, 19, 44, 0.25), 0 0 0 1px rgba(224, 19, 44, 0.12) inset;
   transform: translateY(0) scale(1.015);
 }
 
 .timeline-card:hover {
   transform: translateY(-8px) scale(1.015);
-  box-shadow: 0 26px 55px -18px rgba(208, 5, 13, 0.35), 0 0 30px rgba(208, 5, 13, 0.12);
-  border-color: rgba(208, 5, 13, 0.5);
+  box-shadow: none;
+  border-color: rgba(224, 19, 44, 0.5);
 }
 
 /* Icon wrapper area */
@@ -210,7 +209,7 @@
   height: 125px;
 
   background:
-    radial-gradient(circle at 50% 40%, rgba(208,5,13,.12), transparent 70%),
+    radial-gradient(circle at 50% 40%, rgba(224, 19, 44,.12), transparent 70%),
     linear-gradient(180deg, rgba(255,255,255,.02), rgba(0,0,0,.15));
 
   display:flex;
@@ -226,7 +225,7 @@
   content: '';
   position: absolute;
   width: 150px; height: 150px;
-  background: radial-gradient(circle, rgba(208, 5, 13, 0.22) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(224, 19, 44, 0.22) 0%, transparent 70%);
   border-radius: 50%;
   filter: blur(2px);
 }
@@ -247,13 +246,13 @@
 /* Icon box */
 .card-icon-main {
   width: 70px; height: 70px;
-  background: linear-gradient(135deg, var(--ca-red) 0%, #8f0308 100%);
-  border-radius: 18px;
+  background: linear-gradient(135deg, var(--ca-red) 0%, #a10a1f 100%);
+  border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--ca-text-100);
-  box-shadow: 0 10px 26px rgba(208, 5, 13, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+  box-shadow: 0 10px 26px rgba(224, 19, 44, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
   transition: all 0.4s ease;
   position: relative;
   z-index: 1;
@@ -267,7 +266,7 @@
 
 .timeline-card:hover .card-icon-main {
   transform: scale(1.1) rotate(-4deg);
-  box-shadow: 0 14px 34px rgba(208, 5, 13, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+  box-shadow: 0 14px 34px rgba(224, 19, 44, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
 }
 
 /* Stage badge — glass capsule */
@@ -279,9 +278,9 @@
 
   right: 12px;
 
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
 
-  background: rgba(17,17,17,.55);
+  background: rgba(13, 7, 8,.55);
 
   color: #fff;
 
@@ -289,22 +288,21 @@
 
   font-weight: 700;
 
-  letter-spacing: 1px;
+  letter-spacing: 0;
 
-  text-transform: uppercase;
+  text-transform: none;
 
   padding: 6px 14px;
 
-  border-radius: 999px;
+  border-radius: 3px;
 
-  border: 1px solid rgba(208,5,13,.35);
+  border: 1px solid rgba(224, 19, 44,.35);
 
   backdrop-filter: blur(8px);
 
   -webkit-backdrop-filter: blur(8px);
 
-  box-shadow:
-      0 4px 16px rgba(0,0,0,.35);
+  box-shadow: none;
 }
 
 /* Card content */
@@ -315,7 +313,7 @@
 
 .card-title {
 
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
 
   font-size: 1.32rem;
 
@@ -331,12 +329,12 @@
 }
 
 .timeline-card:hover .card-title {
-  color: #ff4650;
+  color: #ff6a7a;
 }
 
 .card-description {
 
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
 
   font-size: .95rem;
 
@@ -365,7 +363,7 @@
   left: 10%;
   right: 10%;
   height: 140px;
-  background: radial-gradient(ellipse 60% 100% at 50% 50%, rgba(208, 5, 13, 0.12), transparent 75%);
+  background: radial-gradient(ellipse 60% 100% at 50% 50%, rgba(224, 19, 44, 0.12), transparent 75%);
   pointer-events: none;
   z-index: 0;
 }
@@ -388,10 +386,10 @@
   top: 0; left: 0;
   height: 100%;
   width: 0;
-  background: linear-gradient(90deg, #8f0308, var(--ca-red), #ff3b45);
+  background: linear-gradient(90deg, #a10a1f, var(--ca-red), #e0132c);
   border-radius: 3px;
   transition: width 8s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 0 16px rgba(208, 5, 13, 0.7), 0 0 34px rgba(208, 5, 13, 0.35);
+  box-shadow: none;
   will-change: width;
 }
 
@@ -426,12 +424,12 @@
 /* Dot — dark glass, inactive state */
 .point-dot {
   width: 26px; height: 26px;
-  background: rgba(17, 17, 17, 0.8);
+  background: rgba(13, 7, 8, 0.8);
   border: 2px solid rgba(255, 255, 255, 0.15);
   border-radius: 50%;
   margin-bottom: 18px;
   transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  box-shadow: none;
   position: relative;
   z-index: 2;
   backdrop-filter: blur(4px);
@@ -439,16 +437,16 @@
 
 /* Completed / active node — illuminated */
 .timeline-point.active .point-dot {
-  background: linear-gradient(135deg, var(--ca-red), #ff3b45);
+  background: linear-gradient(135deg, var(--ca-red), #e0132c);
   border-color: rgba(255, 255, 255, 0.3);
   transform: scale(1.5);
-  box-shadow: 0 4px 20px rgba(208, 5, 13, 0.65), 0 0 0 8px rgba(208, 5, 13, 0.14);
+  box-shadow: 0 4px 20px rgba(224, 19, 44, 0.65), 0 0 0 8px rgba(224, 19, 44, 0.14);
   animation: dotPulse 2s ease-in-out infinite;
 }
 
 @keyframes dotPulse {
-  0%, 100% { box-shadow: 0 4px 20px rgba(208, 5, 13, 0.5), 0 0 0 8px rgba(208, 5, 13, 0.12); }
-  50%       { box-shadow: 0 4px 28px rgba(208, 5, 13, 0.75), 0 0 0 13px rgba(208, 5, 13, 0.06); }
+  0%, 100% { box-shadow: 0 4px 20px rgba(224, 19, 44, 0.5), 0 0 0 8px rgba(224, 19, 44, 0.12); }
+  50%       { box-shadow: 0 4px 28px rgba(224, 19, 44, 0.75), 0 0 0 13px rgba(224, 19, 44, 0.06); }
 }
 
 .point-label {
@@ -462,15 +460,15 @@
 
   display:block;
 
-  font-family:"Lexend",sans-serif;
+  font-family:Archivo,sans-serif;
 
   font-size:.72rem;
 
   font-weight:700;
 
-  letter-spacing:1.8px;
+  letter-spacing: 0;
 
-  text-transform:uppercase;
+  text-transform: none;
 
   color:rgba(255,255,255,.55);
 
@@ -480,12 +478,12 @@
 .timeline-point.active .point-stage {
   color: var(--ca-red);
   opacity: 1;
-  text-shadow: 0 0 12px rgba(208, 5, 13, 0.5);
+  text-shadow: none;
 }
 
 .point-title {
 
-  font-family:"Lexend",sans-serif;
+  font-family:Archivo,sans-serif;
 
   font-size:1rem;
 
@@ -567,7 +565,7 @@
     top: 22px;
     width: 2px;
     bottom: 0;
-    background: linear-gradient(to bottom, var(--ca-red), rgba(208, 5, 13, 0.1));
+    background: linear-gradient(to bottom, var(--ca-red), rgba(224, 19, 44, 0.1));
     border-radius: 2px;
     z-index: 0;
   }
@@ -576,12 +574,12 @@
   .point-dot {
     width: 20px; height: 20px;
     min-width: 20px;
-    background: linear-gradient(135deg, var(--ca-red), #ff3b45) !important;
+    background: linear-gradient(135deg, var(--ca-red), #e0132c) !important;
     border: 3px solid var(--ca-bg-2);
     margin: 3px 0 0 0;
     flex-shrink: 0;
     z-index: 2;
-    box-shadow: 0 2px 12px rgba(208, 5, 13, 0.5);
+    box-shadow: none;
     transform: none !important;
     animation: none !important;
   }
@@ -603,8 +601,8 @@
     font-size: 0.7rem;
     font-weight: 800;
     color: var(--ca-red);
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    text-transform: none;
+    letter-spacing: 0;
     opacity: 1 !important;
     margin-bottom: 4px;
   }
@@ -621,12 +619,12 @@
   /* Mobile cards — dark glass */
   .mobile-card {
     display: block;
-    background: linear-gradient(160deg, rgba(17, 17, 17, 0.8), rgba(9, 9, 9, 0.8));
+    background: linear-gradient(160deg, rgba(13, 7, 8, 0.8), rgba(13, 7, 8, 0.8));
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     padding: 16px 18px;
-    border-radius: 12px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    border-radius: 3px;
+    box-shadow: none;
     border: 1px solid rgba(255, 255, 255, 0.07);
     border-left: 3px solid var(--ca-red);
   }

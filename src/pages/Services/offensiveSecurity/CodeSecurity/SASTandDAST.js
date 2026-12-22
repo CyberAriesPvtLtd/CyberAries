@@ -102,13 +102,13 @@ const SASTandDAST = () => {
   // Approach Methodology Data — presented as a security pipeline
   const approachSteps = [
     {
-      tag: 'REQUIREMENTS',
+      tag: 'Requirements',
       title: 'Requirements Analysis',
       description: 'Understand the application architecture, technology stack, and security requirements to tailor our testing approach.',
       icon: <ClipboardList size={28} />
     },
     {
-      tag: 'TOOLS',
+      tag: 'Tools',
       title: 'Tools Selection & Setup',
       description: 'Configure best-in-class SAST and DAST tools to meet your development environment requirements.',
       icon: <Wrench size={28} />
@@ -126,38 +126,38 @@ const SASTandDAST = () => {
       icon: <Zap size={28} />
     },
     {
-      tag: 'INTEGRATION',
+      tag: 'Integration',
       title: 'Integrated Scanning',
       description: 'Validate SAST findings with DAST results to eliminate false positives and confirm exploitability.',
       icon: <RefreshCw size={28} />
     },
     {
-      tag: 'VALIDATION',
+      tag: 'Validation',
       title: 'Vulnerability Validation',
       description: 'Correlate findings, remove false positives, and verify exploitability of identified issues.',
       icon: <CheckCircle size={28} />
     },
     {
-      tag: 'RISK',
+      tag: 'Risk',
       title: 'Risk Prioritization & Reporting',
       description: 'Prioritize detected vulnerabilities by severity and impact with detailed remediation recommendations.',
       icon: <BarChart3 size={28} />
     },
     {
-      tag: 'REMEDIATION',
+      tag: 'Remediation',
       title: 'Remediation Support',
       description: 'Guide development teams to address security coding flaws and implement mitigation strategies.',
       icon: <Tool size={28} />
     },
     {
-      tag: 'RETEST',
+      tag: 'Retest',
       title: 'Re Testing & Continuous Integration',
       description: 'Run validation scans and integrate automated testing into CI/CD pipelines to maintain ongoing security.',
       icon: <Repeat size={28} />
     }
   ];
 
-  // Why Choose Cyberaries Data
+  // Why Choose CyberAries Data
   const whyChooseItems = [
     {
       num: '01',
@@ -200,11 +200,11 @@ const SASTandDAST = () => {
             <div className="sast-dast-hero-badge">
                   <Landmark size={14} className="sast-dast-badge-icon" />
                   <span className="sast-dast-badge-text">
-                    OFFENSIVE SECURITY <span className="sast-dast-badge-divider">/</span> CODE SECURITY
+                    Offensive security <span className="sast-dast-badge-divider">/</span> Code security
                   </span>
                 </div>
             <h1 className="hero-title">
-              Secure Code.<br />
+              Secure Code.{' '}<br />
               <span className="text-gradient">Secure Applications.</span>
             </h1>
             <p className="hero-description">
@@ -320,7 +320,7 @@ const SASTandDAST = () => {
           
           <ScrollReveal direction="up" delay={0}>
             <div className="what-we-test-header">
-              <p className="section-eyebrow">WHAT WE TEST</p>
+              <p className="section-eyebrow">What we test</p>
               <h2 className="what-we-test-title">What We Test</h2>
               <div className="what-we-test-divider"></div>
               <p className="what-we-test-description">
@@ -366,7 +366,7 @@ const SASTandDAST = () => {
                         <path d="M10.5 13.5h3" />
                       </svg>
                     </div>
-                    <span className="surface-center-label">APPLICATION</span>
+                    <span className="surface-center-label">Application</span>
                   </div>
                   <div className="surface-center-ring"></div>
                 </div>
@@ -428,7 +428,7 @@ const SASTandDAST = () => {
         </div>
       </section>
 
-      {/* ============ WHY CHOOSE CYBERARIES ============ */}
+      {/* ============ WHY CHOOSE CyberAries ============ */}
       <section className="why-choose section-offwhite-nogrid">
         <div className="container">
           <ScrollReveal direction="up" delay={0}>
@@ -461,7 +461,7 @@ const SASTandDAST = () => {
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 

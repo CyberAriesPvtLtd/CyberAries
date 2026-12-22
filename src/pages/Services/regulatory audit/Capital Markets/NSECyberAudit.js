@@ -151,11 +151,11 @@ const NSECyberAudit = () => {
               <div className="nse-hero-badge">
                   <Landmark size={14} className="nse-badge-icon" />
                   <span className="nse-badge-text">
-                    CAPITAL MARKETS <span className="nse-badge-divider">/</span> REGULATORY AUDIT
+                    Capital markets <span className="nse-badge-divider">/</span> Regulatory audit
                   </span>
                 </div>
               <h1 className="nse-hero-title">
-                <span className="nse-text-gradient">NSE Cyber Security<br />Audit Services</span>
+                <span className="nse-text-gradient">NSE Cyber Security{' '}<br />Audit Services</span>
               </h1>
               <p className="nse-hero-desc">
                 Comprehensive compliance assessment for NSE trading members ensuring
@@ -389,7 +389,7 @@ const NSECyberAudit = () => {
         <div className="container">
           <ScrollReveal direction="up" triggerOnce={false}>
             <h2 className="nse-difference-title">
-              THE <span className="nse-difference-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="nse-difference-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 

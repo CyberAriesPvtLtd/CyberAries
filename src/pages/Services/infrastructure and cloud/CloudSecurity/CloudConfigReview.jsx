@@ -37,24 +37,24 @@ const CtaIconGraphic = () => (
   >
     <defs>
       <radialGradient id="ccrCtaGlow" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="#ff2d2d" stopOpacity="0.35" />
-        <stop offset="100%" stopColor="#ff2d2d" stopOpacity="0" />
+        <stop offset="0%" stopColor="#e0132c" stopOpacity="0.35" />
+        <stop offset="100%" stopColor="#e0132c" stopOpacity="0" />
       </radialGradient>
     </defs>
     <circle cx="100" cy="100" r="95" fill="url(#ccrCtaGlow)" />
-    <circle cx="100" cy="100" r="85" fill="none" stroke="#C1121F" strokeWidth="1" opacity="0.35" />
-    <circle cx="100" cy="100" r="65" fill="none" stroke="#C1121F" strokeWidth="1" opacity="0.45" />
-    <circle cx="100" cy="100" r="45" fill="none" stroke="#C1121F" strokeWidth="1.2" opacity="0.6" />
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#e0132c" strokeWidth="1" opacity="0.35" />
+    <circle cx="100" cy="100" r="65" fill="none" stroke="#e0132c" strokeWidth="1" opacity="0.45" />
+    <circle cx="100" cy="100" r="45" fill="none" stroke="#e0132c" strokeWidth="1.2" opacity="0.6" />
     <g transform="translate(100,100)">
       <path
         d="M0 -26 l22 8 v20 c0 15 -11 24 -22 29 c-11 -5 -22 -14 -22 -29 v-20z"
         fill="none"
-        stroke="#ff5555"
+        stroke="#ff6a7a"
         strokeWidth="2"
       />
-      <rect x="-8" y="-2" width="16" height="13" rx="2" fill="none" stroke="#ff5555" strokeWidth="2" />
-      <path d="M-5 -2 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#ff5555" strokeWidth="2" />
-      <circle cx="0" cy="4" r="1.6" fill="#ff5555" />
+      <rect x="-8" y="-2" width="16" height="13" rx="2" fill="none" stroke="#ff6a7a" strokeWidth="2" />
+      <path d="M-5 -2 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#ff6a7a" strokeWidth="2" />
+      <circle cx="0" cy="4" r="1.6" fill="#ff6a7a" />
     </g>
   </svg>
 );
@@ -176,13 +176,13 @@ const CloudConfigReview = () => {
             <div className="ccr-hero-badge">
                   <Landmark size={14} className="ccr-badge-icon" />
                   <span className="ccr-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="ccr-badge-divider">/</span> CLOUD SECURITY
+                    Infrastructure & cloud <span className="ccr-badge-divider">/</span> Cloud security
                   </span>
                 </div>
             <h1 className="ccr-hero-title">
               <span className="ccr-text-gradient">
-                CLOUD CONFIGURATION REVIEW <br />
-                &amp; SECURE INFRASTRUCTURE
+                Cloud configuration review <br />
+                &amp; secure infrastructure
               </span>
             </h1>
             <p className="ccr-hero-description">
@@ -215,13 +215,13 @@ const CloudConfigReview = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="ccr-overview-content">
                 <p className="ccr-overview-text">
-                  At <strong>Cyberaries</strong>, we conduct thorough <strong>cloud configuration security assessments</strong>{' '}
+                  At <strong>CyberAries</strong>, we conduct thorough <strong>cloud configuration security assessments</strong>{' '}
                   to identify and remediate misconfigurations, over-permissive access, exposed resources, and compliance gaps
                   across your cloud environment. Our approach combines automated scanning with expert manual analysis.
                 </p>
                 <p className="ccr-overview-text">
                   We help organizations achieve <strong>secure, compliant, and well architected cloud infrastructure</strong>{' '}
-                  aligned with industry best practices. <strong>Cyberaries</strong> delivers comprehensive reporting,
+                  aligned with industry best practices. <strong>CyberAries</strong> delivers comprehensive reporting,
                   practical remediation guidance, and ongoing advisory support.
                 </p>
               </div>
@@ -305,7 +305,7 @@ const CloudConfigReview = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="ccr-section-header ccr-text-center">
               <p className="ccr-why-eyebrow">Why CyberAries</p>
-              <h2 className="ccr-section-title">Why Choose Cyberaries?</h2>
+              <h2 className="ccr-section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -330,8 +330,8 @@ const CloudConfigReview = () => {
         <div className="ccr-container">
           <ScrollReveal animation="fade-up">
             <h2 className="ccr-difference-title">
-              THE <span className="ccr-highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="ccr-highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -353,7 +353,7 @@ const CloudConfigReview = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="ccr-comparison-column ccr-cyberaries-col">
                 <h3 className="ccr-comparison-heading ccr-cyberaries-heading">
-                  Cyberaries Cloud Configuration Review
+                  CyberAries Cloud Configuration Review
                 </h3>
                 <ul className="ccr-comparison-list">
                   {difference.cyberaries.map((item, idx) => (

@@ -145,14 +145,14 @@ const DPOAsAService = () => {
                                 <div className="dpo-hero-badge">
                   <Landmark size={14} className="dpo-badge-icon" />
                   <span className="dpo-badge-text">
-                    STRATEGIC CONSULTING <span className="dpo-badge-divider">/</span> MANAGED LEADERSHIP
+                    Strategic consulting <span className="dpo-badge-divider">/</span> Managed leadership
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="dpo-hero-title">
-                                    <span className="dpo-grad">DATA PROTECTION OFFICER <br /> AS A SERVICE (DPOaaS)</span>
+                                    <span className="dpo-grad">Data protection officer <br /> as a service (DPOaaS)</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -338,7 +338,7 @@ const DPOAsAService = () => {
                     <ScrollReveal direction="up">
                         <div className="dpo-hdr">
                             <p className="dpo-eyebrow-red">Our Difference</p>
-                            <h2 className="dpo-diff-title">THE <span className="dpo-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="dpo-diff-title">The <span className="dpo-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="dpo-diff-grid">

@@ -128,14 +128,14 @@ const HIPAACompliance = () => {
                                 <div className="hpa-hero-badge">
                   <Landmark size={14} className="hpa-badge-icon" />
                   <span className="hpa-badge-text">
-                    DATA PRIVACY <span className="hpa-badge-divider">/</span> GLOBAL PRIVACY LAWS
+                    Data privacy <span className="hpa-badge-divider">/</span> Global privacy laws
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="hpa-hero-title">
-                                    <span className="hpa-grad">HIPAA COMPLIANCE PROGRAMME</span>
+                                    <span className="hpa-grad">HIPAA compliance programme</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const HIPAACompliance = () => {
                     <ScrollReveal direction="up">
                         <div className="hpa-hdr">
                             <p className="hpa-eyebrow-red">Our Difference</p>
-                            <h2 className="hpa-diff-title">THE <span className="hpa-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="hpa-diff-title">The <span className="hpa-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="hpa-diff-grid">

@@ -185,11 +185,11 @@ const WebAppSecurity = () => {
             <div className="webappsecurity-hero-badge">
                   <Landmark size={14} className="webappsecurity-badge-icon" />
                   <span className="webappsecurity-badge-text">
-                    OFFENSIVE SECURITY <span className="webappsecurity-badge-divider">/</span> APPLICATION SECURITY
+                    Offensive security <span className="webappsecurity-badge-divider">/</span> Application security
                   </span>
                 </div>
             <h1 className="hero-title">
-              <span className="text-gradient">WEB APPLICATION SECURITY TESTING</span>
+              <span className="text-gradient">Web application security testing</span>
             </h1>
             <p className="hero-description">
               Identify exploitable weaknesses across your web applications before attackers do. Our manual and
@@ -198,7 +198,7 @@ const WebAppSecurity = () => {
             </p>
             <div className="hero-actions">
               <button className="btn btn-primary" onClick={() => navigate('/contact')}>
-                Start Security Assessment &rarr;
+                Start Security Assessment
               </button>
               <button className="btn btn-secondary" onClick={scrollToApproach}>
                 View Methodology
@@ -213,7 +213,7 @@ const WebAppSecurity = () => {
         <div className="container">
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
-              <p className="section-eyebrow">WHAT WE TEST</p>
+              <p className="section-eyebrow">What we test</p>
               <h2 className="section-title">Six security surfaces. One complete application assessment.</h2>
             </div>
           </ScrollReveal>
@@ -227,8 +227,8 @@ const WebAppSecurity = () => {
                     <Shield size={36} strokeWidth={1.5} />
                   </div>
                   <div className="central-node-text">
-                    <span className="node-text-sub">APPLICATION</span>
-                    <span className="node-text-main">SECURITY TESTING</span>
+                    <span className="node-text-sub">Application</span>
+                    <span className="node-text-main">Security testing</span>
                   </div>
                 </div>
               </ScrollReveal>
@@ -253,7 +253,7 @@ const WebAppSecurity = () => {
                   <div className="category-header">
                     <div className="category-meta">
                       <span className="category-number">01</span>
-                      <span className="category-label">IDENTITY</span>
+                      <span className="category-label">Identity</span>
                     </div>
                     <div className="category-icon">
                       <Lock size={18} />
@@ -280,7 +280,7 @@ const WebAppSecurity = () => {
                   <div className="category-header">
                     <div className="category-meta">
                       <span className="category-number">02</span>
-                      <span className="category-label">APPLICATION</span>
+                      <span className="category-label">Application</span>
                     </div>
                     <div className="category-icon">
                       <Code size={18} />
@@ -307,7 +307,7 @@ const WebAppSecurity = () => {
                   <div className="category-header">
                     <div className="category-meta">
                       <span className="category-number">03</span>
-                      <span className="category-label">DATA</span>
+                      <span className="category-label">Data</span>
                     </div>
                     <div className="category-icon">
                       <Database size={18} />
@@ -355,19 +355,19 @@ const WebAppSecurity = () => {
             {[
               {
                 id: "01",
-                name: "DISCOVER",
+                name: "Discover",
                 flow: "Understanding → Gathering → Modeling",
                 steps: [approachSteps[0], approachSteps[1], approachSteps[2]]
               },
               {
                 id: "02",
-                name: "TEST",
+                name: "Test",
                 flow: "Detecting → Testing → Exploiting",
                 steps: [approachSteps[3], approachSteps[4], approachSteps[5]]
               },
               {
                 id: "03",
-                name: "VALIDATE",
+                name: "Validate",
                 flow: "Evaluating → Reporting → Verifying",
                 steps: [approachSteps[6], approachSteps[7], approachSteps[8]]
               }
@@ -468,8 +468,8 @@ const WebAppSecurity = () => {
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -521,7 +521,7 @@ const WebAppSecurity = () => {
                 Get a structured assessment of your web application's security posture, vulnerabilities, and remediation priorities.
               </p>
               <button className="btn btn-primary btn-large" onClick={() => navigate('/contact')}>
-                Request a Security Assessment &rarr;
+                Request a Security Assessment
               </button>
             </div>
           </ScrollReveal>

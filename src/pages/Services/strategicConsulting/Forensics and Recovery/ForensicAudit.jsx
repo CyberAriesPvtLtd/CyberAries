@@ -144,14 +144,14 @@ const ForensicAudit = () => {
                                 <div className="faud-hero-badge">
                   <Landmark size={14} className="faud-badge-icon" />
                   <span className="faud-badge-text">
-                    STRATEGIC CONSULTING <span className="faud-badge-divider">/</span> FORENSICS & RECOVERY
+                    Strategic consulting <span className="faud-badge-divider">/</span> Forensics & recovery
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="faud-hero-title">
-                                    <span className="faud-grad">FORENSIC AUDIT <br /> &amp; INVESTIGATION</span>
+                                    <span className="faud-grad">Forensic audit <br /> &amp; investigation</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -337,7 +337,7 @@ const ForensicAudit = () => {
                     <ScrollReveal direction="up">
                         <div className="faud-hdr">
                             <p className="faud-eyebrow-red">Our Difference</p>
-                            <h2 className="faud-diff-title">THE <span className="faud-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="faud-diff-title">The <span className="faud-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="faud-diff-grid">

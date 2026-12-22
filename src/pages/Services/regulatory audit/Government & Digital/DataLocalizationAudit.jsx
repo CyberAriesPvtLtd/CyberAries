@@ -296,7 +296,7 @@ const DataLocalizationAudit = () => {
                 <div className="dla-hero-badge">
                   <Landmark size={14} className="dla-badge-icon" />
                   <span className="dla-badge-text">
-                    GOVERNMENT & DIGITAL <span className="dla-badge-divider">/</span> COMPLIANCE
+                    Government & digital <span className="dla-badge-divider">/</span> Compliance
                   </span>
                 </div>
               </ScrollReveal>
@@ -477,7 +477,7 @@ const DataLocalizationAudit = () => {
         <div className="dla-container">
           <ScrollReveal direction="up" delay={0} triggerOnce={false}>
             <h2 className="dla-difference-title">
-              THE <span className="dla-diff-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="dla-diff-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 

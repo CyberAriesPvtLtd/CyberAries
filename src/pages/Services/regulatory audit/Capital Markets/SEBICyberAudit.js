@@ -151,11 +151,11 @@ const SEBICyberAudit = () => {
               <div className="sebi-hero-badge">
                   <Landmark size={14} className="sebi-badge-icon" />
                   <span className="sebi-badge-text">
-                    CAPITAL MARKETS <span className="sebi-badge-divider">/</span> REGULATORY AUDIT
+                    Capital markets <span className="sebi-badge-divider">/</span> Regulatory audit
                   </span>
                 </div>
               <h1 className="sebi-hero-title">
-                <span className="sebi-text-gradient">SEBI Cyber Security<br />Audit Services</span>
+                <span className="sebi-text-gradient">SEBI Cyber Security{' '}<br />Audit Services</span>
               </h1>
               <p className="sebi-hero-desc">
                 Comprehensive compliance assessment for SEBI registered entities ensuring
@@ -389,7 +389,7 @@ const SEBICyberAudit = () => {
         <div className="container">
           <ScrollReveal direction="up" triggerOnce={false}>
             <h2 className="sebi-difference-title">
-              THE <span className="sebi-difference-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="sebi-difference-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 

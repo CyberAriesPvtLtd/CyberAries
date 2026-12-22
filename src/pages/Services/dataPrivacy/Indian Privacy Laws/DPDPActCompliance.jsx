@@ -128,14 +128,14 @@ const DPDPActCompliance = () => {
                                 <div className="dpdp-hero-badge">
                   <Landmark size={14} className="dpdp-badge-icon" />
                   <span className="dpdp-badge-text">
-                    DATA PRIVACY <span className="dpdp-badge-divider">/</span> INDIAN PRIVACY LAWS
+                    Data privacy <span className="dpdp-badge-divider">/</span> Indian privacy laws
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="dpdp-hero-title">
-                                    <span className="dpdp-grad">DPDP ACT COMPLIANCE PROGRAMME</span>
+                                    <span className="dpdp-grad">DPDP Act compliance programme</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const DPDPActCompliance = () => {
                     <ScrollReveal direction="up">
                         <div className="dpdp-hdr">
                             <p className="dpdp-eyebrow-red">Our Difference</p>
-                            <h2 className="dpdp-diff-title">THE <span className="dpdp-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="dpdp-diff-title">The <span className="dpdp-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="dpdp-diff-grid">

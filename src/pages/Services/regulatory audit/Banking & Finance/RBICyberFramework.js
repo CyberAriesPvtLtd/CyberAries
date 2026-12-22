@@ -123,7 +123,7 @@ const RBICyberFramework = () => {
                 <div className="rbi-cyber-framework-hero-badge">
                   <Landmark size={14} className="rbi-cyber-framework-badge-icon" />
                   <span className="rbi-cyber-framework-badge-text">
-                    BANKING SECTOR <span className="rbi-cyber-framework-badge-divider">/</span> COMPLIANCE
+                    Banking sector <span className="rbi-cyber-framework-badge-divider">/</span> Compliance
                   </span>
                 </div>
               </ScrollReveal>
@@ -309,60 +309,60 @@ const RBICyberFramework = () => {
                   <svg className="rbi-ctrl-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 
                     {/* ── PIE SLICES — outer radius 180 ── */}
-                    <path d="M200,200 L200,20 A180,180 0 0,0 20,200 Z" fill="#1a1a1a"/>
-                    <path d="M200,200 L200,20 A180,180 0 0,1 380,200 Z" fill="#C1121F"/>
-                    <path d="M200,200 L20,200 A180,180 0 0,0 200,380 Z" fill="#C1121F"/>
-                    <path d="M200,200 L380,200 A180,180 0 0,1 200,380 Z" fill="#8B0000"/>
+                    <path d="M200,200 L200,20 A180,180 0 0,0 20,200 Z" fill="#170c0e"/>
+                    <path d="M200,200 L200,20 A180,180 0 0,1 380,200 Z" fill="#e0132c"/>
+                    <path d="M200,200 L20,200 A180,180 0 0,0 200,380 Z" fill="#e0132c"/>
+                    <path d="M200,200 L380,200 A180,180 0 0,1 200,380 Z" fill="#a10a1f"/>
 
                     {/* White dividers */}
                     <line x1="200" y1="20"  x2="200" y2="380" stroke="rgba(255,255,255,0.3)" strokeWidth="2"/>
                     <line x1="20"  y1="200" x2="380" y2="200" stroke="rgba(255,255,255,0.3)" strokeWidth="2"/>
 
                     {/* Outer decorative rings */}
-                    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(208,5,13,0.3)"  strokeWidth="1.5"/>
+                    <circle cx="200" cy="200" r="180" fill="none" stroke="rgba(224, 19, 44,0.3)"  strokeWidth="1.5"/>
                     <circle cx="200" cy="200" r="152" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="1" strokeDasharray="4 4"/>
 
                     {/* ── Center white hole — smaller so slices have room ── */}
                     <circle cx="200" cy="200" r="72" fill="white"/>
                     {/* Subtle red ring around hole */}
-                    <circle cx="200" cy="200" r="72" fill="none" stroke="rgba(208,5,13,0.2)" strokeWidth="1.5"/>
+                    <circle cx="200" cy="200" r="72" fill="none" stroke="rgba(224, 19, 44,0.2)" strokeWidth="1.5"/>
 
                     {/* ── Labels — at quadrant centroids, well clear of white hole ── */}
                     {/* Each centroid is ~112px from center at 45° into the quadrant */}
                     {/* Q1 top-left: centroid (121,121) → label just below icon */}
-                    <text x="121" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">IDENTITY</text>
-                    <text x="121" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; ACCESS</text>
+                    <text x="121" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Identity</text>
+                    <text x="121" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; access</text>
 
                     {/* Q2 top-right: centroid (279,121) */}
-                    <text x="279" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">PROTECT</text>
-                    <text x="279" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; DETECT</text>
+                    <text x="279" y="113" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Protect</text>
+                    <text x="279" y="127" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; detect</text>
 
                     {/* Q3 bottom-left: centroid (121,279) */}
-                    <text x="121" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">MANAGE</text>
-                    <text x="121" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; GOVERN</text>
+                    <text x="121" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Manage</text>
+                    <text x="121" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; govern</text>
 
                     {/* Q4 bottom-right: centroid (279,279) */}
-                    <text x="279" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">RESILIENCE</text>
-                    <text x="279" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Lexend,sans serif" letterSpacing="0.5">&amp; CONTINUITY</text>
+                    <text x="279" y="273" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">Resilience</text>
+                    <text x="279" y="287" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Archivo, sans-serif" letterSpacing="0">&amp; continuity</text>
 
                     {/* ── Dashed connecting lines ── */}
-                    <line x1="28"  y1="28"  x2="0"   y2="0"   stroke="rgba(208,5,13,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
-                    <line x1="28"  y1="372" x2="0"   y2="400" stroke="rgba(208,5,13,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
-                    <line x1="372" y1="28"  x2="400" y2="0"   stroke="rgba(208,5,13,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
-                    <line x1="372" y1="372" x2="400" y2="400" stroke="rgba(208,5,13,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="28"  y1="28"  x2="0"   y2="0"   stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="28"  y1="372" x2="0"   y2="400" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="372" y1="28"  x2="400" y2="0"   stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
+                    <line x1="372" y1="372" x2="400" y2="400" stroke="rgba(224, 19, 44,0.55)" strokeWidth="1.5" strokeDasharray="5 4"/>
 
                     {/* Corner dots */}
-                    <circle cx="28"  cy="28"  r="5.5" fill="#D0050D"/>
-                    <circle cx="372" cy="28"  r="5.5" fill="#D0050D"/>
-                    <circle cx="28"  cy="372" r="5.5" fill="#D0050D"/>
-                    <circle cx="372" cy="372" r="5.5" fill="#D0050D"/>
+                    <circle cx="28"  cy="28"  r="5.5" fill="#e0132c"/>
+                    <circle cx="372" cy="28"  r="5.5" fill="#e0132c"/>
+                    <circle cx="28"  cy="372" r="5.5" fill="#e0132c"/>
+                    <circle cx="372" cy="372" r="5.5" fill="#e0132c"/>
 
                   </svg>
 
                   {/* Center hole text */}
                   <div className="rbi-ctrl-center-text">
                     <span className="rbi-ctrl-center-num">24</span>
-                    <span className="rbi-ctrl-center-label">BASELINE<br/>SECURITY<br/>CONTROLS</span>
+                    <span className="rbi-ctrl-center-label">Baseline<br/>security<br/>controls</span>
                   </div>
 
                 </div>
@@ -444,7 +444,7 @@ const RBICyberFramework = () => {
         <div className="rbi-container">
           <ScrollReveal animation="fade-up" triggerOnce={false}>
             <h2 className="rbi-difference-title">
-              THE <span className="rbi-diff-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="rbi-diff-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 
@@ -475,7 +475,7 @@ const RBICyberFramework = () => {
             <ScrollReveal animation="fade-left" delay={200} triggerOnce={false}>
               <div className="rbi-diff-card rbi-diff-card--featured">
                 <h3 className="rbi-diff-heading rbi-diff-heading--ca">
-                  CYBERARIES Banking Security
+                  CyberAries Banking Security
                 </h3>
                 <ul className="rbi-diff-list">
                   {[

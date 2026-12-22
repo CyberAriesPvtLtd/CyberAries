@@ -37,24 +37,24 @@ const CtaIconGraphic = () => (
   >
     <defs>
       <radialGradient id="netsecCtaGlow" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stopColor="#ff2d2d" stopOpacity="0.35" />
-        <stop offset="100%" stopColor="#ff2d2d" stopOpacity="0" />
+        <stop offset="0%" stopColor="#e0132c" stopOpacity="0.35" />
+        <stop offset="100%" stopColor="#e0132c" stopOpacity="0" />
       </radialGradient>
     </defs>
     <circle cx="100" cy="100" r="95" fill="url(#netsecCtaGlow)" />
-    <circle cx="100" cy="100" r="85" fill="none" stroke="#C1121F" strokeWidth="1" opacity="0.35" />
-    <circle cx="100" cy="100" r="65" fill="none" stroke="#C1121F" strokeWidth="1" opacity="0.45" />
-    <circle cx="100" cy="100" r="45" fill="none" stroke="#C1121F" strokeWidth="1.2" opacity="0.6" />
+    <circle cx="100" cy="100" r="85" fill="none" stroke="#e0132c" strokeWidth="1" opacity="0.35" />
+    <circle cx="100" cy="100" r="65" fill="none" stroke="#e0132c" strokeWidth="1" opacity="0.45" />
+    <circle cx="100" cy="100" r="45" fill="none" stroke="#e0132c" strokeWidth="1.2" opacity="0.6" />
     <g transform="translate(100,100)">
       <path
         d="M0 -26 l22 8 v20 c0 15 -11 24 -22 29 c-11 -5 -22 -14 -22 -29 v-20z"
         fill="none"
-        stroke="#ff5555"
+        stroke="#ff6a7a"
         strokeWidth="2"
       />
-      <rect x="-8" y="-2" width="16" height="13" rx="2" fill="none" stroke="#ff5555" strokeWidth="2" />
-      <path d="M-5 -2 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#ff5555" strokeWidth="2" />
-      <circle cx="0" cy="4" r="1.6" fill="#ff5555" />
+      <rect x="-8" y="-2" width="16" height="13" rx="2" fill="none" stroke="#ff6a7a" strokeWidth="2" />
+      <path d="M-5 -2 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#ff6a7a" strokeWidth="2" />
+      <circle cx="0" cy="4" r="1.6" fill="#ff6a7a" />
     </g>
   </svg>
 );
@@ -171,13 +171,13 @@ const NetworkSecurity = () => {
             <div className="network-security-hero-badge">
                   <Landmark size={14} className="network-security-badge-icon" />
                   <span className="network-security-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="network-security-badge-divider">/</span> NETWORK SECURITY
+                    Infrastructure & cloud <span className="network-security-badge-divider">/</span> Network security
                   </span>
                 </div>
             <h1 className="hero-title">
               <span className="text-gradient">
-                NETWORK SECURITY TESTING <br />
-                &amp; INFRASTRUCTURE RESILIENCE
+                Network security testing <br />
+                &amp; infrastructure resilience
               </span>
             </h1>
             <p className="hero-description">
@@ -192,7 +192,7 @@ const NetworkSecurity = () => {
               across your entire network infrastructure.
             </p>
             <div className="hero-actions">
-              <button className="btn btn-primary" type="button" onClick={() => navigate('/contact')}>Start Now &rarr;</button>
+              <button className="btn btn-primary" type="button" onClick={() => navigate('/contact')}>Start Now</button>
             </div>
           </div>
         </div>
@@ -205,14 +205,14 @@ const NetworkSecurity = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="overview-content">
                 <p className="overview-text">
-                  At <strong>Cyberaries</strong>, we conduct comprehensive <strong>network vulnerability assessments and penetration
+                  At <strong>CyberAries</strong>, we conduct comprehensive <strong>network vulnerability assessments and penetration
                   tests</strong> to identify and remediate security gaps across routers, switches, firewalls, servers, and connected
                   devices. Our approach combines automated scanning with manual validation to deliver accurate,
                   prioritized, risk based results.
                 </p>
                 <p className="overview-text">
                   We help organizations build <strong>reliable, defense in depth security posture</strong> ensuring that every layer of
-                  their network architecture meets the highest cybersecurity standards. <strong>Cyberaries</strong> delivers
+                  their network architecture meets the highest cybersecurity standards. <strong>CyberAries</strong> delivers
                   detailed reporting, practical remediation guidance, and advisory support to build resilient,
                   threat resilient networks.
                 </p>
@@ -284,7 +284,7 @@ const NetworkSecurity = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="why-eyebrow">Why CyberAries</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -309,8 +309,8 @@ const NetworkSecurity = () => {
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -332,7 +332,7 @@ const NetworkSecurity = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries-col">
                 <h3 className="comparison-heading cyberaries-heading">
-                  Cyberaries Network Security Testing
+                  CyberAries Network Security Testing
                 </h3>
                 <ul className="comparison-list">
                   {difference.cyberaries.map((item, idx) => (

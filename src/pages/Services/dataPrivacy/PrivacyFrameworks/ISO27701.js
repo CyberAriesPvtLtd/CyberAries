@@ -133,13 +133,13 @@ const ISO27701 = () => {
             <div className="iso-27701-hero-badge">
                   <Landmark size={14} className="iso-27701-badge-icon" />
                   <span className="iso-27701-badge-text">
-                    DATA PRIVACY <span className="iso-27701-badge-divider">/</span> PRIVACY FRAMEWORKS
+                    Data privacy <span className="iso-27701-badge-divider">/</span> Privacy frameworks
                   </span>
                 </div>
             <h1 className="iso71-hero-title">
               <span className="iso71-text-gradient">
-                BUILD A TRUSTED <br />
-                PRIVACY SYSTEM
+                Build a trusted <br />
+                privacy system
               </span>
             </h1>
             <p className="iso71-hero-description">
@@ -159,7 +159,7 @@ const ISO27701 = () => {
                 type="button"
                 onClick={() => navigate('/contact')}
               >
-                Start Now &rarr;
+                Start Now
               </button>
             </div>
           </div>
@@ -173,7 +173,7 @@ const ISO27701 = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="iso71-overview-content">
                 <p className="iso71-overview-text">
-                  At <strong>Cyberaries</strong>, we help organizations implement a <strong>Privacy Information Management
+                  At <strong>CyberAries</strong>, we help organizations implement a <strong>Privacy Information Management
                   System (PIMS)</strong> aligned with ISO 27701, strengthening your privacy governance and ensuring compliance
                   with applicable data protection legislation. Our approach integrates seamlessly with your existing
                   ISO 27001 ISMS to extend privacy controls across your entire organization.
@@ -263,7 +263,7 @@ const ISO27701 = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="iso71-section-header iso71-text-center">
               <p className="iso71-why-eyebrow">Why CyberAries</p>
-              <h2 className="iso71-section-title">Why Choose Cyberaries?</h2>
+              <h2 className="iso71-section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
           <div className="iso71-why-choose-grid">
@@ -287,7 +287,7 @@ const ISO27701 = () => {
         <div className="iso71-container">
           <ScrollReveal animation="fade-up">
             <h2 className="iso71-difference-title">
-              THE <span className="iso71-highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="iso71-highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="iso71-comparison-grid">
@@ -307,7 +307,7 @@ const ISO27701 = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="iso71-comparison-column iso71-cyberaries-col">
                 <h3 className="iso71-comparison-heading iso71-cyberaries-heading">
-                  Cyberaries ISO 27701 Compliance
+                  CyberAries ISO 27701 Compliance
                 </h3>
                 <ul className="iso71-comparison-list">
                   {difference.cyberaries.map((item, idx) => (

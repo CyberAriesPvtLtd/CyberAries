@@ -137,13 +137,13 @@ const WirelessSecurity = () => {
             <div className="wireless-security-hero-badge">
                   <Landmark size={14} className="wireless-security-badge-icon" />
                   <span className="wireless-security-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="wireless-security-badge-divider">/</span> NETWORK SECURITY
+                    Infrastructure & cloud <span className="wireless-security-badge-divider">/</span> Network security
                   </span>
                 </div>
             <h1 className="hero-title">
               <span className="text-gradient">
-                WIRELESS SECURITY TESTING <br />
-                &amp; ROGUE ACCESS PROTECTION
+                Wireless security testing <br />
+                &amp; rogue access protection
               </span>
             </h1>
             <p className="hero-description">
@@ -158,7 +158,7 @@ const WirelessSecurity = () => {
               wireless environment against unauthorized access and data breaches.
             </p>
             <div className="hero-actions">
-              <button className="btn btn-primary" type="button" onClick={() => navigate('/contact')}>Start Now &rarr;</button>
+              <button className="btn btn-primary" type="button" onClick={() => navigate('/contact')}>Start Now</button>
             </div>
           </div>
         </div>
@@ -171,13 +171,13 @@ const WirelessSecurity = () => {
             <ScrollReveal direction="left" delay={100}>
               <div className="overview-content">
                 <p className="overview-text">
-                  At <strong>Cyberaries</strong>, we perform detailed <strong>wireless penetration testing and configuration
+                  At <strong>CyberAries</strong>, we perform detailed <strong>wireless penetration testing and configuration
                   assessments</strong> to detect security flaws in Wi Fi networks, controllers, and connected devices. Our experts
                   combine manual testing with advanced tools to uncover risks that automated scans often overlook.
                 </p>
                 <p className="overview-text">
                   We ensure robust <strong>authentication, encryption, and access control mechanisms</strong> are in place to
-                  safeguard your wireless environment from external threats and insider misuse. <strong>Cyberaries</strong> helps
+                  safeguard your wireless environment from external threats and insider misuse. <strong>CyberAries</strong> helps
                   organizations build secure, resilient wireless ecosystems that maintain business continuity and your trust.
                 </p>
               </div>
@@ -248,7 +248,7 @@ const WirelessSecurity = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="why-eyebrow">Why CyberAries</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
             </div>
           </ScrollReveal>
 
@@ -273,8 +273,8 @@ const WirelessSecurity = () => {
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span>{' '}
-              DIFFERENCE
+              The <span className="highlight-red">CyberAries</span>{' '}
+              difference
             </h2>
           </ScrollReveal>
 
@@ -296,7 +296,7 @@ const WirelessSecurity = () => {
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries-col">
                 <h3 className="comparison-heading cyberaries-heading">
-                  Cyberaries Wireless Security Testing
+                  CyberAries Wireless Security Testing
                 </h3>
                 <ul className="comparison-list">
                   {difference.cyberaries.map((item, idx) => (

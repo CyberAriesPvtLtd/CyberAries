@@ -128,14 +128,14 @@ const SOC2 = () => {
                                 <div className="soc2-hero-badge">
                   <Landmark size={14} className="soc2-badge-icon" />
                   <span className="soc2-badge-text">
-                    COMPLIANCE <span className="soc2-badge-divider">/</span> GLOBAL ATTESTATIONS
+                    Compliance <span className="soc2-badge-divider">/</span> Global attestations
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="soc2-hero-title">
-                                    <span className="soc2-grad">SOC 2 TYPE I & TYPE II REPORT</span>
+                                    <span className="soc2-grad">SOC 2 Type I & Type II report</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const SOC2 = () => {
                     <ScrollReveal direction="up">
                         <div className="soc2-hdr">
                             <p className="soc2-eyebrow-red">Our Difference</p>
-                            <h2 className="soc2-diff-title">THE <span className="soc2-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="soc2-diff-title">The <span className="soc2-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="soc2-diff-grid">

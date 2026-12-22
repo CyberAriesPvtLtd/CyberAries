@@ -68,7 +68,7 @@ const Technology = () => {
   const solutionsData = [
     {
       title: "Secure Your Cloud Infrastructure",
-      description: "Cyberaries hardens multi-cloud and hybrid environments with continuous configuration audits, workload protection, and automated compliance monitoring across AWS, Azure, and GCP.",
+      description: "CyberAries hardens multi-cloud and hybrid environments with continuous configuration audits, workload protection, and automated compliance monitoring across AWS, Azure, and GCP.",
       icon: <Cloud size={28} />
     },
     {
@@ -98,7 +98,7 @@ const Technology = () => {
     }
   ];
 
-  // Why Choose Cyberaries Data
+  // Why Choose CyberAries Data
   const whyChooseItems = [
     {
       title: 'CERT-In Empanelled Partner',
@@ -226,7 +226,7 @@ const Technology = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Our Approach</p>
-              <h2 className="section-title">With Cyberaries, Take a Proactive Cyber Security Approach</h2>
+              <h2 className="section-title">With CyberAries, Take a Proactive Cyber Security Approach</h2>
               <p className="section-description">
                 Comprehensive security solutions tailored for cloud-native and fast-scaling technology teams
               </p>
@@ -255,7 +255,7 @@ const Technology = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Trusted Partner</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
               <p className="section-description">
                 Trusted by leading technology companies across India
               </p>
@@ -278,12 +278,12 @@ const Technology = () => {
         </div>
       </section>
 
-      {/* Cyberaries Difference Section — Light + grid, matches BFSI / Government Difference section */}
+      {/* CyberAries Difference Section — Light + grid, matches BFSI / Government Difference section */}
       <section className="cyberaries-difference tech-light-section">
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
 
@@ -321,11 +321,11 @@ const Technology = () => {
               </div>
             </ScrollReveal>
 
-            {/* Cyberaries Security Engineering */}
+            {/* CyberAries Security Engineering */}
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries tech-card tech-card--featured">
                 <h3 className="comparison-heading cyberaries-heading">
-                  CYBERARIES Security Engineering
+                  CyberAries Security Engineering
                 </h3>
                 <ul className="comparison-list">
                   <li className="comparison-item">

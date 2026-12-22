@@ -57,16 +57,16 @@ const main = async () => {
   if (!template.includes('<div id="root"></div>')) {
     throw new Error('build/index.html is missing or already prerendered. Run `npm run build`.');
   }
-  // The Home headline is set in this font, so fetch it with the page.
-  const homeFont = fs.readdirSync(path.join(buildDir, 'static/media')).find((name) => name.startsWith('archivo-latin-variable'));
-  if (!homeFont) throw new Error('The Home page font is missing from the build.');
-  const preloadFont = `<link rel="preload" href="/static/media/${homeFont}" as="font" type="font/woff2" crossorigin="">`;
+  // Headlines are set in this font, so fetch it with the page.
+  const fontFile = fs.readdirSync(path.join(buildDir, 'static/media')).find((name) => name.startsWith('archivo-latin-variable'));
+  if (!fontFile) throw new Error('The Archivo font is missing from the build.');
+  const preloadFont = `<link rel="preload" href="/static/media/${fontFile}" as="font" type="font/woff2" crossorigin="">`;
 
   const fill = (page, routePath) => {
     const html = app.render(routePath);
     if (!page.noindex && !/<h1[\s>]/.test(html)) throw new Error(`No <h1> rendered for ${routePath}`);
     return template
-      .replace(/<title>.*?<\/title>/, () => renderHead(app.headTags(page)) + (routePath === '/' ? preloadFont : ''))
+      .replace(/<title>.*?<\/title>/, () => renderHead(app.headTags(page)) + preloadFont)
       .replace('<div id="root"></div>', () => `<div id="root">${html}</div>`);
   };
   const write = (file, content) => {

@@ -128,14 +128,14 @@ const CCPACompliance = () => {
                                 <div className="ccpa-hero-badge">
                   <Landmark size={14} className="ccpa-badge-icon" />
                   <span className="ccpa-badge-text">
-                    DATA PRIVACY <span className="ccpa-badge-divider">/</span> GLOBAL PRIVACY LAWS
+                    Data privacy <span className="ccpa-badge-divider">/</span> Global privacy laws
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="ccpa-hero-title">
-                                    <span className="ccpa-grad">CCPA/CPRA COMPLIANCE PROGRAMME</span>
+                                    <span className="ccpa-grad">CCPA/CPRA compliance programme</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const CCPACompliance = () => {
                     <ScrollReveal direction="up">
                         <div className="ccpa-hdr">
                             <p className="ccpa-eyebrow-red">Our Difference</p>
-                            <h2 className="ccpa-diff-title">THE <span className="ccpa-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="ccpa-diff-title">The <span className="ccpa-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="ccpa-diff-grid">

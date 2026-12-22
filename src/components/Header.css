@@ -152,7 +152,7 @@
 
 .nav-item {
   position: relative;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   font-weight: 600;
 letter-spacing: 0.2px;
 }
@@ -163,7 +163,7 @@ letter-spacing: 0.2px;
   gap: 0.35rem;
   color: var(--nav-text);
   text-decoration: none;
-  font-family: 'Lexend',sans-serif;
+  font-family: Archivo,sans-serif;
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.3px;
@@ -249,7 +249,7 @@ letter-spacing: 0.2px;
   padding: 0.55rem 1.6rem;
   border-radius: var(--nav-radius);
   font-size: 0.8rem;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -283,7 +283,7 @@ letter-spacing: 0.2px;
   padding: 0.6rem;
   border-radius: var(--dd-radius);
   z-index: 1000;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   background: var(--dd-bg);
   border: 1px solid var(--dd-border);
   box-shadow: var(--dd-shadow);
@@ -349,7 +349,7 @@ letter-spacing: 0.2px;
   color: var(--dd-text);
   text-decoration: none;
   font-size: 0.86rem;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   font-weight: 600;
   letter-spacing: 0.2px;
   line-height: 1.4;

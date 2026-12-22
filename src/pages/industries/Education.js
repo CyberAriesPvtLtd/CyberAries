@@ -54,7 +54,7 @@ const Education = () => {
   const solutionsData = [
     {
       title: "Student Data Protection",
-      description: "Cyberaries implements comprehensive data protection measures including encryption, access controls, and privacy-by-design principles to safeguard student information across all systems.",
+      description: "CyberAries implements comprehensive data protection measures including encryption, access controls, and privacy-by-design principles to safeguard student information across all systems.",
       icon: <Database size={40} />
     },
     {
@@ -84,7 +84,7 @@ const Education = () => {
     }
   ];
 
-  // Why Choose Cyberaries Data
+  // Why Choose CyberAries Data
   const whyChooseItems = [
     {
       title: "Education Sector Expertise",
@@ -182,7 +182,7 @@ const Education = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Our Approach</p>
-              <h2 className="section-title">With Cyberaries, Build a Secure Educational Ecosystem</h2>
+              <h2 className="section-title">With CyberAries, Build a Secure Educational Ecosystem</h2>
               <p className="section-description">
                 Comprehensive security solutions designed for the unique needs of educational institutions
               </p>
@@ -212,7 +212,7 @@ const Education = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Trusted Partner</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
               <p className="section-description">
                 Trusted by educational institutions across India
               </p>
@@ -235,12 +235,12 @@ const Education = () => {
         </div>
       </section>
 
-      {/* Cyberaries Difference Section */}
+      {/* CyberAries Difference Section */}
       <section className="cyberaries-difference">
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="highlight-red">CyberAries</span> difference
             </h2>          
           </ScrollReveal>
 
@@ -278,11 +278,11 @@ const Education = () => {
               </div>
             </ScrollReveal>
 
-            {/* Cyberaries Security Engineering */}
+            {/* CyberAries Security Engineering */}
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries">
                 <h3 className="comparison-heading cyberaries-heading">
-                  CYBERARIES Security Engineering
+                  CyberAries Security Engineering
                 </h3>
                 <ul className="comparison-list">
                   <li className="comparison-item">

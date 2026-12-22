@@ -169,7 +169,7 @@ const Header = () => {
   }, []);
 
   return (
-    <header className={`main-header ${isScrolled ? 'scrolled' : ''}${isActive('/') ? ' main-header--home' : ''}`}>
+    <header className={`main-header main-header--black ${isScrolled ? 'scrolled' : ''}`}>
       <div className="header-container">
         {/* Logo */}
         <Link to="/" className="header-logo" onClick={closeMobileMenu}>

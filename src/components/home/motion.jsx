@@ -1,11 +1,36 @@
 import React, { createContext, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 
-// Motion helpers for the Home page. The prerendered HTML shows every section
+// Page shell and motion helpers for the black and red pages. The prerendered HTML shows every section
 // in its finished state; nothing is hidden until this code is running, so the
 // page reads correctly without JavaScript.
 
 export const prefersReducedMotion = () =>
   typeof window !== 'undefined' && !!window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// On a direct visit the prerendered hero is already on screen with its entrance
+// under way when React replaces it. This finds when that entrance began, so the
+// new copy can carry on from the same point instead of starting again. Later
+// pages in the same visit play their entrance from the beginning.
+let firstPage = true;
+const introStart = () => {
+  if (!firstPage || typeof document === 'undefined') return null;
+  return document.querySelector('.hm-hero .hm-moon svg')?.getAnimations?.()[0]?.startTime ?? null;
+};
+
+export const Page = ({ children }) => {
+  const [start] = useState(introStart);
+  const [animated, setAnimated] = useState(false);
+  const main = useRef(null);
+
+  useLayoutEffect(() => {
+    firstPage = false;
+    if (start !== null) main.current.style.setProperty('--intro', `${Math.round(start - document.timeline.currentTime)}ms`);
+    setAnimated(true);
+  }, [start]);
+
+  return <main className={`hm${animated ? ' hm-animated' : ''}`} ref={main}>{children}</main>;
+};
 
 const InViewContext = createContext(true);
 
@@ -118,3 +143,22 @@ export const Crescent = ({ id, from, via, to }) => {
     </div>
   );
 };
+
+// Opening section of every page except Home.
+export const PageHero = ({ trail = [], title, lead, children }) => (
+  <section className="hm-hero hm-page-hero">
+    <Crescent id="hm-moon-page" from="#ff2b43" via="#b80c23" to="#4a0611" />
+    <div>
+      {trail.length > 0 && (
+        <nav className="hm-trail" aria-label="Breadcrumb">
+          <ol>
+            {trail.map(({ to, label }) => <li key={label}>{to ? <Link to={to}>{label}</Link> : <span aria-current="page">{label}</span>}</li>)}
+          </ol>
+        </nav>
+      )}
+      <h1><Words>{title}</Words></h1>
+      <p className="hm-lead">{lead}</p>
+      {children}
+    </div>
+  </section>
+);

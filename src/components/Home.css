@@ -39,11 +39,11 @@ main {
   position: absolute;
   inset: 0;
   background: linear-gradient(to right,
-      rgba(8, 8, 10, 0.97) 0%,
-      rgba(8, 8, 10, 0.9) 32%,
-      rgba(8, 8, 10, 0.55) 52%,
-      rgba(8, 8, 10, 0.18) 72%,
-      rgba(8, 8, 10, 0.05) 100%);
+      rgba(13, 7, 8, 0.97) 0%,
+      rgba(13, 7, 8, 0.9) 32%,
+      rgba(13, 7, 8, 0.55) 52%,
+      rgba(13, 7, 8, 0.18) 72%,
+      rgba(13, 7, 8, 0.05) 100%);
   z-index: 1;
 }
 
@@ -66,18 +66,18 @@ main {
   text-align: left;
   padding-left: 3rem;
   color: white;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
 }
 /* Badge */
 .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(220, 38, 38, 0.15);
-  border: 1px solid rgba(220, 38, 38, 0.4);
+  background: rgba(224, 19, 44, 0.15);
+  border: 1px solid rgba(224, 19, 44, 0.4);
   color: #fff;
   padding: 10px 20px;
-  border-radius: 50px;
+  border-radius: 3px;
   font-size: 0.85rem;
   font-weight: 600;
   margin-top: 24px;
@@ -89,7 +89,7 @@ main {
 
 
 .hero-badge i {
-  color: #dc2626;
+  color: #e0132c;
 }
 
 /* Title - BIG & BOLD */
@@ -99,7 +99,7 @@ main {
   line-height: 1.1;
   color: #ffffff !important;
   margin-bottom: 1.5rem;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  text-shadow: none;
 }
 
 .hero-title * {
@@ -116,7 +116,7 @@ main {
   color: #ffffff !important;
   position: relative;
   display: inline-block;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  text-shadow: none;
   -webkit-text-fill-color: #ffffff;
 }
 
@@ -196,22 +196,22 @@ main {
   align-items: center;
   gap: 10px;
   padding: 1.125rem 2.5rem;
-  background: #dc2626;
+  background: #e0132c;
   color: #ffffff;
   font-size: 1.05rem;
   font-weight: 700;
-  border-radius: 50px;
+  border-radius: 3px;
   text-decoration: none;
   transition: all 0.3s ease;
-  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.4);
-  border: 2px solid #dc2626;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  box-shadow: none;
+  border: 2px solid #e0132c;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .btn-primary:hover {
-  background: #b91c1c;
-  box-shadow: 0 12px 30px rgba(220, 38, 38, 0.6);
+  background: #e0132c;
+  box-shadow: none;
 }
 
 .btn-primary i {
@@ -240,18 +240,18 @@ main {
 .hero-stat-number {
   font-size: 2.5rem;
   font-weight: 800;
-  color: #dc2626;
+  color: #e0132c;
   line-height: 1;
   margin-bottom: 0.5rem;
-  text-shadow: 0 2px 10px rgba(220, 38, 38, 0.3);
+  text-shadow: none;
 }
 
 .hero-stat-label {
   font-size: 0.9rem;
   color: rgba(255, 255, 255, 0.8);
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 /* RESPONSIVE */
@@ -300,8 +300,8 @@ main {
 
   .hero-overlay {
     background: linear-gradient(to bottom,
-        rgba(15, 15, 15, 0.9) 0%,
-        rgba(15, 15, 15, 0.85) 100%);
+        rgba(13, 7, 8, 0.9) 0%,
+        rgba(13, 7, 8, 0.85) 100%);
   }
 
   .hero-content {
@@ -443,7 +443,7 @@ main {
 .strip-item {
   font-size: 1.1rem;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: 0;
 }
 
 .strip-separator {
@@ -482,8 +482,8 @@ section {
   color: var(--accent-corporate-red);
   font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   margin-bottom: 15px;
 }
 
@@ -516,13 +516,13 @@ section {
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
 
   background: linear-gradient(
     180deg,
-    #fafaf8 0%,
-    #f7f7f5 55%,
-    #f3f3f1 100%
+    #f7f1f1 0%,
+    #f7f1f1 55%,
+    #f7f1f1 100%
   );
 }
 
@@ -544,8 +544,8 @@ section {
   inset: 0;
   z-index: 0;
   background-image:
-    radial-gradient(circle at 12% 15%, rgba(220, 38, 38, 0.07), transparent 45%),
-    radial-gradient(circle at 88% 85%, rgba(220, 38, 38, 0.05), transparent 45%),
+    radial-gradient(circle at 12% 15%, rgba(224, 19, 44, 0.07), transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(224, 19, 44, 0.05), transparent 45%),
     linear-gradient(rgba(var(--sec-red-rgb, 220, 38, 38), 0.06) 1px, transparent 1px),
     linear-gradient(90deg, rgba(var(--sec-red-rgb, 220, 38, 38), 0.06) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 46px 46px, 46px 46px;
@@ -568,18 +568,18 @@ section {
    title and description read with identical color, weight and glow. */
 .features-section .section-subtitle,
 .services .section-subtitle {
-  color: #ef4444;
-  text-shadow: 0 0 20px rgba(239, 68, 68, 0.35);
+  color: #e0132c;
+  text-shadow: none;
   font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   font-size: 1rem;
   margin-bottom: 15px;
 }
 
 .features-section .section-title,
 .services .section-title {
-  color: #181818;
+  color: #170c0e;
   font-size: 2.8rem;
   font-weight: 800;
   letter-spacing: normal;
@@ -590,7 +590,7 @@ section {
 
 .features-section .section-description,
 .services .section-description {
-  color: #666666;
+  color: #5a4a4d;
   max-width: 800px;
   margin: 0 auto;
   font-size: 1.1rem;
@@ -607,8 +607,8 @@ section {
   height: 3px;
   margin: 22px auto 28px;
   border-radius: 2px;
-  background: linear-gradient(90deg, transparent, #dc2626, #ef4444, #dc2626, transparent);
-  box-shadow: 0 0 12px rgba(220, 38, 38, 0.6);
+  background: linear-gradient(90deg, transparent, #e0132c, #e0132c, #e0132c, transparent);
+  box-shadow: none;
   transform-origin: center;
 }
 
@@ -639,9 +639,9 @@ section {
 .feature-card,
 .service-card {
   background: #ffffff;
-  border-radius: 18px;
+  border-radius: 3px;
   border: 1px solid rgba(0, 0, 0, 0.06);
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  box-shadow: none;
   transition:
     transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
     box-shadow 0.3s ease,
@@ -698,7 +698,7 @@ section {
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, transparent, var(--sec-red, #dc2626), transparent);
+  background: linear-gradient(90deg, transparent, var(--sec-red, #e0132c), transparent);
   opacity: 0;
   transition: opacity 0.35s ease;
   pointer-events: none;
@@ -709,9 +709,7 @@ section {
   transform: translateY(-8px);
   background: #ffffff;
   border-color: rgba(0, 0, 0, 0.45);
-  box-shadow:
-    0 25px 55px rgba(0, 0, 0, 0.10),
-    0 10px 25px rgba(0, 0, 0, 0.08);
+  box-shadow: none;
 }
 
 .feature-card:hover::before,
@@ -723,8 +721,8 @@ section {
 .service-icon {
   width: 64px;
   height: 64px;
-  background: linear-gradient(135deg, #dc2626, #b91c1c);
-  border-radius: 14px;
+  background: linear-gradient(135deg, #e0132c, #e0132c);
+  border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -732,7 +730,7 @@ section {
   font-size: 1.7rem;
   color: #ffffff;
   box-shadow:
-    0 8px 20px rgba(220, 38, 38, 0.3),
+    0 8px 20px rgba(224, 19, 44, 0.3),
     inset 0 1px 0 rgba(255, 255, 255, 0.2);
   transition:
     transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
@@ -770,8 +768,8 @@ section {
   content: '';
   position: absolute;
   inset: -6px;
-  background: linear-gradient(135deg, #dc2626, #b91c1c);
-  border-radius: 20px;
+  background: linear-gradient(135deg, #e0132c, #e0132c);
+  border-radius: 3px;
   z-index: -1;
   filter: blur(16px);
   opacity: 0;
@@ -782,7 +780,7 @@ section {
 .service-card:hover .service-icon {
   transform: scale(1.06) rotate(-2deg);
   box-shadow:
-    0 12px 32px rgba(220, 38, 38, 0.4),
+    0 12px 32px rgba(224, 19, 44, 0.4),
     inset 0 1px 0 rgba(255, 255, 255, 0.3);
 }
 
@@ -795,7 +793,7 @@ section {
 .service-title {
   font-size: 1.35rem;
   font-weight: 700;
-  color: #181818;
+  color: #170c0e;
   margin: 0;
   line-height: 1.3;
   flex: 1;
@@ -806,13 +804,13 @@ section {
 
 .feature-card:hover .feature-title,
 .service-card:hover .service-title {
-  color: var(--sec-red, #dc2626);
+  color: var(--sec-red, #e0132c);
   transform: translateX(4px);
 }
 
 .feature-description,
 .service-description {
-  color: #666666;
+  color: #5a4a4d;
   line-height: 1.8;
   font-size: 1rem;
   text-align: left;
@@ -822,7 +820,7 @@ section {
 
 .feature-card:hover .feature-description,
 .service-card:hover .service-description {
-  color: #444444;
+  color: #5a4a4d;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -871,12 +869,12 @@ section {
   background:
     radial-gradient(
       circle at center,
-      rgba(214, 31, 44, 0.10),
+      rgba(224, 19, 44, 0.10),
       transparent 65%
     ),
     linear-gradient(
-      rgba(11,11,11,0.35),
-      rgba(11,11,11,0.45)
+      rgba(13, 7, 8,0.35),
+      rgba(13, 7, 8,0.45)
     );
 
   z-index: 1;
@@ -893,7 +891,7 @@ section {
 }
 
 .security-title {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: clamp(2.7rem, 4vw, 3.4rem);
   font-weight: 800;
   line-height: 1.15;
@@ -903,23 +901,22 @@ section {
 }
 
 .security-title span {
-  color: #D92344;
+  color: #e0132c;
   display: inline-block;
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-weight: 800;
-  text-shadow:
-      0 0 22px rgba(217,35,68,.28);
+  text-shadow: none;
 }
 
 .security-text {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   margin: 0 auto 42px;
   max-width: 720px;
   font-size: 1.08rem;
   font-weight: 400;
   line-height: 1.9;
   color: rgba(255,255,255,.76);
-  letter-spacing: .15px;
+  letter-spacing: 0;
 }
 
 /* Mini Stats in Security Section */
@@ -937,7 +934,7 @@ section {
   align-items: center;
   gap: 10px;
   padding: 22px 34px;
-  border-radius: 16px;
+  border-radius: 3px;
   transition:
     transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
     box-shadow 0.35s ease,
@@ -947,13 +944,13 @@ section {
 .stat-mini:hover {
   transform: translateY(-6px);
   background: rgba(255, 255, 255, 0.03);
-  box-shadow: 0 16px 40px rgba(217, 35, 68, 0.18);
+  box-shadow: none;
 }
 
 .stat-mini-icon {
   width: 26px;
   height: 26px;
-  color: #D92344;
+  color: #e0132c;
   opacity: 0.9;
   margin-bottom: 2px;
   transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
@@ -964,22 +961,21 @@ section {
 }
 
 .stat-mini strong {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 2.55rem;
   font-weight: 800;
   line-height: 1;
   color: #ffffff;
   letter-spacing: -.5px;
-  text-shadow:
-      0 2px 10px rgba(255,255,255,.12);
+  text-shadow: none;
 }
 
 .stat-mini span {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: .84rem;
   font-weight: 600;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   color: rgba(255,255,255,.78);
 }
 
@@ -989,7 +985,7 @@ section {
   width: 36px;
   height: 2px;
   margin-top: 6px;
-  background: linear-gradient(90deg, transparent, #D92344, transparent);
+  background: linear-gradient(90deg, transparent, #e0132c, transparent);
   opacity: 0.6;
   transition: width 0.35s ease, opacity 0.35s ease;
 }
@@ -1023,14 +1019,14 @@ section {
 
 
   /* Brand red — scoped to this section only. Base is the new brand
-     red (#D0050D); light/dark are derived tints used purely to keep
+     red (#e0132c); light/dark are derived tints used purely to keep
      the existing gradient/glow effects (they are never used as a
      flat standalone color). */
-  --sec-red: #D0050D;
-  --sec-red-rgb: 208, 5, 13;
-  --sec-red-light: #F63136;
-  --sec-red-dark: #9D0000;
-  --sec-red-dark-rgb: 157, 0, 0;
+  --sec-red: #e0132c;
+  --sec-red-rgb: 224, 19, 44;
+  --sec-red-light: #e0132c;
+  --sec-red-dark: #a10a1f;
+  --sec-red-dark-rgb: 161, 10, 31;
 
 
   position: relative;
@@ -1038,13 +1034,13 @@ section {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   padding: 60px 20px calc(var(--card-offset) + 340px);
   background: linear-gradient(
     180deg,
-    #fafaf8 0%,
-    #f7f7f5 55%,
-    #f3f3f1 100%
+    #f7f1f1 0%,
+    #f7f1f1 55%,
+    #f7f1f1 100%
   );
   overflow: hidden;
   isolation: isolate;
@@ -1094,8 +1090,8 @@ section {
   color: var(--accent-corporate-red);
   font-size: 0.9rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 2px;
+  text-transform: none;
+  letter-spacing: 0;
   margin-bottom: 12px;
 }
 
@@ -1103,13 +1099,13 @@ section {
 .security-section-header .section-title {
   font-size: 2.6rem;
   font-weight: 800;
-  color: #1a1a1a;
+  color: #170c0e;
   margin-bottom: 14px;
 }
 
 
 .security-section-header .section-description {
-  color: #666;
+  color: #5a4a4d;
   font-size: 1rem;
   max-width: 600px;
   margin: 0 auto;
@@ -1245,7 +1241,7 @@ section {
   font-size: 1.05rem;
   font-weight: 800;
   line-height: 1.35;
-  letter-spacing: 0.2px;
+  letter-spacing: 0;
 }
 
 
@@ -1260,7 +1256,7 @@ section {
   border-radius: 50%;
   font-size: calc(var(--badge-size) * 0.34);
   font-weight: 800;
-  letter-spacing: 0.4px;
+  letter-spacing: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1336,15 +1332,15 @@ section {
   width: var(--card-width);
   background: #ffffff;
   padding: 30px 32px;
-  border-radius: 18px;
-  box-shadow: 0 12px 34px rgba(15, 15, 20, 0.1);
+  border-radius: 3px;
+  box-shadow: none;
   transition:
     transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
     box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1),
     border-color 0.35s ease;
   overflow: visible;
   z-index: 4;
-  border: 1px solid #eef0f2;
+  border: 1px solid #f7f1f1;
   pointer-events: auto;
   cursor: pointer;
 }
@@ -1359,7 +1355,7 @@ section {
   left: 0;
   right: 0;
   height: 3px;
-  border-radius: 18px 18px 0 0;
+  border-radius: 3px 3px 0 0;
   background: linear-gradient(90deg, transparent, var(--sec-red), transparent);
   opacity: 0;
   transition: opacity 0.35s ease;
@@ -1377,7 +1373,7 @@ section {
 .cycle-card-icon {
   width: 56px;
   height: 56px;
-  border-radius: 16px;
+  border-radius: 3px;
   background: linear-gradient(135deg, var(--sec-red-light), var(--sec-red) 55%, var(--sec-red-dark));
   display: flex;
   align-items: center;
@@ -1385,7 +1381,7 @@ section {
   color: #fff;
   font-size: 1.35rem;
   flex-shrink: 0;
-  box-shadow: 0 10px 24px rgba(var(--sec-red-rgb), 0.34);
+  box-shadow: none;
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
 }
 
@@ -1393,7 +1389,7 @@ section {
 .cycle-card h4 {
   font-size: 19px;
   margin: 0;
-  color: #171717;
+  color: #170c0e;
   font-weight: 800;
   line-height: 1.3;
 }
@@ -1402,7 +1398,7 @@ section {
 .cycle-card p {
   font-size: 14.5px;
   line-height: 1.7;
-  color: #5b5f66;
+  color: #5a4a4d;
   text-align: left;
   margin: 0;
 }
@@ -1467,7 +1463,7 @@ section {
 
 .secure-process-step:hover .cycle-card,
 .secure-process-step.is-active .cycle-card {
-  box-shadow: 0 0 0 1px rgba(var(--sec-red-rgb), 0.3), 0 18px 36px rgba(15, 15, 20, 0.14);
+  box-shadow: 0 0 0 1px rgba(var(--sec-red-rgb), 0.3), 0 18px 36px rgba(13, 7, 8, 0.14);
   border-color: rgba(var(--sec-red-rgb), 0.35);
 }
 
@@ -1481,7 +1477,7 @@ section {
 .secure-process-step:hover .cycle-card-icon,
 .secure-process-step.is-active .cycle-card-icon {
   transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 12px 22px rgba(var(--sec-red-rgb), 0.38);
+  box-shadow: none;
 }
 
 
@@ -1564,7 +1560,7 @@ section {
   right: auto;
   transform: translateX(-50%);
   z-index: 5;
-  box-shadow: 0 2px 10px rgba(var(--sec-red-rgb), 0.5);
+  box-shadow: none;
   border: 3px solid #ffffff;
   transition: transform 0.3s ease;
 }
@@ -1594,7 +1590,7 @@ section {
   bottom: auto;
   transform: translateY(-50%);
   z-index: 5;
-  box-shadow: 0 2px 10px rgba(var(--sec-red-rgb), 0.5);
+  box-shadow: none;
   border: 3px solid #ffffff;
   transition: transform 0.3s ease;
 }
@@ -1649,10 +1645,10 @@ section {
 
 .mobile-flow-card {
   background: #fff;
-  border-radius: 16px;
+  border-radius: 3px;
   padding: 22px;
-  box-shadow: 0 8px 26px rgba(15, 15, 20, 0.08);
-  border: 1px solid #eef0f2;
+  box-shadow: none;
+  border: 1px solid #f7f1f1;
   display: flex;
   gap: 16px;
   align-items: flex-start;
@@ -1661,7 +1657,7 @@ section {
 
 
 .mobile-flow-card:active {
-  box-shadow: 0 4px 16px rgba(var(--sec-red-rgb), 0.16);
+  box-shadow: none;
   border-color: rgba(var(--sec-red-rgb), 0.3);
 }
 
@@ -1678,7 +1674,7 @@ section {
   font-size: 0.85rem;
   font-weight: 800;
   flex-shrink: 0;
-  box-shadow: 0 6px 16px rgba(var(--sec-red-rgb), 0.35);
+  box-shadow: none;
 }
 
 
@@ -1701,7 +1697,7 @@ section {
 .mobile-flow-content p {
   font-size: 0.9rem;
   line-height: 1.6;
-  color: #555;
+  color: #5a4a4d;
   margin: 0;
 }
 
@@ -1783,13 +1779,13 @@ section {
 ================================ */
 .testimonials-section {
   position: relative;
-  font-family: 'Lexend', sans-serif;
+  font-family: Archivo, sans-serif;
   /* Flat tone instead of a top-to-bottom gradient: a gradient resets
      back to its lightest stop at the top of the next section, which is
      what created the visible seam between Testimonials and Trusted
      Across Industries. A flat, shared tone removes that reset so the
      two read as one continuous block. */
-  background: #f7f7f5;
+  background: #f7f1f1;
   overflow: hidden;
   /* Trimmed from the 100px default so this section flows straight into
      Trusted Across Industries below it, instead of leaving a visible gap
@@ -1801,8 +1797,8 @@ section {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(17, 17, 17, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(17, 17, 17, 0.035) 1px, transparent 1px);
+    linear-gradient(rgba(13, 7, 8, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 7, 8, 0.035) 1px, transparent 1px);
   background-size: 46px 46px;
   -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 82%);
   mask-image: radial-gradient(ellipse at center, black 35%, transparent 82%);
@@ -1817,7 +1813,7 @@ section {
   width: 460px;
   height: 460px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(208, 5, 13, 0.14) 0%, rgba(208, 5, 13, 0) 70%);
+  background: radial-gradient(circle, rgba(224, 19, 44, 0.14) 0%, rgba(224, 19, 44, 0) 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -1828,15 +1824,15 @@ section {
 }
 
 .testimonials-section .section-subtitle {
-  color: #D0050D;
+  color: #e0132c;
   margin-bottom: 24px;
 }
 
 .testimonials-trust-statement {
   font-size: 0.92rem;
-  color: #8f8a86;
+  color: #958084;
   margin-top: 8px;
-  letter-spacing: 0.2px;
+  letter-spacing: 0;
 }
 
 .testimonials-carousel {
@@ -1852,16 +1848,16 @@ section {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid rgba(17, 17, 17, 0.1);
+  border: 1px solid rgba(13, 7, 8, 0.1);
   background: #ffffff;
-  color: #333;
+  color: #382e30;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 1rem;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 14px rgba(17, 17, 17, 0.06);
+  box-shadow: none;
 }
 
 .testimonial-nav-arrow:hover {
@@ -1869,7 +1865,7 @@ section {
   border-color: var(--accent-corporate-red);
   color: #fff;
   transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(208, 5, 13, 0.25);
+  box-shadow: none;
 }
 
 .testimonial-nav-arrow:focus-visible {
@@ -1892,9 +1888,9 @@ section {
 .testimonial-card {
   background: #ffffff;
   padding: 26px 24px;
-  border-radius: 16px;
-  box-shadow: 0 8px 28px rgba(17, 17, 17, 0.06);
-  border: 1px solid rgba(17, 17, 17, 0.05);
+  border-radius: 3px;
+  box-shadow: none;
+  border: 1px solid rgba(13, 7, 8, 0.05);
   border-left: 4px solid var(--accent-corporate-red);
   transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
   position: relative;
@@ -1913,7 +1909,7 @@ section {
   top: 0px;
   right: 18px;
   font-size: 76px;
-  color: rgba(208, 5, 13, 0.06);
+  color: rgba(224, 19, 44, 0.06);
   font-family: Georgia, serif;
   line-height: 1;
   pointer-events: none;
@@ -1921,13 +1917,13 @@ section {
 
 .testimonial-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 44px rgba(17, 17, 17, 0.12), 0 6px 16px rgba(17, 17, 17, 0.06);
-  border-color: rgba(17, 17, 17, 0.28);
+  box-shadow: none;
+  border-color: rgba(13, 7, 8, 0.28);
 }
 
 .testimonial-card:hover .testimonial-avatar {
   transform: scale(1.06);
-  box-shadow: 0 0 0 6px rgba(17, 17, 17, 0.06), 0 6px 16px rgba(17, 17, 17, 0.14);
+  box-shadow: 0 0 0 6px rgba(13, 7, 8, 0.06), 0 6px 16px rgba(13, 7, 8, 0.14);
 }
 
 .testimonial-header {
@@ -1941,7 +1937,7 @@ section {
   width: 54px;
   height: 54px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #D0050D, #FF6169);
+  background: linear-gradient(135deg, #e0132c, #ff6a7a);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1950,7 +1946,7 @@ section {
   color: #ffffff;
   flex-shrink: 0;
   border: 3px solid #fff;
-  box-shadow: 0 0 0 4px rgba(208, 5, 13, 0.08), 0 6px 16px rgba(208, 5, 13, 0.18);
+  box-shadow: 0 0 0 4px rgba(224, 19, 44, 0.08), 0 6px 16px rgba(224, 19, 44, 0.18);
   transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
@@ -1961,20 +1957,20 @@ section {
 .testimonial-name {
   font-weight: 700;
   font-size: 1.02rem;
-  color: #111;
+  color: #0d0708;
   margin-bottom: 3px;
 }
 
 .testimonial-role {
   font-size: 0.84rem;
   font-weight: 600;
-  color: #444;
+  color: #5a4a4d;
   margin-bottom: 2px;
 }
 
 .testimonial-company {
   font-size: 0.8rem;
-  color: #6b6b6b;
+  color: #5a4a4d;
   font-style: italic;
   margin-bottom: 0;
 }
@@ -1996,15 +1992,15 @@ section {
   align-items: center;
   gap: 6px;
   font-size: 0.85rem;
-  color: #707070;
+  color: #5a4a4d;
   font-weight: 600;
-  letter-spacing: 0.2px;
+  letter-spacing: 0;
   margin-bottom: 12px;
 }
 
 .testimonial-text {
   flex: 1 1 auto;
-  color: #333;
+  color: #382e30;
   line-height: 1.65;
   font-size: 0.92rem;
   margin-bottom: 12px;
@@ -2020,10 +2016,10 @@ section {
   margin-top: auto;
   padding-top: 14px;
 
-  border-top: 1px solid rgba(17,17,17,.07);
+  border-top: 1px solid rgba(13, 7, 8,.07);
 
   font-size: .82rem;
-  color: #7d7d7d;
+  color: #5a4a4d;
   line-height: 1;
 }
 
@@ -2057,18 +2053,18 @@ section {
   border-radius: 50%;
   border: none;
   padding: 0;
-  background: rgba(17, 17, 17, 0.15);
+  background: rgba(13, 7, 8, 0.15);
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .testimonial-indicator:hover {
-  background: rgba(208, 5, 13, 0.5);
+  background: rgba(224, 19, 44, 0.5);
 }
 
 .testimonial-indicator.active {
   width: 26px;
-  border-radius: 5px;
+  border-radius: 3px;
   background: var(--accent-corporate-red);
 }
 
@@ -2129,12 +2125,12 @@ section {
 
 .stats-enterprise-title {
   position: relative;
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 2.5rem;
   font-weight: 800;
   color: #ffffff;
-  letter-spacing: 1px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   margin-bottom: 18px;
   line-height: 1.2;
 }
@@ -2149,17 +2145,17 @@ section {
   width: min(420px, 90vw);
   height: 150px;
   transform: translate(-50%, -50%);
-  background: radial-gradient(circle, rgba(208, 5, 13, 0.28) 0%, rgba(208, 5, 13, 0) 72%);
+  background: radial-gradient(circle, rgba(224, 19, 44, 0.28) 0%, rgba(224, 19, 44, 0) 72%);
   filter: blur(18px);
   z-index: -1;
   pointer-events: none;
 }
 
 .stats-enterprise-description {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 1.05rem;
   font-weight: 400;
-  color: #a8a8ae;
+  color: #b3a3a6;
   line-height: 1.7;
 }
 
@@ -2205,18 +2201,18 @@ section {
   width: 44px;
   height: 2px;
   border-radius: 2px;
-  background: linear-gradient(90deg, rgba(208, 5, 13, 0.55) 0%, #D0050D 50%, rgba(208, 5, 13, 0.55) 100%);
+  background: linear-gradient(90deg, rgba(224, 19, 44, 0.55) 0%, #e0132c 50%, rgba(224, 19, 44, 0.55) 100%);
   margin-bottom: 28px;
   transition: width 0.35s ease, box-shadow 0.35s ease;
 }
 
 .stats-enterprise-item:hover .stats-enterprise-divider {
   width: 60px;
-  box-shadow: 0 0 14px rgba(208, 5, 13, 0.45);
+  box-shadow: none;
 }
 
 .stats-enterprise-number {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 3.25rem;
   font-weight: 800;
   color: #ffffff;
@@ -2227,17 +2223,17 @@ section {
 }
 
 .stats-enterprise-label {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 0.82rem;
   font-weight: 600;
-  color: #b4b4bb;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  color: #beb1b3;
+  text-transform: none;
+  letter-spacing: 0;
   transition: color 0.35s ease;
 }
 
 .stats-enterprise-item:hover .stats-enterprise-label {
-  color: #d9d9db;
+  color: #e2d5d6;
 }
 
 /* ================================
@@ -2245,7 +2241,7 @@ section {
 ================================ */
 .home-secure-cta {
   background-image:
-    linear-gradient(90deg, rgba(5, 0, 0, 0.62) 0%, rgba(5, 0, 0, 0.4) 38%, rgba(5, 0, 0, 0.12) 68%, rgba(5, 0, 0, 0.05) 100%),
+    linear-gradient(90deg, rgba(13, 7, 8, 0.62) 0%, rgba(13, 7, 8, 0.4) 38%, rgba(13, 7, 8, 0.12) 68%, rgba(13, 7, 8, 0.05) 100%),
     url('../images/cta/cta-background.webp');
   background-size: cover;
   background-position: right center;
@@ -2274,7 +2270,7 @@ section {
 }
 
 .home-secure-cta-title {
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: clamp(2.8rem, 5vw, 4rem);
   font-weight: 800;
   line-height: 1.15;
@@ -2282,18 +2278,16 @@ section {
   margin-bottom: 20px;
 
   /* Premium light red */
-  color: #b02836;
+  color: #e0132c;
 
-  text-shadow:
-    0 0 18px rgba(255, 107, 122, 0.20),
-    0 2px 12px rgba(0, 0, 0, 0.25);
+  text-shadow: none;
 
   transition: color 0.3s ease;
 }
 
 .home-secure-cta-description {
   display: block;
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 1.15rem;
   max-width: 620px;
   margin: 0 auto 44px;
@@ -2307,16 +2301,16 @@ section {
   align-items: center;
   gap: 10px;
   background: white;
-  color: #dc2626;
+  color: #e0132c;
   border: none;
-  font-family: "Lexend", sans-serif;
+  font-family: Archivo, sans-serif;
   font-size: 1.1rem;
   font-weight: 700;
   padding: 16px 38px;
-  border-radius: 50px;
+  border-radius: 3px;
   text-decoration: none;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  text-transform: none;
+  letter-spacing: 0;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3),
     0 0 0 0 rgba(255, 255, 255, 0.5);
@@ -2332,7 +2326,7 @@ section {
   width: 0;
   height: 0;
   border-radius: 50%;
-  background: rgba(220, 38, 38, 0.1);
+  background: rgba(224, 19, 44, 0.1);
   transform: translate(-50%, -50%);
   transition: width 0.6s, height 0.6s;
 }
@@ -2490,7 +2484,7 @@ section {
   .features-section .section-subtitle,
   .services .section-subtitle {
     font-size: 0.85rem;
-    letter-spacing: 2px;
+    letter-spacing: 0;
   }
 
   .features-section .section-title,
@@ -2656,7 +2650,7 @@ section {
     width: 56px;
     height: 56px;
     font-size: 1.5rem;
-    border-radius: 12px;
+    border-radius: 3px;
   }
 
   .feature-title,
@@ -2672,7 +2666,7 @@ section {
   .features-section .section-subtitle,
   .services .section-subtitle {
     font-size: 0.8rem;
-    letter-spacing: 1.5px;
+    letter-spacing: 0;
     margin-bottom: 1rem;
   }
 

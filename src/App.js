@@ -15,8 +15,8 @@ export const AppShell = () => (
       <Header />
       <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
         <Routes>
-          {routes.map(({ path, Page, props }) => (
-            <Route key={path} path={path} element={<Page {...props} />} />
+          {routes.map(({ path, Page, props, themed }) => (
+            <Route key={path} path={path} element={themed ? <div className="tp"><Page {...props} /></div> : <Page {...props} />} />
           ))}
 
           {/* Old URLs. vercel.json redirects these on the server too. */}

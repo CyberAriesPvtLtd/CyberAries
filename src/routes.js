@@ -97,6 +97,13 @@ const FedRAMPAssessment = page(() => import('./pages/Services/compliance/Global 
 const ServicesIndex = page(() => import('./pages/Services/ServicesIndex'));
 const NotFound = page(() => import('./pages/NotFound'));
 
+// Pages built with the "hm-" components, or with a layout of their own. Every
+// other page gets the shared black and red theme (src/styles/theme.css).
+const ownDesign = new Set([
+  Home, About, Contact, ServicesIndex, ServiceCategoryPage, SolutionDomainPage,
+  NotFound, GRC, DPDPA, TPRM, AprilFool, HROnboarding,
+]);
+
 export const routes = [
   { path: '/services', Page: ServicesIndex },
   { path: '/', Page: Home },
@@ -194,4 +201,4 @@ export const routes = [
   { path: '/sentinelAI', Page: AprilFool },
   { path: '/internal-hr-onboarding-7x9k2', Page: HROnboarding },
   { path: '*', Page: NotFound },
-];
+].map((route) => ({ ...route, themed: !ownDesign.has(route.Page) }));

@@ -146,13 +146,13 @@ const ServerStorageSetup = () => {
             <div className="sss-hero-badge">
                   <Landmark size={14} className="sss-badge-icon" />
                   <span className="sss-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="sss-badge-divider">/</span> IT INFRASTRUCTURE
+                    Infrastructure & cloud <span className="sss-badge-divider">/</span> IT infrastructure
                   </span>
                 </div>
             <h1 className="sss-hero-title">
               <span className="sss-text-gradient">
-                SERVER &amp; STORAGE <br />
-                SETUP &amp; OPTIMIZATION
+                Server &amp; storage <br />
+                setup &amp; optimization
               </span>
             </h1>
             <p className="sss-hero-description">
@@ -305,7 +305,7 @@ const ServerStorageSetup = () => {
         <div className="sss-container">
           <ScrollReveal animation="fade-up">
             <h2 className="sss-difference-title">
-              THE <span className="sss-highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="sss-highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="sss-comparison-grid">

@@ -128,14 +128,14 @@ const ISO20000 = () => {
                                 <div className="i200-hero-badge">
                   <Landmark size={14} className="i200-badge-icon" />
                   <span className="i200-badge-text">
-                    COMPLIANCE <span className="i200-badge-divider">/</span> ISO STANDARDS
+                    Compliance <span className="i200-badge-divider">/</span> ISO standards
                   </span>
                 </div>
                             </ScrollReveal>
 
                             <ScrollReveal animation="fade-up" delay={100}>
                                 <h1 className="i200-hero-title">
-                                    <span className="i200-grad">ISO 20000 IT SERVICE MANAGEMENT</span>
+                                    <span className="i200-grad">ISO 20000 IT service management</span>
                                 </h1>
                             </ScrollReveal>
 
@@ -321,7 +321,7 @@ const ISO20000 = () => {
                     <ScrollReveal direction="up">
                         <div className="i200-hdr">
                             <p className="i200-eyebrow-red">Our Difference</p>
-                            <h2 className="i200-diff-title">THE <span className="i200-diff-highlight">CYBERARIES</span> DIFFERENCE</h2>
+                            <h2 className="i200-diff-title">The <span className="i200-diff-highlight">CyberAries</span> difference</h2>
                         </div>
                     </ScrollReveal>
                     <div className="i200-diff-grid">

@@ -403,7 +403,7 @@ export default function Appointment() {
                 CyberAries Pvt Ltd – Free Cybersecurity Consultation
               </h1>
               <p className="consultation-overview-desc">
-                Cyber Aries provides professional cybersecurity services including VAPT, SOC, cloud security, and compliance assessments. This free consultation helps you: <span className="highlight-check">✓ Identify real security risks</span> <span className="highlight-check">✓ Understand attack exposure</span> <span className="highlight-check">✓ Plan the right defense strategy</span> Confidential. Expert-led. Obligation-free.
+                CyberAries provides professional cybersecurity services including VAPT, SOC, cloud security, and compliance assessments. This free consultation helps you: <span className="highlight-check">✓ Identify real security risks</span> <span className="highlight-check">✓ Understand attack exposure</span> <span className="highlight-check">✓ Plan the right defense strategy</span> Confidential. Expert-led. Obligation-free.
               </p>
             </div>
 
@@ -421,7 +421,7 @@ export default function Appointment() {
                     <ChevronRight className="service-card-chevron" size={20} />
                   </div>
                   <p className="service-card-desc">
-                    Get a free 30-minute consultation with Cyber Aries cybersecurity experts. We'll understand your security requirements, identify potential risks, and guide you on the best protection strategy for your organization.
+                    Get a free 30-minute consultation with CyberAries cybersecurity experts. We'll understand your security requirements, identify potential risks, and guide you on the best protection strategy for your organization.
                   </p>
                   <div className="service-duration-badge">
                     <Clock size={15} />
@@ -458,7 +458,7 @@ export default function Appointment() {
                   <span>30 mins</span>
                 </div>
                 <p className="summary-service-desc">
-                  Get a free 30-minute consultation with Cyber Aries cybersecurity experts. We'll understand your security requirements, identify potential risks, and guide you on the best protection strategy for your organization. No cost. No obligation. Just expert advice.
+                  Get a free 30-minute consultation with CyberAries cybersecurity experts. We'll understand your security requirements, identify potential risks, and guide you on the best protection strategy for your organization. No cost. No obligation. Just expert advice.
                 </p>
               </div>
 

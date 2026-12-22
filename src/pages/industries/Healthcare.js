@@ -54,7 +54,7 @@ const Healthcare = () => {
   const solutionsData = [
     {
       title: "HIPAA Compliance and Privacy Protection",
-      description: "Cyberaries provides comprehensive HIPAA compliance solutions including risk assessments, privacy policy development, and ongoing compliance monitoring to protect patient data.",
+      description: "CyberAries provides comprehensive HIPAA compliance solutions including risk assessments, privacy policy development, and ongoing compliance monitoring to protect patient data.",
       icon: <FileCheck size={40} />
     },
     {
@@ -84,7 +84,7 @@ const Healthcare = () => {
     }
   ];
 
-  // Why Choose Cyberaries Data
+  // Why Choose CyberAries Data
   const whyChooseItems = [
     {
       title: "Healthcare Security Expertise",
@@ -182,7 +182,7 @@ const Healthcare = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Our Approach</p>
-              <h2 className="section-title">With Cyberaries, Build a Secure Healthcare Ecosystem</h2>
+              <h2 className="section-title">With CyberAries, Build a Secure Healthcare Ecosystem</h2>
               <p className="section-description">
                 Comprehensive security solutions tailored for healthcare providers and medical institutions
               </p>
@@ -212,7 +212,7 @@ const Healthcare = () => {
           <ScrollReveal direction="up" delay={0}>
             <div className="section-header text-center">
               <p className="section-subtitle">Trusted Partner</p>
-              <h2 className="section-title">Why Choose Cyberaries?</h2>
+              <h2 className="section-title">Why Choose CyberAries?</h2>
               <p className="section-description">
                 Trusted by healthcare organizations across India
               </p>
@@ -235,12 +235,12 @@ const Healthcare = () => {
         </div>
       </section>
 
-      {/* Cyberaries Difference Section */}
+      {/* CyberAries Difference Section */}
       <section className="cyberaries-difference">
         <div className="container">
           <ScrollReveal animation="fade-up">
             <h2 className="difference-title">
-              THE <span className="highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="highlight-red">CyberAries</span> difference
             </h2>          
           </ScrollReveal>
 
@@ -278,11 +278,11 @@ const Healthcare = () => {
               </div>
             </ScrollReveal>
 
-            {/* Cyberaries Security Engineering */}
+            {/* CyberAries Security Engineering */}
             <ScrollReveal animation="fade-left" delay={200}>
               <div className="comparison-column cyberaries">
                 <h3 className="comparison-heading cyberaries-heading">
-                  CYBERARIES Security Engineering
+                  CyberAries Security Engineering
                 </h3>
                 <ul className="comparison-list">
                   <li className="comparison-item">

@@ -166,7 +166,7 @@ const IRDAIISNPAudit = () => {
                 <div className="ini-hero-badge">
                   <Landmark size={14} className="ini-badge-icon" />
                   <span className="ini-badge-text">
-                    GOVERNMENT & DIGITAL <span className="ini-badge-divider">/</span> COMPLIANCE
+                    Government & digital <span className="ini-badge-divider">/</span> Compliance
                   </span>
                 </div>
               </ScrollReveal>
@@ -339,7 +339,7 @@ const IRDAIISNPAudit = () => {
         <div className="ini-container">
           <ScrollReveal direction="up" delay={0} triggerOnce={false}>
             <h2 className="ini-difference-title">
-              THE <span className="ini-diff-highlight">CYBERARIES</span> DIFFERENCE
+              The <span className="ini-diff-highlight">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="ini-diff-grid">

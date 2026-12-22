@@ -4,7 +4,7 @@ export const insightsData = [
     id: "evolving-cybersecurity-landscape",
     title: "The Evolving Cybersecurity Landscape",
     subtitle: "Understanding how organizations can strengthen security, compliance, and operational resilience in an increasingly connected, hybrid environment.",
-    category: "CYBERSECURITY INSIGHTS",
+    category: "Cybersecurity insights",
     date: "August 24, 2026",
     takeaways: [
       "Traditional perimeter defenses are no longer sufficient in a hybrid, multi-cloud environment.",
@@ -21,7 +21,7 @@ To build true operational resilience, enterprise risk teams must also align thei
     id: "zero-trust-modern-enterprise",
     title: "Zero Trust and the Modern Enterprise Security Perimeter",
     subtitle: "A deep dive into how Zero Trust architecture shifts security focus from network location to dynamic identity verification and contextual access control.",
-    category: "CYBERSECURITY INSIGHTS",
+    category: "Cybersecurity insights",
     date: "August 18, 2026",
     takeaways: [
       "Never trust, always verify: every access request must be authenticated, authorized, and encrypted.",
@@ -38,7 +38,7 @@ Key pillars of Zero Trust include least privilege access, micro-segmentation, an
     id: "understanding-modern-api-security",
     title: "Understanding Modern API Security Risks",
     subtitle: "Exploring the top OWASP API security vulnerabilities and best practices to secure data transfer channels and microservices integration points.",
-    category: "CYBERSECURITY INSIGHTS",
+    category: "Cybersecurity insights",
     date: "August 10, 2026",
     takeaways: [
       "Broken Object Level Authorization (BOLA) remains the most critical vulnerability affecting modern APIs.",
@@ -55,7 +55,7 @@ To counter these risks, security teams must implement robust API security practi
     id: "iso-27001-security-maturity",
     title: "ISO 27001 and the Journey Toward Security Maturity",
     subtitle: "A step-by-step compliance outline for implementing an Information Security Management System (ISMS) to protect critical organization assets.",
-    category: "GRC & COMPLIANCE",
+    category: "GRC and compliance",
     date: "August 02, 2026",
     takeaways: [
       "ISO 27001 provides a globally recognized framework to systematically manage information risk.",

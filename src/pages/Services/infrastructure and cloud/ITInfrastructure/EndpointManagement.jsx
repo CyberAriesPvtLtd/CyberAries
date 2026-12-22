@@ -146,13 +146,13 @@ const EndpointManagement = () => {
             <div className="epm-hero-badge">
                   <Landmark size={14} className="epm-badge-icon" />
                   <span className="epm-badge-text">
-                    INFRASTRUCTURE & CLOUD <span className="epm-badge-divider">/</span> IT INFRASTRUCTURE
+                    Infrastructure & cloud <span className="epm-badge-divider">/</span> IT infrastructure
                   </span>
                 </div>
             <h1 className="epm-hero-title">
               <span className="epm-text-gradient">
-                ENDPOINT MANAGEMENT <br />
-                &amp; SECURITY
+                Endpoint management <br />
+                &amp; security
               </span>
             </h1>
             <p className="epm-hero-description">
@@ -304,7 +304,7 @@ const EndpointManagement = () => {
         <div className="epm-container">
           <ScrollReveal animation="fade-up">
             <h2 className="epm-difference-title">
-              THE <span className="epm-highlight-red">CYBERARIES</span> DIFFERENCE
+              The <span className="epm-highlight-red">CyberAries</span> difference
             </h2>
           </ScrollReveal>
           <div className="epm-comparison-grid">
