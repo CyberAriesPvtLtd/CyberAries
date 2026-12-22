@@ -324,3 +324,7 @@ Whether you need a comprehensive security assessment, compliance audit, or incid
 [![Blog](https://img.shields.io/badge/📝_Blog-Medium-12100E?style=for-the-badge&logo=medium)](https://medium.com/@cyberaries)
 
 </div>
+
+## Vercel preset
+
+The site is built with Create React App, but `vercel.json` sets `framework` to `vite` on purpose. Vercel's Create React App preset (which it also picks when `framework` is `null`) sends every unknown URL to the home page with a 200 status. The `vite` preset does not, so unknown URLs get `404.html` with a real 404. The build command and output folder are set explicitly and are not affected.
