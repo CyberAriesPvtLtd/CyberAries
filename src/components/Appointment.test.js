@@ -231,6 +231,35 @@ describe("Appointment Consultation Booking Flow", () => {
     expect(screen.getByTestId("booking-step-1")).toBeInTheDocument();
   });
 
+  test("asks for a phone number only for phone calls, and requires it", async () => {
+    renderAppointment();
+    fireEvent.click(screen.getByTestId("select-consultation-btn"));
+    fireEvent.click(screen.getAllByRole("button").filter(btn =>
+      btn.className.includes("calendar-date-cell") && !btn.disabled
+    )[0]);
+    fireEvent.click(await screen.findByTestId("slot-900am"));
+    fireEvent.click(screen.getByTestId("confirm-slot-btn"));
+
+    expect(screen.queryByLabelText(/Phone Number/i)).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole("radio", { name: /Phone call/i }));
+    fireEvent.change(screen.getByLabelText(/^Name/i), { target: { value: "Dev Caller" } });
+    fireEvent.change(screen.getByLabelText(/Email Address/i), { target: { value: "dev@example.com" } });
+
+    const created = () => global.fetch.mock.calls.filter(([url]) => url.includes("/api/booking/create"));
+    fireEvent.click(screen.getByTestId("submit-booking-btn"));
+    expect(screen.getByText(/enter the phone number we should call/i)).toBeInTheDocument();
+    fireEvent.change(screen.getByLabelText(/Phone Number/i), { target: { value: "98765" } });
+    fireEvent.click(screen.getByTestId("submit-booking-btn"));
+    expect(screen.getByText(/enter a valid phone number/i)).toBeInTheDocument();
+    expect(created()).toHaveLength(0);
+
+    fireEvent.change(screen.getByLabelText(/Phone Number/i), { target: { value: "98765 43210" } });
+    fireEvent.click(screen.getByTestId("submit-booking-btn"));
+    expect(await screen.findByTestId("booking-step-4")).toBeInTheDocument();
+    expect(JSON.parse(created()[0][1].body).phone).toBe("98765 43210");
+    expect(screen.getByText("98765 43210")).toBeInTheDocument();
+  });
+
   test("offers the Google booking page when the booking cannot be confirmed", async () => {
     renderAppointment();
     fireEvent.click(screen.getByTestId("select-consultation-btn"));

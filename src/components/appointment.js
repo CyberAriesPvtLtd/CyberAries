@@ -78,6 +78,12 @@ function calculateEndTime(startTimeStr) {
   return `${h}:${mStr} ${ampm}`;
 }
 
+// A number without a country code needs at least ten digits, as in India.
+function isPhoneNumber(value) {
+  const digits = value.replace(/\D/g, "").length;
+  return /^\+?[\d\s().-]+$/.test(value) && digits <= 15 && digits >= (value.startsWith("+") ? 8 : 10);
+}
+
 // Google's own booking page for the same consultation. It works even when our
 // form cannot reach the calendar.
 const GOOGLE_BOOKING_PAGE = "https://calendar.app.google/4GFSzhyHvSv41A7UA";
@@ -105,6 +111,7 @@ export default function Appointment() {
   const [meetingType, setMeetingType] = useState("Video call");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
   const [note, setNote] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
@@ -300,6 +307,16 @@ export default function Appointment() {
       return;
     }
 
+    const isPhoneCall = meetingType === "Phone call";
+    if (isPhoneCall && !phone.trim()) {
+      setErrorMessage("Please enter the phone number we should call.");
+      return;
+    }
+    if (isPhoneCall && !isPhoneNumber(phone.trim())) {
+      setErrorMessage("Please enter a valid phone number. Add the country code if it is outside India.");
+      return;
+    }
+
     if (!selectedDate || !selectedTime) {
       setErrorMessage("Session expired. Please select a date and time slot.");
       setStep(2);
@@ -313,6 +330,7 @@ export default function Appointment() {
       time: selectedTime,
       name: name.trim(),
       email: email.trim(),
+      ...(isPhoneCall && { phone: phone.trim() }),
       meetingType,
       note: note.trim(),
       timezone
@@ -337,6 +355,7 @@ export default function Appointment() {
       if (res.ok && data.success) {
         setBookingResult({
           ...data,
+          phone: payload.phone,
           dateObj: selectedDate,
           timeStr: selectedTime,
           endTimeStr: calculateEndTime(selectedTime)
@@ -389,6 +408,7 @@ export default function Appointment() {
     setActiveSlotPending("");
     setName("");
     setEmail("");
+    setPhone("");
     setNote("");
     setErrorMessage("");
     setSlotUnavailableError(false);
@@ -746,6 +766,30 @@ export default function Appointment() {
                     />
                   </div>
 
+                  {/* Phone Input: only for phone calls */}
+                  {meetingType === "Phone call" && (
+                    <div className="form-field-group">
+                      <label htmlFor="booking-phone" className="form-field-label">
+                        Phone Number<span className="required-star">*</span>
+                      </label>
+                      <p id="booking-phone-help" className="note-field-helper">
+                        We will call you on this number. Add the country code if it is outside India.
+                      </p>
+                      <input
+                        id="booking-phone"
+                        type="tel"
+                        autoComplete="tel"
+                        className="form-text-input"
+                        placeholder="Type here"
+                        value={phone}
+                        onChange={(e) => setPhone(e.target.value)}
+                        aria-describedby="booking-phone-help"
+                        maxLength={25}
+                        required
+                      />
+                    </div>
+                  )}
+
                   {/* Note Input */}
                   <div className="form-field-group">
                     <label htmlFor="booking-note" className="form-field-label">
@@ -879,8 +923,8 @@ export default function Appointment() {
                     </>
                   ) : (
                     <>
-                      <h3>Send us your number</h3>
-                      <p>Email <a href="mailto:info@cyberaries.com">info@cyberaries.com</a> with the number we should call.</p>
+                      <h3>Keep your phone free</h3>
+                      <p>We will call you on <strong>{bookingResult.phone}</strong> at {bookingResult.timeStr}.</p>
                     </>
                   )}
                 </li>
