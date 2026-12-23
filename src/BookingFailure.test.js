@@ -58,3 +58,39 @@ test('health does not list environment variable names', async () => {
   const { data } = await post({}, '/api/health');
   expect(JSON.stringify(data)).not.toMatch(/_SECRET|_URL|matchedEnvKeys/);
 });
+
+test('a phone call needs a number, and the number reaches the calendar', async () => {
+  const sent = [];
+  jest.spyOn(console, 'log').mockImplementation(() => {});
+  jest.spyOn(require('https'), 'request').mockImplementation((options, onResponse) => {
+    const { PassThrough } = require('stream');
+    const req = new PassThrough();
+    let text = '';
+    req.on('data', (chunk) => { text += chunk; });
+    req.on('end', () => {
+      sent.push(JSON.parse(text));
+      const res = new PassThrough();
+      res.statusCode = 200;
+      res.headers = {};
+      onResponse(res);
+      res.end(JSON.stringify({ success: true }));
+    });
+    return req;
+  });
+  const env = { NODE_ENV: 'development', BOOKING_GOOGLE_SCRIPT_URL: 'https://script.test/exec', BOOKING_API_SECRET: 'x' };
+  const call = { ...booking, meetingType: 'Phone call', note: 'About ISO 27001' };
+
+  for (const phone of [undefined, '', '12345', 'call me maybe', '1234567890123456']) {
+    const { status, data } = await post(env, '/api/booking/create', { ...call, phone });
+    expect(status).toBe(400);
+    expect(data.error).toMatch(/phone number/i);
+  }
+  expect(sent).toHaveLength(0);
+
+  const { status } = await post(env, '/api/booking/create', { ...call, phone: ' +91 98765 43210 ' });
+  expect(status).toBe(200);
+  expect(sent[0].note).toBe('Call on +91 98765 43210\nAbout ISO 27001');
+
+  await post(env, '/api/booking/create', { ...booking, note: 'Video' });
+  expect(sent[1].note).toBe('Video');
+});

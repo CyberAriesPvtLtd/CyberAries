@@ -465,12 +465,18 @@ router.get("/booking/slots", async (req, res) => {
     }
 });
 
+// Same rule as the booking form: ten digits, or fewer with a country code.
+function isPhoneNumber(value) {
+    const digits = value.replace(/\D/g, "").length;
+    return /^\+?[\d\s().-]+$/.test(value) && digits <= 15 && digits >= (value.startsWith("+") ? 8 : 10);
+}
+
 // --------------------------------------------------
 // CONSULTATION BOOKING: CREATE EVENT (WITH DOUBLE-BOOKING CHECK)
 // --------------------------------------------------
 router.post("/booking/create", async (req, res) => {
     try {
-        const { date, time, name, email, meetingType, note = "", timezone = "Asia/Kolkata" } = req.body || {};
+        const { date, time, name, email, phone = "", meetingType, note = "", timezone = "Asia/Kolkata" } = req.body || {};
 
         // 1. Input Validation
         if (!name || typeof name !== "string" || name.trim().length < 2) {
@@ -505,6 +511,15 @@ router.post("/booking/create", async (req, res) => {
         const validMeetingTypes = ["Phone call", "Video call"];
         const resolvedMeetingType = validMeetingTypes.includes(meetingType) ? meetingType : "Video call";
 
+        // A phone call is no use without a number to ring.
+        const callNumber = resolvedMeetingType === "Phone call" ? String(phone).trim() : "";
+        if (resolvedMeetingType === "Phone call" && !isPhoneNumber(callNumber)) {
+            return res.status(400).json({
+                success: false,
+                error: "Please enter a valid phone number for us to call."
+            });
+        }
+
         const slotKey = `${date}_${time.toLowerCase().replace(/\s+/g, "")}`;
 
         // 2. Double-booking check against local state cache
@@ -528,7 +543,9 @@ router.post("/booking/create", async (req, res) => {
                     name: name.trim(),
                     email: email.trim(),
                     meetingType: resolvedMeetingType,
-                    note: (note || "").trim(),
+                    // The calendar script has no phone field, so the number goes
+                    // at the top of the note, which it writes on the event.
+                    note: [callNumber && `Call on ${callNumber}`, (note || "").trim()].filter(Boolean).join("\n"),
                     timezone,
                     apiSecret: bookingConfig.apiSecret,
                     calendarId: bookingConfig.calendarId
