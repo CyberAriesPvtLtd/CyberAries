@@ -757,209 +757,240 @@
 }
 
 /* =========================================================================
-   STEP 4: CONFIRMATION STATE
+   STEP 4: CONFIRMATION
+   The class names avoid the endings theme.css restyles, such as
+   "-hero-section".
    ========================================================================= */
-.booking-step-confirmed {
-  padding: 48px 40px 48px 40px;
+.booked {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
 }
 
-.confirmed-hero-section {
-  text-align: center;
-  margin-bottom: 28px;
+.booked-head {
+  padding: 60px 40px 48px;
+  color: #ffffff;
+  background: #4a0611;
 }
 
-.success-icon-badge {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 14px;
+.booked-tick {
+  display: block;
+  width: 76px;
+  margin-bottom: 30px;
+  overflow: visible;
 }
 
-.success-check-icon {
-  color: #16a34a;
-  filter: drop-shadow(0 4px 10px rgba(22, 163, 74, 0.25));
+.booked-tick path {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.confirmed-title {
-  font-size: 1.7rem;
-  font-weight: 800;
+.booked-head h1 {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(30px, 3.2vw, 40px);
+  line-height: 1.08;
+  outline: none !important;
+}
+
+.booked-head p {
+  margin: 0;
+  color: #f1dfe1;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.booked-head strong {
+  display: block;
+  color: #ffffff;
+  overflow-wrap: anywhere;
+}
+
+.booked-main {
+  padding: 60px 48px 48px;
+}
+
+.booked-main p {
+  margin: 0;
+}
+
+.booked-date {
   color: #170c0e;
-  margin-bottom: 8px;
-}
-
-.confirmed-subtitle {
-  font-size: 0.95rem;
-  color: #5a4a4d;
-}
-
-.confirmed-summary-card {
-  background: #f7f1f1;
-  border: 1px solid #e2d5d6;
-  border-radius: 3px;
-  padding: 24px;
-  margin-bottom: 28px;
-}
-
-.summary-info-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 0;
-  border-bottom: 1px solid #f7f1f1;
-  font-size: 0.92rem;
-}
-
-.summary-info-row:last-of-type {
-  border-bottom: none;
-}
-
-.summary-info-label {
-  color: #5a4a4d;
+  font-size: 20px;
   font-weight: 600;
 }
 
-.summary-info-value {
+.booked-time {
   color: #170c0e;
-  font-weight: 600;
-  text-align: right;
-}
-
-.meeting-type-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: #e0132c;
-}
-
-.google-meet-integration-card {
-  margin-top: 16px;
-  padding: 14px 16px;
-  background: #ffffff;
-  border: 1px solid #f3dadd;
-  border-radius: 3px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-}
-
-.meet-info-left {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  overflow: hidden;
-}
-
-.meet-label {
-  font-size: 0.76rem;
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-stretch: 112%;
   font-weight: 700;
-  text-transform: none;
-  color: #e0132c;
-  letter-spacing: 0;
+  line-height: 1.2;
 }
 
-.meet-url-link {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #e0132c;
-  text-decoration: underline;
-  text-overflow: ellipsis;
-  overflow: hidden;
-  white-space: nowrap;
+.booked-facts {
+  display: grid;
+  gap: 10px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
 }
 
-.meet-actions-right {
+.booked-facts li {
   display: flex;
   align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
-}
-
-.meet-copy-btn,
-.meet-join-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  border-radius: 3px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.18s;
-  text-decoration: none;
-}
-
-.meet-copy-btn {
-  background: #f7f1f1;
-  border: 1px solid #e2d5d6;
+  gap: 10px;
   color: #5a4a4d;
+  font-size: 17px;
 }
 
-.meet-copy-btn:hover {
-  background: #e2d5d6;
+.booked-facts svg {
+  flex-shrink: 0;
+  color: #e0132c;
 }
 
-.meet-join-btn {
-  background: #e0132c;
-  border: 1px solid #e0132c;
-  color: #ffffff;
-}
-
-.meet-join-btn:hover {
-  background: #e0132c;
-}
-
-.confirmed-action-buttons {
+.booked-meet {
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 12px 12px 12px 18px;
+  background: #f7f1f1;
+  border-radius: 3px;
 }
 
-.btn-calendar-add,
-.btn-book-another,
-.btn-back-home {
+.booked-meet a {
+  min-width: 0;
+  color: #b80c23;
+  font-size: 16px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.booked-meet button {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 11px 18px;
-  border-radius: 3px;
-  font-size: 0.92rem;
+  gap: 7px;
+  flex-shrink: 0;
+  padding: 10px 14px;
+  color: #170c0e;
+  font-size: 15px;
   font-weight: 600;
-  cursor: pointer;
-  transition: all 0.18s;
-  text-decoration: none;
-}
-
-.btn-calendar-add {
-  background: #1c0f11;
-  color: #ffffff;
-  border: 1px solid #1c0f11;
-}
-
-.btn-calendar-add:hover {
-  background: #5a4a4d;
-}
-
-.btn-book-another {
   background: #ffffff;
   border: 1px solid #e2d5d6;
-  color: #5a4a4d;
+  border-radius: 3px;
+  cursor: pointer;
 }
 
-.btn-book-another:hover {
+.booked-meet button:hover {
+  border-color: #170c0e;
+}
+
+.booked-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 26px;
+  margin-top: 32px;
+}
+
+.booked-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 24px;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 640;
+  text-decoration: none;
+  background: #e0132c;
+  border-radius: 3px;
+  transition: background-color 0.25s;
+}
+
+.booked-add:hover {
+  color: #ffffff;
+  background: #b80c23;
+}
+
+.booked-again,
+.booked-home,
+.booked-next p a {
+  color: #170c0e;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.booked-again {
+  padding: 10px 0;
+  font-size: 17px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.booked-again:hover,
+.booked-home:hover,
+.booked-next p a:hover {
+  color: #b80c23;
+}
+
+.booked-next {
+  grid-column: 1 / -1;
+  padding: 44px 40px 48px;
   background: #f7f1f1;
-  border-color: #ae9ea1;
 }
 
-.btn-back-home {
-  background: #f7f1f1;
-  border: 1px solid #e2d5d6;
+.booked-next h2 {
+  margin: 0 0 24px;
+  color: #170c0e;
+  font-size: 26px;
+}
+
+.booked-next ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin: 0 0 32px;
+  padding: 0;
+  list-style: none;
+}
+
+.booked-next h3 {
+  margin: 0 0 6px;
+  color: #170c0e;
+  font-size: 18px;
+}
+
+.booked-next p {
+  margin: 0;
   color: #5a4a4d;
+  font-size: 16px;
+  line-height: 1.55;
 }
 
-.btn-back-home:hover {
-  background: #e2d5d6;
-  color: #1c0f11;
+.booked-home {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .booked-tick path {
+    stroke-dasharray: 1;
+    animation: booked-draw 0.6s 0.25s ease-out both;
+  }
+}
+
+@keyframes booked-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
 }
 
 /* =========================================================================
@@ -1003,6 +1034,21 @@
   }
 }
 
+@media (max-width: 800px) {
+  .booked,
+  .booked-next ul {
+    grid-template-columns: 1fr;
+  }
+
+  .booked-main {
+    padding: 40px;
+  }
+
+  .booked-next ul {
+    gap: 22px;
+  }
+}
+
 @media (max-width: 640px) {
   .appointment-page-wrapper {
     padding: 90px 12px 40px 12px;
@@ -1010,8 +1056,7 @@
 
   .booking-step-overview,
   .booking-step-calendar,
-  .booking-step-form,
-  .booking-step-confirmed {
+  .booking-step-form {
     padding: 32px 18px 32px 18px;
   }
 
@@ -1023,23 +1068,34 @@
     grid-template-columns: 1fr;
   }
 
-  .google-meet-integration-card {
+  .booked-head {
+    padding: 40px 22px 32px;
+  }
+
+  .booked-tick {
+    width: 60px;
+    margin-bottom: 22px;
+  }
+
+  .booked-main {
+    padding: 34px 22px 36px;
+  }
+
+  .booked-meet {
     flex-direction: column;
     align-items: stretch;
+    padding: 16px;
   }
 
-  .meet-actions-right {
-    justify-content: flex-end;
-  }
-
-  .confirmed-action-buttons {
-    flex-direction: column;
-  }
-
-  .btn-calendar-add,
-  .btn-book-another,
-  .btn-back-home {
-    width: 100%;
+  .booked-meet button {
     justify-content: center;
+  }
+
+  .booked-add {
+    width: 100%;
+  }
+
+  .booked-next {
+    padding: 34px 22px 36px;
   }
 }

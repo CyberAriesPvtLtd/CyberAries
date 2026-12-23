@@ -220,7 +220,7 @@ describe("Appointment Consultation Booking Flow", () => {
       expect(screen.getByTestId("booking-step-4")).toBeInTheDocument();
     });
 
-    expect(screen.getByText(/Consultation Confirmed!/i)).toBeInTheDocument();
+    expect(screen.getByText(/Your consultation is booked/i)).toBeInTheDocument();
     expect(screen.getByText(/alice@example.com/i)).toBeInTheDocument();
     expect(screen.getByText(/Video call/i)).toBeInTheDocument();
     expect(screen.getByText("https://meet.google.com/test-abc-xyz")).toBeInTheDocument();
