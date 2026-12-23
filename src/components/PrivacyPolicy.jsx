@@ -22,7 +22,7 @@ const PrivacyPolicy = () => {
           <p className="terms-page-subtitle">
             This policy explains how CyberAries Pvt Ltd collects, uses, stores and shares personal data through our website and in the course of providing our services. It also sets out how long we keep information, who we share it with, and the rights you can exercise over your own data.
           </p>
-          <p className="terms-last-updated">Last Updated: December 22, 2026</p>
+          <p className="terms-last-updated">Last Updated: December 23, 2026</p>
         </div>
       </header>
 
@@ -68,6 +68,7 @@ const PrivacyPolicy = () => {
               </p>
               <ul className="terms-bullet-list">
                 <li>Enquiry form submissions: your name, work email address, phone number, organisation name, and whatever you choose to write in the message field.</li>
+                <li>Consultation bookings: your name, email address, chosen date and time, phone number if you ask for a phone call, and anything you write in the note.</li>
                 <li>Resource requests: the name, email address and organisation you give us when you ask for a whitepaper, checklist or similar document.</li>
                 <li>Careers applications: your CV, contact details, work history, qualifications, and any covering note or portfolio link you send.</li>
                 <li>Newsletter sign-ups: your email address, which is the only field the sign-up form has.</li>
