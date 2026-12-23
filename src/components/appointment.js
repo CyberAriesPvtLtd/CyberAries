@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useCallback } from "react";
+import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import { Link } from "react-router-dom";
 import {
   Clock,
@@ -6,15 +6,11 @@ import {
   Globe,
   ChevronLeft,
   ChevronRight,
-  CheckCircle2,
   Phone,
   Video,
   AlertCircle,
-  ExternalLink,
   Copy,
-  Check,
-  RotateCcw,
-  Home
+  Check
 } from "lucide-react";
 import logoImage from "../images/logos/cyberaries-logo.webp";
 import "./appointment.css";
@@ -54,6 +50,10 @@ function formatFriendlyDate(dateObj) {
   const monthName = MONTH_NAMES[dateObj.getMonth()].substring(0, 3);
   const y = dateObj.getFullYear();
   return `${dayName}, ${d} ${monthName} ${y}`;
+}
+
+function formatLongDate(dateObj) {
+  return dateObj.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 }
 
 function calculateEndTime(startTimeStr) {
@@ -115,9 +115,14 @@ export default function Appointment() {
   const [bookingResult, setBookingResult] = useState(null);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  // Scroll to top on step change
+  const isVideoCall = !!bookingResult && bookingResult.meetingType === "Video call";
+  const bookedHeading = useRef(null);
+
+  // Scroll to top on step change. The confirmation heading takes focus so
+  // screen readers announce that the booking went through.
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
+    if (step === 4 && bookedHeading.current) bookedHeading.current.focus({ preventScroll: true });
   }, [step]);
 
   // Fetch available slots when selectedDate or timezone changes
@@ -395,9 +400,11 @@ export default function Appointment() {
       <div className="appointment-card-container">
         
         {/* Top Native Badge */}
-        <div className="card-top-tab">
-          <span className="card-tab-badge">CyberAries Consultation</span>
-        </div>
+        {step !== 4 && (
+          <div className="card-top-tab">
+            <span className="card-tab-badge">CyberAries Consultation</span>
+          </div>
+        )}
 
         {/* ========================================================================= */}
         {/* STEP 1: SERVICE OVERVIEW CARD                                             */}
@@ -805,107 +812,88 @@ export default function Appointment() {
         {/* STEP 4: CONFIRMATION SUCCESS VIEW                                         */}
         {/* ========================================================================= */}
         {step === 4 && bookingResult && (
-          <div className="booking-step-confirmed" data-testid="booking-step-4">
-            <div className="confirmed-hero-section">
-              <div className="success-icon-badge">
-                <CheckCircle2 size={42} className="success-check-icon" />
-              </div>
-              <h1 className="confirmed-title">Consultation Confirmed!</h1>
-              <p className="confirmed-subtitle">
-                A calendar invitation and confirmation details have been sent to <strong>{bookingResult.email}</strong>.
-              </p>
+          <div className="booked" data-testid="booking-step-4">
+            <div className="booked-head">
+              <svg className="booked-tick" viewBox="0 0 30 24" aria-hidden="true">
+                <path pathLength="1" d="M3 13c3 2 5 5 6 8C13 13 19 6 27 2" />
+              </svg>
+              <h1 ref={bookedHeading} tabIndex={-1}>Your consultation is booked</h1>
+              <p>We sent a calendar invitation to <strong>{bookingResult.email}</strong></p>
             </div>
 
-            <div className="confirmed-summary-card">
-              <div className="summary-info-row">
-                <span className="summary-info-label">Service</span>
-                <span className="summary-info-value">Free Cybersecurity Consultation (30 mins)</span>
-              </div>
-              <div className="summary-info-row">
-                <span className="summary-info-label">Date</span>
-                <span className="summary-info-value">
-                  {bookingResult.dateObj ? formatFriendlyDate(bookingResult.dateObj) : bookingResult.date}
-                </span>
-              </div>
-              <div className="summary-info-row">
-                <span className="summary-info-label">Time</span>
-                <span className="summary-info-value">
-                  {bookingResult.timeStr || bookingResult.time} - {bookingResult.endTimeStr || calculateEndTime(bookingResult.time)}
-                </span>
-              </div>
-              <div className="summary-info-row">
-                <span className="summary-info-label">Timezone</span>
-                <span className="summary-info-value">
+            <div className="booked-main">
+              <p className="booked-date">
+                {bookingResult.dateObj ? formatLongDate(bookingResult.dateObj) : bookingResult.date}
+              </p>
+              <p className="booked-time">{bookingResult.timeStr} to {bookingResult.endTimeStr}</p>
+              <ul className="booked-facts">
+                <li>
+                  <Globe size={18} aria-hidden="true" />
                   {TIMEZONES.find((tz) => tz.value === (bookingResult.timezone || timezone))?.label || bookingResult.timezone}
-                </span>
-              </div>
-              <div className="summary-info-row">
-                <span className="summary-info-label">Meeting Type</span>
-                <span className="summary-info-value meeting-type-tag">
-                  {bookingResult.meetingType === "Video call" ? <Video size={15} /> : <Phone size={15} />}
-                  <span>{bookingResult.meetingType}</span>
-                </span>
-              </div>
+                </li>
+                <li>
+                  {isVideoCall ? <Video size={18} aria-hidden="true" /> : <Phone size={18} aria-hidden="true" />}
+                  {bookingResult.meetingType}, 30 minutes
+                </li>
+              </ul>
 
-              {bookingResult.meetingType === "Video call" && bookingResult.meetLink && (
-                <div className="google-meet-integration-card">
-                  <div className="meet-info-left">
-                    <span className="meet-label">Google Meet Link</span>
-                    <a
-                      href={bookingResult.meetLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="meet-url-link"
-                    >
-                      {bookingResult.meetLink}
-                    </a>
-                  </div>
-                  <div className="meet-actions-right">
-                    <button
-                      type="button"
-                      className="meet-copy-btn"
-                      onClick={handleCopyMeetLink}
-                      title="Copy Google Meet Link"
-                    >
-                      {copiedLink ? <Check size={16} /> : <Copy size={16} />}
-                      <span>{copiedLink ? "Copied" : "Copy"}</span>
-                    </button>
-                    <a
-                      href={bookingResult.meetLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="meet-join-btn"
-                    >
-                      <span>Join Meet</span>
-                      <ExternalLink size={14} />
-                    </a>
-                  </div>
+              {isVideoCall && bookingResult.meetLink && (
+                <div className="booked-meet">
+                  <a href={bookingResult.meetLink} target="_blank" rel="noopener noreferrer">
+                    {bookingResult.meetLink}
+                  </a>
+                  <button type="button" onClick={handleCopyMeetLink}>
+                    {copiedLink ? <Check size={16} aria-hidden="true" /> : <Copy size={16} aria-hidden="true" />}
+                    <span aria-live="polite">{copiedLink ? "Copied" : "Copy link"}</span>
+                  </button>
                 </div>
               )}
+
+              <div className="booked-actions">
+                <a href={generateGoogleCalendarUrl()} target="_blank" rel="noopener noreferrer" className="booked-add">
+                  <CalendarIcon size={18} aria-hidden="true" />
+                  Add to Google Calendar
+                </a>
+                <button type="button" className="booked-again" onClick={resetBookingFlow}>
+                  Book another consultation
+                </button>
+              </div>
             </div>
 
-            <div className="confirmed-action-buttons">
-              <a
-                href={generateGoogleCalendarUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-calendar-add"
-              >
-                <CalendarIcon size={16} />
-                <span>Add to Google Calendar</span>
-              </a>
-              <button
-                type="button"
-                className="btn-book-another"
-                onClick={resetBookingFlow}
-              >
-                <RotateCcw size={16} />
-                <span>Book Another Consultation</span>
-              </button>
-              <Link to="/" className="btn-back-home">
-                <Home size={16} />
-                <span>Back to Home</span>
-              </Link>
+            <div className="booked-next">
+              <h2>Before the call</h2>
+              <ul>
+                <li>
+                  <h3>Check your inbox</h3>
+                  <p>The invitation comes from Google Calendar. If you can't see it, look in your spam folder.</p>
+                </li>
+                <li>
+                  {isVideoCall ? (
+                    <>
+                      <h3>Find your joining link</h3>
+                      <p>
+                        {bookingResult.meetLink
+                          ? "Use the Google Meet link above. It is in your invitation too."
+                          : "It should be in your invitation. If it isn't, contact us and we will send it."}
+                      </p>
+                    </>
+                  ) : (
+                    <>
+                      <h3>Send us your number</h3>
+                      <p>Email <a href="mailto:info@cyberaries.com">info@cyberaries.com</a> with the number we should call.</p>
+                    </>
+                  )}
+                </li>
+                <li>
+                  <h3>Keep your papers handy</h3>
+                  <p>A regulator's notice, a client questionnaire or your last audit report all help.</p>
+                </li>
+              </ul>
+              <p className="booked-change">
+                Need a different time? Call <a href="tel:+918828495202">+91 88284 95202</a> or
+                email <a href="mailto:info@cyberaries.com">info@cyberaries.com</a>.
+              </p>
+              <Link to="/" className="booked-home">Back to home</Link>
             </div>
           </div>
         )}
